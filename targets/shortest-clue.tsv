@@ -1,6 +1,5 @@
 x	y	z	file	line	context	group	extractor	count
 3217	3434	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	68	location		worldpoint	1
-3026	3216	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	77	location		worldpoint	2
 2872	3934	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	86	location		worldpoint	1
 1814	3851	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	93	location		worldpoint	1
 3359	3276	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	102	location		worldpoint	1
@@ -35,7 +34,6 @@ x	y	z	file	line	context	group	extractor	count
 2512	10256	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	352	location		worldpoint	1
 2541	3170	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	359	location		worldpoint	1
 2790	3066	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	366	location		worldpoint	1
-2501	3487	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	375	location		worldpoint	2
 2938	3152	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	384	location		worldpoint	1
 2897	3565	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	391	location		worldpoint	1
 1639	3812	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	400	location		worldpoint	1
@@ -114,6 +112,7 @@ x	y	z	file	line	context	group	extractor	count
 2289	3144	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	104	locationProvider		worldpoint	1
 3229	6062	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	104	locationProvider		worldpoint	1
 2634	4682	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	113	location		worldpoint	1
+2501	3487	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	122	location		worldpoint	2
 3112	3162	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	131	location		worldpoint	1
 2446	4428	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	140	location		worldpoint	1
 3680	3537	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	149	location		worldpoint	1
@@ -297,11 +296,11 @@ x	y	z	file	line	context	group	extractor	count
 3444	3461	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	91	location		worldpoint	1
 2636	3453	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	98	location		worldpoint	1
 3242	3207	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	105	location		worldpoint	1
-3013	3179	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	112	location		worldpoint	1
+3305	3120	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	112	location (remapped from 3013 3179 0)		worldpoint	1
 3187	9825	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	119	location		worldpoint	1
 3113	3159	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	133	location		worldpoint	1
 2527	3891	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	140	location		worldpoint	1
-2490	3488	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	149	location		worldpoint	1
+2490	3488	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	149	location (remapped from 2490 3488 0)		worldpoint	1
 2799	3438	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	156	location		worldpoint	1
 3038	3292	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	163	location		worldpoint	1
 2699	3470	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	171	location		worldpoint	1
@@ -331,6 +330,7 @@ x	y	z	file	line	context	group	extractor	count
 2922	3484	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	350	location		worldpoint	1
 3203	3384	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	357	location		worldpoint	1
 3478	3091	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	364	location		worldpoint	1
+3026	3216	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	371	location		worldpoint	2
 3081	3421	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	378	location		worldpoint	1
 3079	3493	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	384	location		worldpoint	1
 3098	3258	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	391	location		worldpoint	1
@@ -352,7 +352,7 @@ x	y	z	file	line	context	group	extractor	count
 2707	3488	2	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	514	location		worldpoint	1
 3026	3378	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	521	location		worldpoint	1
 3256	3487	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	528	location		worldpoint	1
-2979	3340	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	537	location		worldpoint	1
+2979	3340	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	537	location (remapped from 2979 3340 0)		worldpoint	1
 2832	9586	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	544	location		worldpoint	1
 3224	3492	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	550	location		worldpoint	1
 2591	3879	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	557	location		worldpoint	1
@@ -387,7 +387,6 @@ x	y	z	file	line	context	group	extractor	count
 3012	3222	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	769	location		worldpoint	1
 2924	3405	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	776	location		worldpoint	1
 3547	3183	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	783	location		worldpoint	1
-1934	4427	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	789	location		worldpoint	1
 3049	4839	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	796	location		worldpoint	1
 3245	3245	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	802	location		worldpoint	1
 2867	3546	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	809	location		worldpoint	1
@@ -559,8 +558,8 @@ x	y	z	file	line	context	group	extractor	count
 2552	3556	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	119	EmoteClue		worldpoint	1
 3056	3484	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	120	EmoteClue		worldpoint	1
 2629	5071	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	121	EmoteClue		worldpoint	1
-3043	4697	3	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	122	EmoteClue		worldpoint	1
-2011	4712	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	123	EmoteClue		worldpoint	1
+3354	2829	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	122	EmoteClue (remapped from 3043 4697 3)		worldpoint	1
+2011	4712	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	123	EmoteClue (remapped from 2011 4712 0)		worldpoint	1
 2782	3273	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	124	EmoteClue		worldpoint	1
 2205	4838	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	125	EmoteClue		worldpoint	1
 2568	3149	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	126	EmoteClue		worldpoint	1
@@ -661,7 +660,7 @@ x	y	z	file	line	context	group	extractor	count
 2945	3335	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	228	EmoteClue		worldpoint	2
 2989	3110	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	229	EmoteClue		worldpoint	1
 3562	3379	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	230	EmoteClue		worldpoint	1
-1944	4427	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	231	EmoteClue		worldpoint	1
+3289	2787	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	231	EmoteClue (remapped from 1944 4427 0)		worldpoint	2
 3209	3492	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	232	EmoteClue		worldpoint	1
 3083	3253	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	233	EmoteClue		worldpoint	1
 2440	3092	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	234	EmoteClue		worldpoint	1
@@ -721,7 +720,7 @@ x	y	z	file	line	context	group	extractor	count
 3021	3912	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	82	MapClue		worldpoint	1
 2722	3338	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	83	MapClue		worldpoint	1
 2449	3130	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	84	MapClue		worldpoint	1
-2953	9523	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	85	MapClue		worldpoint	1
+2668	3162	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	85	MapClue (remapped from 2953 9523 1)		worldpoint	1
 2202	3062	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	86	MapClue		worldpoint	1
 1815	3852	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	87	MapClue		worldpoint	1
 3538	3208	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	88	MapClue		worldpoint	1

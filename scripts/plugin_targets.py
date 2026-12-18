@@ -18,6 +18,7 @@ Fetched plugin code is only ever read as text here; it is never built or run.
 import argparse
 import concurrent.futures
 import csv
+import dataclasses
 import fnmatch
 import json as jsonlib
 import os
@@ -351,6 +352,31 @@ def integration_files(repo):
     return hits
 
 
+def remap_table(repo, config):
+    """Points a plugin swaps for others before sending, read from its own source:
+
+        [[remap]]
+        files = ["src/main/java/com/example/Destinations.java"]
+        regex = 'WorldPoint\\((?P<x>\\d+), (?P<y>\\d+), (?P<z>\\d+)\\), new WorldPoint\\((?P<x2>\\d+), (?P<y2>\\d+), (?P<z2>\\d+)\\)'
+
+    One match per line; groups x y z name the point in the data, x2 y2 z2 what is sent instead."""
+    table = {}
+    for spec in config.get("remap", []):
+        regex = re.compile(spec["regex"])
+        paths = [p for glob in spec["files"] for p in repo.glob(glob) if p.is_file()]
+        if not paths:
+            raise SystemExit(f"remap files match nothing: {spec['files']}")
+        for path in paths:
+            for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+                m = regex.search(line)
+                if m:
+                    g = {k: int(v) for k, v in m.groupdict().items()}
+                    table[(g["x"], g["y"], g["z"])] = (g["x2"], g["y2"], g["z2"])
+        if not table:
+            raise SystemExit(f"remap regex matched nothing in {spec['files']}")
+    return table
+
+
 def cmd_extract(args):
     unfetched = []
     for p in selected(args):
@@ -366,9 +392,15 @@ def cmd_extract(args):
         include = config.get("include", [])
         exclude = config.get("exclude", [])
         names = config.get("extractors", ["worldpoint"])
+        remaps = remap_table(repo, config)
         rows = {}
         for name in names:
             for t in extractors.get(name)(repo, config):
+                if (t.x, t.y, t.z) in remaps:
+                    # The plugin sends the remapped point, not the one its data names.
+                    x, y, z = remaps[(t.x, t.y, t.z)]
+                    t = dataclasses.replace(t, x=x, y=y, z=z,
+                                            context=f"{t.context} (remapped from {t.x} {t.y} {t.z})".strip())
                 rel = t.file
                 if include and not any(fnmatch.fnmatch(rel, pattern) for pattern in include):
                     continue

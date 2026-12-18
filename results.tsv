@@ -16768,11 +16768,11 @@ shortest-clue	204c723130	3068	3516	0	SNAPPED		3069 3516 0	1	.repos/runelite/rune
 shortest-clue	204c723130	3444	3461	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	91	location		worldpoint
 shortest-clue	204c723130	2636	3453	0	SNAPPED		2637 3453 0	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	98	location		worldpoint
 shortest-clue	204c723130	3242	3207	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	105	location		worldpoint
-shortest-clue	204c723130	3013	3179	0	SNAPPED		3013 3180 0	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	112	location		worldpoint
+shortest-clue	204c723130	3305	3120	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	112	location (remapped from 3013 3179 0)		worldpoint
 shortest-clue	204c723130	3187	9825	0	SNAPPED		3188 9825 0	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	119	location		worldpoint
 shortest-clue	204c723130	3113	3159	0	SNAPPED		3112 3159 0	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	133	location		worldpoint
 shortest-clue	204c723130	2527	3891	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	140	location		worldpoint
-shortest-clue	204c723130	2490	3488	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	149	location		worldpoint
+shortest-clue	204c723130	2490	3488	1	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	149	location (remapped from 2490 3488 0)		worldpoint
 shortest-clue	204c723130	2799	3438	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	156	location		worldpoint
 shortest-clue	204c723130	3038	3292	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	163	location		worldpoint
 shortest-clue	204c723130	2699	3470	0	SNAPPED		2700 3470 0	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	171	location		worldpoint
@@ -16823,7 +16823,7 @@ shortest-clue	204c723130	3116	9562	0	SNAPPED		3115 9562 0	1	.repos/runelite/rune
 shortest-clue	204c723130	2707	3488	2	SNAPPED		2707 3489 2	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	514	location		worldpoint
 shortest-clue	204c723130	3026	3378	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	521	location		worldpoint
 shortest-clue	204c723130	3256	3487	0	SNAPPED		3256 3486 0	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	528	location		worldpoint
-shortest-clue	204c723130	2979	3340	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	537	location		worldpoint
+shortest-clue	204c723130	2979	3340	1	SNAPPED		2981 3340 1	2	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	537	location (remapped from 2979 3340 0)		worldpoint
 shortest-clue	204c723130	2832	9586	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	544	location		worldpoint
 shortest-clue	204c723130	3224	3492	0	SNAPPED		3224 3493 0	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	550	location		worldpoint
 shortest-clue	204c723130	2591	3879	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	557	location		worldpoint
@@ -16858,7 +16858,6 @@ shortest-clue	204c723130	2703	3409	1	SNAPPED		2703 3408 1	1	.repos/runelite/rune
 shortest-clue	204c723130	3012	3222	0	SNAPPED		3013 3222 0	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	769	location		worldpoint
 shortest-clue	204c723130	2924	3405	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	776	location		worldpoint
 shortest-clue	204c723130	3547	3183	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	783	location		worldpoint
-shortest-clue	204c723130	1934	4427	0	BLOCKED_TILE				.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	789	location		worldpoint
 shortest-clue	204c723130	3049	4839	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	796	location		worldpoint
 shortest-clue	204c723130	3245	3245	0	SNAPPED		3245 3244 0	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	802	location		worldpoint
 shortest-clue	204c723130	2867	3546	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	809	location		worldpoint
@@ -17030,8 +17029,8 @@ shortest-clue	204c723130	2954	2933	0	REACHED			0	.repos/runelite/runelite-client
 shortest-clue	204c723130	2552	3556	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	119	EmoteClue		worldpoint
 shortest-clue	204c723130	3056	3484	1	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	120	EmoteClue		worldpoint
 shortest-clue	204c723130	2629	5071	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	121	EmoteClue		worldpoint
-shortest-clue	204c723130	3043	4697	3	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	122	EmoteClue		worldpoint
-shortest-clue	204c723130	2011	4712	0	NO_MAP_DATA				.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	123	EmoteClue		worldpoint
+shortest-clue	204c723130	3354	2829	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	122	EmoteClue (remapped from 3043 4697 3)		worldpoint
+shortest-clue	204c723130	2011	4712	1	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	123	EmoteClue (remapped from 2011 4712 0)		worldpoint
 shortest-clue	204c723130	2782	3273	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	124	EmoteClue		worldpoint
 shortest-clue	204c723130	2205	4838	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	125	EmoteClue		worldpoint
 shortest-clue	204c723130	2568	3149	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	126	EmoteClue		worldpoint
@@ -17132,7 +17131,7 @@ shortest-clue	204c723130	3307	3491	0	REACHED			0	.repos/runelite/runelite-client
 shortest-clue	204c723130	2945	3335	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	228	EmoteClue		worldpoint
 shortest-clue	204c723130	2989	3110	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	229	EmoteClue		worldpoint
 shortest-clue	204c723130	3562	3379	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	230	EmoteClue		worldpoint
-shortest-clue	204c723130	1944	4427	0	UNREACHABLE				.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	231	EmoteClue		worldpoint
+shortest-clue	204c723130	3289	2787	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	231	EmoteClue (remapped from 1944 4427 0)		worldpoint
 shortest-clue	204c723130	3209	3492	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	232	EmoteClue		worldpoint
 shortest-clue	204c723130	3083	3253	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	233	EmoteClue		worldpoint
 shortest-clue	204c723130	2440	3092	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/EmoteClue.java	234	EmoteClue		worldpoint
@@ -17192,7 +17191,7 @@ shortest-clue	204c723130	3026	3628	0	SNAPPED		3027 3628 0	1	.repos/runelite/rune
 shortest-clue	204c723130	3021	3912	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	82	MapClue		worldpoint
 shortest-clue	204c723130	2722	3338	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	83	MapClue		worldpoint
 shortest-clue	204c723130	2449	3130	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	84	MapClue		worldpoint
-shortest-clue	204c723130	2953	9523	1	UNREACHABLE				.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	85	MapClue		worldpoint
+shortest-clue	204c723130	2668	3162	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	85	MapClue (remapped from 2953 9523 1)		worldpoint
 shortest-clue	204c723130	2202	3062	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	86	MapClue		worldpoint
 shortest-clue	204c723130	1815	3852	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	87	MapClue		worldpoint
 shortest-clue	204c723130	3538	3208	0	REACHED			0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/MapClue.java	88	MapClue		worldpoint

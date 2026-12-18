@@ -9,3 +9,8 @@ exclude = ["*/STASHUnit.java"]
 url = "https://github.com/runelite/runelite"
 ref = "latest:runelite-parent-*"
 paths = ["runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/*"]
+
+# ClueDestinations.REMAPPED_DESTINATIONS: clues whose RuneLite tile isn't walkable are sent elsewhere.
+[[remap]]
+files = ["src/main/java/com/shortestclue/ClueDestinations.java"]
+regex = 'new WorldPoint\((?P<x>\d+), (?P<y>\d+), (?P<z>\d+)\), new WorldPoint\((?P<x2>\d+), (?P<y2>\d+), (?P<z2>\d+)\)'
