@@ -87,7 +87,8 @@ Quest Helper is skipped: it has a specialist extractor in the tooling `quest-iti
 1. `./gradlew gates -Pin=<points.tsv>` (cedric) says why each point fails: no walkable tile, no
    transport into its area at all (missing data), or the transports the account can't use on the
    way in (a requirement gate, with the row's origin and destination).
-2. `scripts/entrances.py` lists the transport rows into (and with `--exits`, out of) a point's
+2. `scripts/areas.py` groups points by the walking area they're in (one missing transport usually
+   explains a whole group); `scripts/entrances.py` lists the transport rows into (and with `--exits`, out of) a point's
    walking area; `scripts/nearby.py` checks other planes and the nearest walkable tile.
 3. `scripts/render_failures.py boxes`, `./gradlew reachMask` (cedric), then `render_failures.py render`
    draw every failure on CollisionLab's map: locator plus close-up, reached ground green, walkable but

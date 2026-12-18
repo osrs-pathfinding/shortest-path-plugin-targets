@@ -29,6 +29,237 @@ hunter-rumours	1441	9626	1	UNREACHABLE	test-account	test account: Neypotzli entr
 hunter-rumours	1444	9633	1	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
 hunter-rumours	1481	9690	0	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
 hunter-rumours	1507	9677	0	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
+mazchnaskipping	2679	5213	0	NO_MAP_DATA	plugin	Killerwatts: nothing walkable within 12 tiles
+runelite-core	1169	3323	0	UNREACHABLE	test-account	STRANGLEWOOD_MINE: Stranglewood: needs Desert Treasure II progress (varbit 15125)
+runelite-core	1174	3429	0	BLOCKED_TILE	test-account	TEMPLE_DESERT_TREASURE_2: Stranglewood: needs Desert Treasure II progress (varbit 15125)
+runelite-core	1175	3422	0	UNREACHABLE	test-account	RING_OF_SHADOWS_THE_STRANGLEWOOD: Stranglewood: needs Desert Treasure II progress (varbit 15125)
+runelite-core	1182	10068	0	NO_MAP_DATA	expected	HESPORI: map icon with nothing walkable within 12 tiles
+runelite-core	1191	3411	0	BLOCKED_TILE	test-account	KASONDE_SHAWS_HIDEOUT: Stranglewood: needs Desert Treasure II progress (varbit 15125)
+runelite-core	1193	3452	0	BLOCKED_TILE	test-account	ROW_BOAT_MOUNT_QUIDAMORTEM: Stranglewood: needs Desert Treasure II progress (varbit 15125)
+runelite-core	1308	3807	0	BLOCKED_TILE	expected	KARUULM_SLAYER: map icon on an object or label; nearest walkable tile 3 away
+runelite-core	1311	9882	0	UNREACHABLE	shortest-path	CHASM_TELEPORT_SCROLL: walkable area with no way in (area of 235 tiles near 1297 9889)
+runelite-core	1405	3612	0	BLOCKED_TILE	shortest-path	ROW_BOAT_SHAYZIEN: walkable area with no way in (area of 3639 tiles near 1344 3607)
+runelite-core	1435	3131	0	BLOCKED_TILE	unclear	CAM_TORUM: small enclosed pocket (area of 4 tiles near 1434 3129)
+runelite-core	1439	9602	0	UNREACHABLE	shortest-path	NEYPOTZLI: walkable area with no way in (area of 10912 tiles near 1344 9528)
+runelite-core	1510	9540	0	UNREACHABLE	shortest-path	CAM_TORUM: walkable area with no way in (area of 10912 tiles near 1344 9528)
+runelite-core	1569	3483	0	BLOCKED_TILE	expected	REDWOOD: map icon on an object or label; nearest walkable tile 3 away
+runelite-core	1569	3493	0	BLOCKED_TILE	expected	REDWOOD: map icon on an object or label; nearest walkable tile 3 away
+runelite-core	1603	3508	0	BLOCKED_TILE	expected	WOODCUTTING_GUILD: map icon on an object or label; nearest walkable tile 3 away
+runelite-core	1636	3673	0	BLOCKED_TILE	expected	CATACOMBS_OF_KOUREND: map icon on an object or label; nearest walkable tile 3 away
+runelite-core	1673	3832	0	BLOCKED_TILE	expected	MINE_CART_ARCEUUS: map icon on an object or label; nearest walkable tile 3 away
+runelite-core	1798	3107	0	UNREACHABLE	unclear	FORTIS_COLOSSEUM_SURFACE: small enclosed pocket (area of 22 tiles near 1797 3097)
+runelite-core	1826	5392	0	NO_MAP_DATA	expected	ANCIENT_CAVERN_SOUTH: map icon with nothing walkable within 12 tiles
+runelite-core	1840	5397	0	NO_MAP_DATA	expected	ANCIENT_CAVERN_MIDDLE: map icon with nothing walkable within 12 tiles
+runelite-core	1847	5414	0	NO_MAP_DATA	expected	ANCIENT_CAVERN_NORTH: map icon with nothing walkable within 12 tiles
+runelite-core	1936	9020	0	NO_MAP_DATA	expected	MYTHS_GUILD: map icon drawn on plane 0; walkable on plane 1
+runelite-core	1977	9041	0	NO_MAP_DATA	expected	OGRESS_SETTLEMENT: map icon drawn on plane 0; walkable on plane 1
+runelite-core	2061	2720	0	UNREACHABLE	shortest-path	MAPLE_YEW: walkable area with no way in (area of 660 tiles near 2057 2721)
+runelite-core	2074	2723	0	BLOCKED_TILE	shortest-path	MAPLE_YEW: walkable area with no way in (area of 660 tiles near 2057 2721)
+runelite-core	2077	2707	0	BLOCKED_TILE	expected	map icon on an object or label; nearest walkable tile 2 away
+runelite-core	2083	2732	0	UNREACHABLE	unclear	SHIPYARD_RETURN: small enclosed pocket (area of 7 tiles near 2083 2732)
+runelite-core	2086	2737	0	BLOCKED_TILE	shortest-path	MAPLE_YEW: walkable area with no way in (area of 662 tiles near 2057 2721)
+runelite-core	2112	5074	0	BLOCKED_TILE	expected	BRAINDEATH_ISLAND: map icon on an object or label; nearest walkable tile 2 away
+runelite-core	2124	10342	0	NO_MAP_DATA	expected	LUNAR_ISLE_5: map icon with nothing walkable within 12 tiles
+runelite-core	2125	10327	0	NO_MAP_DATA	expected	LUNAR_ISLE_4: map icon with nothing walkable within 12 tiles
+runelite-core	2137	3899	0	UNREACHABLE	shortest-path	LUNAR_ISLE_TO_PIRATES_COVE: walkable area with no way in (area of 121 tiles near 2136 3891)
+runelite-core	2140	10318	0	NO_MAP_DATA	expected	LUNAR_ISLE_3: map icon with nothing walkable within 12 tiles
+runelite-core	2161	5061	0	BLOCKED_TILE	test-account	BRAINDEATH_ISLAND: Braindeath boat needs Rum Deal progress (varplayer 600)
+runelite-core	2161	5117	0	BLOCKED_TILE	expected	ROW_BOAT_BRAIN_DEATH: map icon on an object or label; nearest walkable tile 4 away
+runelite-core	2163	10347	0	NO_MAP_DATA	expected	LUNAR_ISLE_1: map icon with nothing walkable within 12 tiles
+runelite-core	2165	10325	0	NO_MAP_DATA	expected	LUNAR_ISLE_2: map icon with nothing walkable within 12 tiles
+runelite-core	2172	5074	0	UNREACHABLE	test-account	BRAINDEATH_ISLAND: Braindeath boat needs Rum Deal progress (varplayer 600)
+runelite-core	2221	9003	0	NO_MAP_DATA	expected	SUNBLEAK_CAVE_NORTH: map icon with nothing walkable within 12 tiles
+runelite-core	2224	8977	0	NO_MAP_DATA	expected	SUNBLEAK_CAVE_SOUTH: map icon with nothing walkable within 12 tiles
+runelite-core	2249	9878	0	UNREACHABLE	shortest-path	YNYSDAIL_CAVERN_WEST: walkable area with no way in (area of 1422 tiles near 2244 9867)
+runelite-core	2262	9244	0	BLOCKED_TILE	expected	ISLE_OF_SOULS_DUNGEON_WEST: map icon with nothing walkable within 12 tiles
+runelite-core	2267	9892	0	UNREACHABLE	shortest-path	YNYSDAIL_CAVERN_NORTH: walkable area with no way in (area of 1422 tiles near 2244 9867)
+runelite-core	2279	9237	0	BLOCKED_TILE	expected	ISLE_OF_SOULS_DUNGEON_EAST: map icon with nothing walkable within 12 tiles
+runelite-core	2279	10017	0	BLOCKED_TILE	shortest-path	KRAKEN_BOSS: walkable area with no way in (area of 1072 tiles near 2242 10014)
+runelite-core	2443	5104	0	BLOCKED_TILE	expected	MOR_UL_REK: map icon on an object or label; nearest walkable tile 2 away
+runelite-core	2444	2819	0	BLOCKED_TILE	unclear	MYTH_GUILD_WRATH: small enclosed pocket (area of 35 tiles near 2443 2824)
+runelite-core	2446	2825	0	BLOCKED_TILE	expected	WRATH_ALTAR: map icon on an object or label; nearest walkable tile 2 away
+runelite-core	2465	4427	0	BLOCKED_TILE	test-account	Zanaris magic doors need a diamond the maxed account doesn't carry
+runelite-core	2466	3151	0	BLOCKED_TILE	expected	OBSERVATORY_EAST: map icon on an object or label; nearest walkable tile 4 away
+runelite-core	2476	5077	0	BLOCKED_TILE	expected	MOR_UL_REK: map icon on an object or label; nearest walkable tile 2 away
+runelite-core	2483	4471	0	UNREACHABLE	test-account	FAIRY_RING_ZANARIS_TO_KHARID: Zanaris magic doors need a diamond the maxed account doesn't carry
+runelite-core	2491	4426	0	BLOCKED_TILE	test-account	Zanaris magic doors need a diamond the maxed account doesn't carry
+runelite-core	2495	5118	0	BLOCKED_TILE	test-account	INFERNO: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+runelite-core	2499	5062	0	BLOCKED_TILE	test-account	MOR_UL_REK_SOUTH_WEST: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+runelite-core	2511	3508	0	BLOCKED_TILE	expected	ANCIENT_CAVERN: map icon on an object or label; nearest walkable tile 3 away
+runelite-core	2513	5074	0	BLOCKED_TILE	test-account	MOR_UL_REK_SOUTH_EAST: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+runelite-core	2520	3740	0	BLOCKED_TILE	expected	WATERBIRTH: map icon on an object or label; nearest walkable tile 2 away
+runelite-core	2537	5086	0	BLOCKED_TILE	test-account	MOR_UL_REK: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+runelite-core	2540	2213	0	BLOCKED_TILE	test-account	WYRMSCRAIG_CAVERN_C: needs Varlamore quest progress (varbits 15767/15759)
+runelite-core	2540	7766	0	UNREACHABLE	test-account	VAMPYRIUM_WEST: Darkmeyer/Castle Drakan: needs Sins of the Father progress (varbit 15464)
+runelite-core	2544	5111	0	UNREACHABLE	test-account	TZHAAR_KET_RAKS_CHALLENGES: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+runelite-core	2545	10143	0	UNREACHABLE	unclear	WATERBIRTH_SUBLEVELS: small enclosed pocket (area of 10 tiles near 2543 10142)
+runelite-core	2554	5130	0	UNREACHABLE	test-account	GHOMMALS_HILT_MORULREK: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+runelite-core	2562	2203	0	BLOCKED_TILE	shortest-path	WYRMSCRAIG_CAVERN_E: blocked target at sea: routes don't snap onto sea tiles beside it
+runelite-core	2564	7772	0	UNREACHABLE	test-account	VAMPYRIUM_EAST: Darkmeyer/Castle Drakan: needs Sins of the Father progress (varbit 15464)
+runelite-core	2567	7735	0	UNREACHABLE	test-account	VAMPYRIUM: Darkmeyer/Castle Drakan: needs Sins of the Father progress (varbit 15464)
+runelite-core	2588	6435	0	UNREACHABLE	test-account	RING_OF_SHADOWS_LASSAR_UNDERCITY: Lassar Undercity: needs Desert Treasure II progress (varbit 15126)
+runelite-core	2592	6424	0	BLOCKED_TILE	test-account	TELEPORTER_THE_PALACE: Lassar Undercity: needs Desert Treasure II progress (varbit 15126)
+runelite-core	2598	6341	0	UNREACHABLE	test-account	TELEPORTER_SOUTHERN_SCIENCE_DISTRICT: Lassar Undercity: needs Desert Treasure II progress (varbit 15126)
+runelite-core	2599	7780	0	UNREACHABLE	test-account	BLOODWOOD: Darkmeyer/Castle Drakan: needs Sins of the Father progress (varbit 15464)
+runelite-core	2609	3444	0	BLOCKED_TILE	shortest-path	FISHING_GUILD_PLATFORM: walkable area with no way in (area of 77 tiles near 2607 3441)
+runelite-core	2610	6379	0	UNREACHABLE	test-account	TELEPORTER_NORTHERN_SCIENCE_DISTRICT: Lassar Undercity: needs Desert Treasure II progress (varbit 15126)
+runelite-core	2613	3439	0	BLOCKED_TILE	shortest-path	ROW_BOAT_FISHING_GUILD: walkable area with no way in (area of 77 tiles near 2607 3441)
+runelite-core	2616	6417	0	UNREACHABLE	test-account	TELEPORTER_THE_PLAZA: Lassar Undercity: needs Desert Treasure II progress (varbit 15126)
+runelite-core	2617	3444	0	BLOCKED_TILE	shortest-path	FISHING_GUILD_PLATFORM: walkable area with no way in (area of 77 tiles near 2607 3441)
+runelite-core	2632	2648	0	BLOCKED_TILE	shortest-path	PEST_CONTROL_VETERAN: blocked target at sea: routes don't snap onto sea tiles beside it
+runelite-core	2638	2641	0	BLOCKED_TILE	shortest-path	PEST_CONTROL_INTERMEDIATE: blocked target at sea: routes don't snap onto sea tiles beside it
+runelite-core	2638	4041	0	BLOCKED_TILE	expected	PENGUIN_AGILITY_COURSE: map icon drawn on plane 0; walkable on plane 1, 3
+runelite-core	2642	6434	0	BLOCKED_TILE	test-account	TELEPORTER_WESTERN_RESIDENTIAL_DISTRICT: Lassar Undercity: needs Desert Treasure II progress (varbit 15126)
+runelite-core	2651	6405	0	UNREACHABLE	test-account	TELEPORTER_THE_CATHEDRAL: Lassar Undercity: needs Desert Treasure II progress (varbit 15126)
+runelite-core	2653	7845	0	UNREACHABLE	test-account	VAMPYRIUM_NORTH: Darkmeyer/Castle Drakan: needs Sins of the Father progress (varbit 15464)
+runelite-core	2657	3988	0	BLOCKED_TILE	shortest-path	ICEBERG_TO_RELLEKKA: walkable area with no way in (area of 1822 tiles near 2625 4031)
+runelite-core	2660	2637	0	BLOCKED_TILE	shortest-path	PEST_CONTROL_NOVICE: blocked target at sea: routes don't snap onto sea tiles beside it
+runelite-core	2686	9882	0	BLOCKED_TILE	expected	KEY_MASTER_SCROLL: map icon on an object or label; nearest walkable tile 4 away
+runelite-core	2690	6415	0	UNREACHABLE	test-account	TELEPORTER_EASTERN_RESIDENTIAL_DISTRICT: Lassar Undercity: needs Desert Treasure II progress (varbit 15126)
+runelite-core	2696	7823	0	UNREACHABLE	test-account	BLOODWOOD: Darkmeyer/Castle Drakan: needs Sins of the Father progress (varbit 15464)
+runelite-core	2698	8785	0	NO_MAP_DATA	expected	CHARRED_DUNGEON: map icon with nothing walkable within 12 tiles
+runelite-core	2752	2742	0	UNREACHABLE	unclear	APE_ATOLL_AGILITY_COURSE: small enclosed pocket (area of 4 tiles near 2751 2741)
+runelite-core	2788	8781	0	NO_MAP_DATA	expected	CHARRED_DUNGEON: map icon with nothing walkable within 12 tiles
+runelite-core	2800	3615	0	BLOCKED_TILE	expected	FREMENNIK_SLAYER_DUNGEON_OUTSIDE: map icon on an object or label; nearest walkable tile 4 away
+runelite-core	2802	8598	0	NO_MAP_DATA	expected	WYRMSCRAIG_CAVERN: map icon with nothing walkable within 12 tiles
+runelite-core	2807	8593	0	NO_MAP_DATA	expected	WYRMSCRAIG_CAVERN: map icon with nothing walkable within 12 tiles
+runelite-core	2967	4384	0	NO_MAP_DATA	expected	CORPOREAL_BEAST: map icon drawn on plane 0; walkable on plane 2
+runelite-core	3035	2834	0	UNREACHABLE	expected	TEMPOROSS: minigame area
+runelite-core	3036	2868	0	BLOCKED_TILE	expected	TEMPOROSS: minigame area
+runelite-core	3045	2826	0	UNREACHABLE	expected	TEMPOROSS: minigame area
+runelite-core	3047	2829	0	BLOCKED_TILE	shortest-path	TEMPOROSS: blocked target at sea: routes don't snap onto sea tiles beside it
+runelite-core	3047	2874	0	UNREACHABLE	expected	TEMPOROSS: minigame area
+runelite-core	3050	2867	0	UNREACHABLE	expected	TEMPOROSS: minigame area
+runelite-core	3087	3119	0	BLOCKED_TILE	expected	TUTORIAL_ISLAND_W: Tutorial Island: can't return
+runelite-core	3100	3091	0	BLOCKED_TILE	expected	TUTORIAL_ISLAND: Tutorial Island: can't return
+runelite-core	3110	3126	0	UNREACHABLE	expected	TUTORIAL_ISLAND_E: Tutorial Island: can't return
+runelite-core	3145	2843	0	BLOCKED_TILE	shortest-path	FERRY_AL_KHARID: blocked target at sea: routes don't snap onto sea tiles beside it
+runelite-core	3180	6083	0	BLOCKED_TILE	shortest-path	CHARTER_PRIFDDINAS_INSTANCE: walkable area with no way in (area of 2477 tiles near 3153 6166)
+runelite-core	3185	6027	0	UNREACHABLE	shortest-path	IORWERTH_CAMP_NORTH_INSIDE: walkable area with no way in (area of 6521 tiles near 3136 5952)
+runelite-core	3186	6102	0	BLOCKED_TILE	expected	map icon on an object or label; nearest walkable tile 3 away
+runelite-core	3187	6123	0	BLOCKED_TILE	expected	map icon on an object or label; nearest walkable tile 3 away
+runelite-core	3187	6167	0	UNREACHABLE	shortest-path	GWENITH_PRIFDDINAS_MAP: walkable area with no way in (area of 2481 tiles near 3153 6166)
+runelite-core	3223	12505	1	NO_MAP_DATA	expected	THE_GAUNTLET: map icon with nothing walkable within 12 tiles
+runelite-core	3224	6014	0	BLOCKED_TILE	shortest-path	IORWERTH_CAMP_CAVE_PRIF: walkable area with no way in (area of 1110 tiles near 3188 6025)
+runelite-core	3233	6179	0	UNREACHABLE	shortest-path	MAPLE: walkable area with no way in (area of 2481 tiles near 3153 6166)
+runelite-core	3239	5997	0	BLOCKED_TILE	expected	IORWERTH_CAMP_INSIDE: map icon on an object or label; nearest walkable tile 2 away
+runelite-core	3245	9500	0	NO_MAP_DATA	expected	TEARS_OF_GUTHIX: map icon drawn on plane 0; walkable on plane 2
+runelite-core	3250	6182	0	BLOCKED_TILE	shortest-path	walkable area with no way in (area of 3720 tiles near 3153 6166)
+runelite-core	3257	9517	0	NO_MAP_DATA	expected	TEARS_OF_GUTHIX: map icon drawn on plane 0; walkable on plane 2
+runelite-core	3258	6180	0	UNREACHABLE	shortest-path	walkable area with no way in (area of 3720 tiles near 3153 6166)
+runelite-core	3258	6197	0	UNREACHABLE	shortest-path	walkable area with no way in (area of 3720 tiles near 3153 6166)
+runelite-core	3288	2795	0	BLOCKED_TILE	expected	PHARAOHS_SCEPTRE_JALSAVRAH: map icon drawn on plane 0; walkable on plane 1
+runelite-core	3292	3850	0	BLOCKED_TILE	expected	CALLISTOS_DEN: map icon on an object or label; nearest walkable tile 2 away
+runelite-core	3293	6005	0	BLOCKED_TILE	expected	ISAFDAR_NORTH_EAST_INSIDE: map icon on an object or label; nearest walkable tile 2 away
+runelite-core	3293	6160	0	BLOCKED_TILE	shortest-path	GWENITH_HUNTER_AREA_INSIDE: walkable area with no way in (area of 2481 tiles near 3153 6166)
+runelite-core	3295	12387	0	BLOCKED_TILE	expected	TRAHEARN: map icon with nothing walkable within 12 tiles
+runelite-core	3296	8861	0	UNREACHABLE	shortest-path	CORAL: walkable area with no way in (area of 1418 tiles near 3276 8843)
+runelite-core	3336	5967	0	BLOCKED_TILE	shortest-path	UNDERGROUND_PASS_TIRANNWN_PRIF: walkable area with no way in (area of 365 tiles near 3288 5957)
+runelite-core	3346	6021	0	UNREACHABLE	shortest-path	ARANDAR_PRIFDDINAS_MAP: walkable area with no way in (area of 2134 tiles near 3301 6013)
+runelite-core	3358	9240	0	BLOCKED_TILE	expected	TOMBS_OF_AMASCUT: map icon on an object or label; nearest walkable tile 8 away
+runelite-core	3407	2848	0	BLOCKED_TILE	expected	SCABARAS_DUNGEON: map icon drawn on plane 0; walkable on plane 1
+runelite-core	3472	3192	0	UNREACHABLE	unclear	BURGH_DE_ROTT_SOUTH: open water that doesn't route even with the maxed account's boats
+runelite-core	3486	3182	0	UNREACHABLE	unclear	BURGH_DE_ROTT_SOUTH: open water that doesn't route even with the maxed account's boats
+runelite-core	3522	3168	0	BLOCKED_TILE	shortest-path	ROW_BOAT_BURGH_DE_ROTT: blocked target at sea: routes don't snap onto sea tiles beside it
+runelite-core	3553	3177	0	UNREACHABLE	unclear	BURGH_DE_ROTT_SOUTH: open water that doesn't route even with the maxed account's boats
+runelite-core	3557	3358	0	BLOCKED_TILE	shortest-path	DRAKANS_MEDALLION_CASTLE_DRAKAN: walkable area with no way in (area of 1032 tiles near 3535 3346)
+runelite-core	3559	3173	0	UNREACHABLE	unclear	BURGH_DE_ROTT_SOUTH: open water that doesn't route even with the maxed account's boats
+runelite-core	3614	3856	0	UNREACHABLE	unclear	SPIRIT_TREE: open water that doesn't route even with the maxed account's boats
+runelite-core	3625	9717	0	BLOCKED_TILE	expected	TRUE_BLOOD_ALTAR: map icon on an object or label; nearest walkable tile 12 away
+runelite-core	3653	3386	1	BLOCKED_TILE	expected	HALLOWED_SEPULCHRE: map icon on an object or label; nearest walkable tile 5 away
+runelite-core	3662	3781	0	BLOCKED_TILE	expected	SULLIUSCEP: map icon on an object or label; nearest walkable tile 2 away
+runelite-core	3662	3802	0	BLOCKED_TILE	expected	SULLIUSCEP: map icon on an object or label; nearest walkable tile 3 away
+runelite-core	3677	3733	0	BLOCKED_TILE	shortest-path	SULLIUSCEP: walkable area with no way in (area of 158 tiles near 3669 3742)
+runelite-core	3682	3775	0	UNREACHABLE	shortest-path	SULLIUSCEP: walkable area with no way in (area of 69 tiles near 3673 3766)
+runelite-core	3730	10271	0	UNREACHABLE	shortest-path	SEAWEED: walkable area with no way in (area of 15269 tiles near 3712 10224)
+runelite-core	3743	10295	0	UNREACHABLE	shortest-path	FOSSIL_ISLAND_UNDERWATER: walkable area with no way in (area of 15269 tiles near 3712 10224)
+runelite-core	3759	3902	0	UNREACHABLE	unclear	ROW_BOAT_DIVING_ISLAND: open water that doesn't route even with the maxed account's boats
+runelite-core	3760	3899	0	UNREACHABLE	unclear	UNDERWATER: open water that doesn't route even with the maxed account's boats
+runelite-core	3808	9700	0	UNREACHABLE	shortest-path	DRAKANS_MEDALLION_SLEPE: The Nightmare's lair: only a League teleport leads in; no walking entrance
+runelite-core	3824	3053	0	BLOCKED_TILE	shortest-path	MAHOGANY: blocked target at sea: routes don't snap onto sea tiles beside it
+runelite-core	3888	9749	0	UNREACHABLE	shortest-path	SLEPE_UNDERGROUND: The Nightmare's lair: only a League teleport leads in; no walking entrance
+sea-charting-quest-helper	1188	2822	0	UNREACHABLE	shortest-path	TASK_345: walkable area with no way in (area of 178 tiles near 1182 2820)
+sea-charting-quest-helper	1232	3005	0	BLOCKED_TILE	shortest-path	TASK_353: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	1448	2896	0	BLOCKED_TILE	shortest-path	TASK_351: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	1529	3405	0	BLOCKED_TILE	unclear	TASK_336: small enclosed pocket (area of 27 tiles near 1526 3407)
+sea-charting-quest-helper	1651	3461	0	BLOCKED_TILE	unclear	TASK_314: small enclosed pocket (area of 2 tiles near 1649 3460)
+sea-charting-quest-helper	1656	3304	0	BLOCKED_TILE	unclear	TASK_337: small enclosed pocket (area of 5 tiles near 1656 3302)
+sea-charting-quest-helper	1714	3193	0	BLOCKED_TILE	shortest-path	TASK_315: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	1817	3965	0	BLOCKED_TILE	shortest-path	TASK_169: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	1828	2138	0	BLOCKED_TILE	shortest-path	TASK_302: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	1845	2824	0	BLOCKED_TILE	shortest-path	TASK_298: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	1847	3796	0	BLOCKED_TILE	shortest-path	TASK_189: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	1855	3586	0	BLOCKED_TILE	shortest-path	TASK_188: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	1867	3458	0	UNREACHABLE	unclear	TASK_168: small enclosed pocket (area of 35 tiles near 1861 3460)
+sea-charting-quest-helper	1871	3177	0	BLOCKED_TILE	shortest-path	TASK_340: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	1881	2445	0	UNREACHABLE	unclear	TASK_284: small enclosed pocket (area of 7 tiles near 1878 2444)
+sea-charting-quest-helper	2026	3669	0	BLOCKED_TILE	shortest-path	TASK_161: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2082	2590	0	UNREACHABLE	unclear	TASK_55: small enclosed pocket (area of 25 tiles near 2077 2590)
+sea-charting-quest-helper	2083	3953	0	BLOCKED_TILE	shortest-path	TASK_202: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2118	3158	0	BLOCKED_TILE	shortest-path	TASK_159: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2118	3159	0	BLOCKED_TILE	shortest-path	TASK_146: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2130	3395	0	BLOCKED_TILE	shortest-path	TASK_145: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2133	3589	0	BLOCKED_TILE	shortest-path	TASK_186: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2149	2615	0	BLOCKED_TILE	shortest-path	TASK_88: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2157	3274	0	BLOCKED_TILE	shortest-path	TASK_160: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2170	3773	0	BLOCKED_TILE	shortest-path	TASK_342: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2210	3445	0	BLOCKED_TILE	shortest-path	TASK_185: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2280	3518	0	UNREACHABLE	unclear	TASK_167: small enclosed pocket (area of 5 tiles near 2278 3519)
+sea-charting-quest-helper	2281	2447	0	BLOCKED_TILE	shortest-path	TASK_89: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2289	2712	0	BLOCKED_TILE	shortest-path	TASK_139: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2300	3043	0	BLOCKED_TILE	shortest-path	TASK_141: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2334	2118	0	BLOCKED_TILE	shortest-path	TASK_101: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2341	3790	0	BLOCKED_TILE	shortest-path	TASK_222: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2426	3961	0	BLOCKED_TILE	shortest-path	TASK_204: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2447	3995	0	UNREACHABLE	shortest-path	TASK_225: walkable area with no way in (area of 54 tiles near 2442 3999)
+sea-charting-quest-helper	2460	2881	0	BLOCKED_TILE	shortest-path	TASK_140: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2479	3546	0	BLOCKED_TILE	shortest-path	TASK_197: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2528	3818	0	BLOCKED_TILE	shortest-path	TASK_198: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2587	2593	0	BLOCKED_TILE	shortest-path	TASK_87: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2587	3919	0	BLOCKED_TILE	shortest-path	TASK_206: walkable area with no way in (area of 219 tiles near 2577 3908)
+sea-charting-quest-helper	2594	3644	0	BLOCKED_TILE	shortest-path	TASK_220: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2600	3910	0	BLOCKED_TILE	shortest-path	TASK_223: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2633	3039	0	BLOCKED_TILE	shortest-path	TASK_135: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2634	2882	0	BLOCKED_TILE	shortest-path	TASK_137: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2656	3195	0	BLOCKED_TILE	shortest-path	TASK_43: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2681	2714	0	BLOCKED_TILE	shortest-path	TASK_84: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2681	3134	0	BLOCKED_TILE	shortest-path	TASK_35: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2693	2793	0	BLOCKED_TILE	shortest-path	TASK_85: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2695	2981	0	BLOCKED_TILE	shortest-path	TASK_136: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2702	3151	0	BLOCKED_TILE	shortest-path	TASK_33: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2719	2296	0	BLOCKED_TILE	shortest-path	TASK_103: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2720	3103	0	BLOCKED_TILE	shortest-path	TASK_34: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2726	3855	0	BLOCKED_TILE	shortest-path	TASK_200: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2741	3270	0	BLOCKED_TILE	shortest-path	TASK_29: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2781	2815	0	BLOCKED_TILE	shortest-path	TASK_90: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2783	3882	0	BLOCKED_TILE	shortest-path	TASK_205: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2793	4020	0	BLOCKED_TILE	shortest-path	TASK_226: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2804	2460	0	BLOCKED_TILE	unclear	TASK_86: small enclosed pocket (area of 16 tiles near 2803 2459)
+sea-charting-quest-helper	2864	2311	0	BLOCKED_TILE	shortest-path	TASK_59: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2873	3260	0	BLOCKED_TILE	shortest-path	TASK_22: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2897	3335	0	BLOCKED_TILE	shortest-path	TASK_25: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2902	3965	0	BLOCKED_TILE	shortest-path	TASK_208: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2903	2698	0	BLOCKED_TILE	shortest-path	TASK_56: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2905	3281	0	BLOCKED_TILE	shortest-path	TASK_21: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2912	3213	0	BLOCKED_TILE	shortest-path	TASK_42: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2944	3138	0	BLOCKED_TILE	shortest-path	TASK_6: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2951	3962	0	BLOCKED_TILE	shortest-path	TASK_227: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2973	2994	0	BLOCKED_TILE	unclear	TASK_15: small enclosed pocket (area of 4 tiles near 2971 2993)
+sea-charting-quest-helper	2979	2905	0	BLOCKED_TILE	shortest-path	TASK_57: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	2987	3010	0	BLOCKED_TILE	shortest-path	TASK_7: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3033	2796	0	BLOCKED_TILE	shortest-path	TASK_96: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3054	3051	0	BLOCKED_TILE	shortest-path	TASK_8: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3065	2885	0	BLOCKED_TILE	shortest-path	TASK_97: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3075	2601	0	BLOCKED_TILE	shortest-path	TASK_94: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3079	3231	0	BLOCKED_TILE	shortest-path	TASK_4: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3126	3202	0	BLOCKED_TILE	shortest-path	TASK_5: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3133	3053	0	BLOCKED_TILE	shortest-path	TASK_17: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3143	2770	0	BLOCKED_TILE	shortest-path	TASK_193: walkable area with no way in (area of 130 tiles near 3139 2778)
+sea-charting-quest-helper	3143	2979	0	BLOCKED_TILE	shortest-path	TASK_16: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3182	3136	0	BLOCKED_TILE	shortest-path	TASK_18: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3243	2702	0	BLOCKED_TILE	shortest-path	TASK_276: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3275	2748	0	BLOCKED_TILE	shortest-path	TASK_267: blocked target at sea: routes don't snap onto sea tiles beside it
+sea-charting-quest-helper	3284	2514	0	BLOCKED_TILE	shortest-path	TASK_98: blocked target at sea: routes don't snap onto sea tiles beside it
 shortest-clue	1500	5596	0	UNREACHABLE	shortest-path	walkable lava cave, no transport in
 shortest-clue	1720	3652	1	BLOCKED_TILE	runelite	Haymaker's Arms crate: an obsolete clue (tooling dropped its scenario in c7332160)
 shortest-clue	1856	2415	0	BLOCKED_TILE	expected	Isle of Serpents is not a reachable location yet
@@ -37,3 +268,67 @@ shortest-clue	2222	3331	0	BLOCKED_TILE	shortest-clue	Tirannwn/Prifddinas clue: n
 shortest-clue	2410	4714	0	UNREACHABLE	shortest-path	large walkable cave, no transport in
 shortest-clue	2671	10396	0	UNREACHABLE	shortest-path	rooms 8 tiles from reached rooms behind red door marks: doors likely missing
 shortest-clue	3551	9694	0	UNREACHABLE	expected	Barrows chest room: the tunnels are random, so shortest-path doesn't model them
+slayer-companion	1128	3417	0	UNREACHABLE	test-account	vardorvis--the-stranglewood: Stranglewood: needs Desert Treasure II progress (varbit 15125)
+slayer-companion	1359	9567	0	UNREACHABLE	test-account	lesser-nagua--neypotzli: Neypotzli entrance needs Perilous Moons progress (varbit 9819)
+slayer-companion	1359	9687	0	UNREACHABLE	test-account	cockatrice--neypotzli-earthbound-cavern-moonlight-cockatrice: Neypotzli entrance needs Perilous Moons progress (varbit 9819)
+slayer-companion	1366	9704	0	UNREACHABLE	test-account	wyrms--neypotzli-earthbound-cavern-wyrmlings: Neypotzli entrance needs Perilous Moons progress (varbit 9819)
+slayer-companion	1494	9712	0	UNREACHABLE	test-account	lizards--neypotzli-streambound-cavern: Neypotzli entrance needs Perilous Moons progress (varbit 9819)
+slayer-companion	1759	5189	0	UNREACHABLE	test-account	the-giant-mole--mole-hole: Giant Mole hills need a spade the maxed account doesn't carry
+slayer-companion	2081	6372	0	BLOCKED_TILE	plugin	the-leviathan--the-scar: on a blocked tile, nearest walkable 4 tiles away
+slayer-companion	2146	5098	1	UNREACHABLE	test-account	fever-spiders--braindeath-island: Braindeath boat needs Rum Deal progress (varplayer 600)
+slayer-companion	2262	9852	0	UNREACHABLE	shortest-path	aquanites--ynysdail-cavern: walkable area with no way in (area of 1422 tiles near 2244 9867)
+slayer-companion	2455	4366	0	UNREACHABLE	shortest-path	black-dragons--evil-chicken-s-lair: walkable area with no way in (area of 732 tiles near 2445 4360)
+slayer-companion	2487	5138	0	UNREACHABLE	test-account	tzhaar--tzhaar-city-tzhaar-ket: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+slayer-companion	2490	5101	0	UNREACHABLE	test-account	tzhaar--tzhaar-city-tzhaar-mej: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+slayer-companion	2492	5139	0	UNREACHABLE	test-account	tzhaar--tzhaar-city-tzhaar-xil: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+slayer-companion	2496	5119	0	UNREACHABLE	test-account	tzkal-zuk--the-inferno: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+slayer-companion	2499	5099	0	UNREACHABLE	test-account	tzhaar--mor-ul-rek-inner-city-tzhaar-ket-lvl-221: Mor Ul Rek: vent doors need a fire cape the maxed account doesn't carry
+slayer-companion	2511	7748	0	UNREACHABLE	test-account	vampyres--virer-hunting-ground-venators: Darkmeyer/Castle Drakan: needs Sins of the Father progress (varbit 15464)
+slayer-companion	2550	3043	0	UNREACHABLE	unclear	ogres--gu-tanoth: small enclosed pocket (area of 28 tiles near 2548 3044)
+slayer-companion	2583	7760	0	UNREACHABLE	test-account	vampyres--apsul-hunting-ground-venators: Darkmeyer/Castle Drakan: needs Sins of the Father progress (varbit 15464)
+slayer-companion	2631	8836	0	UNREACHABLE	shortest-path	lesser-demons--charred-dungeon: walkable area with no way in (area of 2981 tiles near 2625 8841)
+slayer-companion	2631	8862	0	UNREACHABLE	shortest-path	hellhounds--charred-dungeon: walkable area with no way in (area of 2981 tiles near 2625 8841)
+slayer-companion	2636	8886	0	UNREACHABLE	shortest-path	fire-giants--charred-dungeon: walkable area with no way in (area of 2981 tiles near 2625 8841)
+slayer-companion	2647	8858	0	UNREACHABLE	shortest-path	black-dragons--charred-dungeon: walkable area with no way in (area of 2981 tiles near 2625 8841)
+slayer-companion	2656	5210	2	UNREACHABLE	test-account	killerwatts--killerwatt-plane: Wizards' Tower rift needs varplayer 32=3
+slayer-companion	2656	6369	0	UNREACHABLE	test-account	the-whisperer--lassar-undercity: Lassar Undercity: needs Desert Treasure II progress (varbit 15126)
+slayer-companion	2666	8864	0	UNREACHABLE	shortest-path	red-dragons--charred-dungeon: walkable area with no way in (area of 2981 tiles near 2625 8841)
+slayer-companion	2678	7850	0	UNREACHABLE	test-account	the-maggot-king--vampyrium-maggot-king-s-lair: Darkmeyer/Castle Drakan: needs Sins of the Father progress (varbit 15464)
+slayer-companion	2696	8885	0	UNREACHABLE	shortest-path	black-demons--charred-dungeon: walkable area with no way in (area of 2981 tiles near 2625 8841)
+slayer-companion	2705	10133	0	UNREACHABLE	test-account	brine-rats--brine-rat-cavern: dig entrance needs a spade (and varbit 3534)
+slayer-companion	2711	8878	0	UNREACHABLE	shortest-path	nechryael--charred-dungeon: walkable area with no way in (area of 2981 tiles near 2625 8841)
+slayer-companion	2726	8882	0	UNREACHABLE	shortest-path	wyrms--charred-dungeon-lava-strykewyrms: walkable area with no way in (area of 2981 tiles near 2625 8841)
+slayer-companion	2862	10462	0	UNREACHABLE	shortest-path	frost-dragons--grimstone-dungeon-west-task-only: walkable area with no way in (area of 1019 tiles near 2845 10457)
+slayer-companion	2900	10462	0	UNREACHABLE	shortest-path	frost-dragons--grimstone-dungeon: walkable area with no way in (area of 575 tiles near 2887 10463)
+slayer-companion	2909	10317	0	UNREACHABLE	unclear	the-phantom-muspah--ghorrock-dungeon: Phantom Muspah area: only teleports lead in
+slayer-companion	3039	6454	0	UNREACHABLE	unclear	duke-sucellus--ghorrock-prison: small enclosed pocket (area of 35 tiles near 3036 6454)
+slayer-companion	3066	10150	0	BLOCKED_TILE	plugin	aviansie--wilderness-god-wars-dungeon: wrong plane: walkable on plane 3
+slayer-companion	3168	9692	0	UNREACHABLE	shortest-path	sourhogs--sourhog-cave: walkable area with no way in (area of 354 tiles near 3154 9700)
+slayer-companion	3178	4616	0	BLOCKED_TILE	plugin	terror-dogs--tarn-s-lair: on a blocked tile, nearest walkable 2 tiles away
+slayer-companion	3630	9813	0	UNREACHABLE	expected	araxytes--araxxor-s-lair: Araxyte web tunnels need an Araxyte slayer task
+slayer-companion	3671	9827	0	BLOCKED_TILE	plugin	araxytes--morytania-spider-cave-main-room: on a blocked tile, nearest walkable 3 tiles away
+slayer-companion	3679	9856	0	UNREACHABLE	expected	araxytes--morytania-spider-cave-northern-room: Araxyte web tunnels need an Araxyte slayer task
+slayer-companion	3683	3706	0	UNREACHABLE	shortest-path	crazy-archaeologists--fossil-island-tar-swamp-deranged-archaeologist: walkable area with no way in (area of 118 tiles near 3676 3708)
+slayer-companion	3694	9817	0	UNREACHABLE	expected	araxytes--morytania-spider-cave-south-eastern-room: Araxyte web tunnels need an Araxyte slayer task
+slayer-companion	3700	9840	0	UNREACHABLE	expected	araxytes--morytania-spider-cave-eastern-room: Araxyte web tunnels need an Araxyte slayer task
+slayer-companion	3849	9749	0	UNREACHABLE	shortest-path	lesser-demons--sisterhood-sanctuary: The Nightmare's lair: only a League teleport leads in; no walking entrance
+slayer-companion	3874	9766	0	UNREACHABLE	shortest-path	pyrefiends--sisterhood-sanctuary: The Nightmare's lair: only a League teleport leads in; no walking entrance
+slayer-companion	3875	4691	0	UNREACHABLE	test-account	scabarites--uzer-mastaba-small-scarabs: needs varbit 11479 progress
+slayer-simplified	1306	3035	1	BLOCKED_TILE	unclear	Crypt of Tonali: small enclosed pocket (area of 13 tiles near 1305 3034)
+slayer-simplified	1435	3131	0	BLOCKED_TILE	unclear	Neypotzli: small enclosed pocket (area of 4 tiles near 1434 3129)
+slayer-simplified	2139	5105	1	BLOCKED_TILE	test-account	Braindeath Island (brewery basement): Braindeath boat needs Rum Deal progress (varplayer 600)
+slayer-simplified	2464	3234	0	BLOCKED_TILE	plugin	Scorpius Shrine: on a blocked tile, nearest walkable 4 tiles away
+slayer-simplified	2525	7762	0	BLOCKED_TILE	shortest-path	Virer Hunting Ground: walkable area with no way in (area of 75 tiles near 2523 7750)
+slayer-simplified	2571	2267	0	BLOCKED_TILE	plugin	Wyrmscraig: on a blocked tile, nearest walkable 4 tiles away
+slayer-simplified	2583	7773	0	BLOCKED_TILE	plugin	Apsul Hunting Ground: on a blocked tile, nearest walkable 2 tiles away
+slayer-simplified	2678	7851	0	BLOCKED_TILE	test-account	Maggot King's Lair: Darkmeyer/Castle Drakan: needs Sins of the Father progress (varbit 15464)
+slayer-simplified	2721	5260	3	BLOCKED_TILE	plugin	Dorgesh-Kaan South Dungeon: wrong plane: walkable on plane 0
+slayer-simplified	2782	9181	0	BLOCKED_TILE	plugin	Temple of Marimbo Dungeon: on a blocked tile, nearest walkable 6 tiles away
+slayer-simplified	2821	3873	0	BLOCKED_TILE	plugin	Trollweiss Mountain: on a blocked tile, nearest walkable 11 tiles away
+slayer-simplified	2872	3652	0	BLOCKED_TILE	plugin	Trollheim - South: on a blocked tile, nearest walkable 6 tiles away
+slayer-simplified	2910	3763	0	BLOCKED_TILE	plugin	God Wars Dungeon: on a blocked tile, nearest walkable 4 tiles away
+slayer-simplified	2940	3900	0	NO_MAP_DATA	plugin	Frozen Waste Plateau: on a blocked tile, nearest walkable 5 tiles away
+slayer-simplified	3292	3851	0	BLOCKED_TILE	plugin	Callisto's Den: on a blocked tile, nearest walkable 3 tiles away
+slayer-simplified	3380	3161	0	BLOCKED_TILE	plugin	Giants' Plateau: on a blocked tile, nearest walkable 2 tiles away
+slayer-simplified	3619	3257	0	UNREACHABLE	shortest-path	Meiyerditch: walkable area with no way in (area of 631 tiles near 3591 3246)
+slayer-simplified	3680	3221	0	BLOCKED_TILE	plugin	Ver Sinhaza: on a blocked tile, nearest walkable 3 tiles away
