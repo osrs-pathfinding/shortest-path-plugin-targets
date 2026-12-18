@@ -1,0 +1,6 @@
+# Same SlayerTask model as turael-skipping. Players can also save their own location per task
+# (not checkable).
+extractors = ["slayer_task"]
+
+[slayer_task]
+files = ["src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java"]

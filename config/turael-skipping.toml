@@ -1,0 +1,5 @@
+# Routes to each SlayerTask's shortest-path point: the explicit one, else its last world map location.
+extractors = ["slayer_task"]
+
+[slayer_task]
+files = ["src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java"]

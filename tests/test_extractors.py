@@ -74,3 +74,22 @@ def test_pattern(tmp_path):
         (3208, 3220, 2, "banks.tsv", 3, "Lumbridge"),
         (3269, 3164, 0, "banks.tsv", 2, "Al Kharid"),
     ]
+
+
+def test_slayer_task(tmp_path):
+    from extractors import slayer_task
+
+    (tmp_path / "Registry.java").write_text(
+        'WorldPoint spectres = saved.getOrDefault("spectres", new WorldPoint(2459, 9791, 0));\n'
+        'Map.entry("a", new SlayerTask("Spectres", Collections.singletonList(spectres), locs("x, y")));\n'
+        'Map.entry("b", new SlayerTask("Cave bugs", List.of(NpcID.BUG), List.of(\n'
+        '    new WorldPoint(3206, 3217, 0), new WorldPoint(2786, 5318, 0)), List.of(), "Info, text"));\n'
+        'Map.entry("c", new SlayerTask("Bats", List.of(1), List.of(new WorldPoint(1, 1, 0)), List.of(),\n'
+        '    new WorldPoint(2715, 5235, 0)));\n')
+    found = [(t.x, t.y, t.z, t.line, t.context)
+             for t in slayer_task.extract(tmp_path, {"slayer_task": {"files": ["Registry.java"]}})]
+    assert found == [
+        (2459, 9791, 0, 2, "Spectres"),
+        (2786, 5318, 0, 3, "Cave bugs"),
+        (2715, 5235, 0, 5, "Bats"),
+    ]

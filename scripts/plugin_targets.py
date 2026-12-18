@@ -251,6 +251,40 @@ def fetch(p):
     return path
 
 
+def version_key(tag):
+    return [int(n) if n.isdigit() else n for n in re.split(r"(\d+)", tag)]
+
+
+def extra_repos(p):
+    """Fetch other repositories a plugin takes its locations from, e.g. RuneLite's own clue data:
+
+        [repos.runelite]
+        url = "https://github.com/runelite/runelite"
+        ref = "latest:runelite-parent-*"    # a tag, branch or commit; latest:<glob> = newest matching tag
+        paths = ["runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/*"]
+
+    saved as <repo>/.repos/<name>, with only `paths` checked out."""
+    repos = plugin_config(p["plugin"]).get("repos", {})
+    for name, spec in repos.items():
+        ref = spec["ref"]
+        if ref.startswith("latest:"):
+            out = git("ls-remote", "--tags", "--refs", spec["url"], f"refs/tags/{ref[len('latest:'):]}").stdout
+            tags = [line.split("refs/tags/", 1)[1] for line in out.splitlines() if "refs/tags/" in line]
+            if not tags:
+                raise OSError(f"no tag matches {ref} in {spec['url']}")
+            ref = max(tags, key=version_key)
+        path = REPOS / p["plugin"] / ".repos" / name
+        if not (path / ".git").exists():
+            path.mkdir(parents=True, exist_ok=True)
+            git("init", "-q", cwd=path)
+            git("remote", "add", "origin", spec["url"], cwd=path)
+        git("sparse-checkout", "set", "--no-cone", *spec.get("paths", ["*"]), cwd=path)
+        git("fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", ref, cwd=path)
+        git("checkout", "-q", "--force", "FETCH_HEAD", cwd=path)
+        (path.parent / f"{name}.ref").write_text(ref + "\n")
+    return len(repos)
+
+
 def download(p):
     """Fetch the data a plugin downloads at runtime: `downloads = {"<name>" = "<url>"}` in its config,
     saved as <repo>/.downloads/<name> so extractors find it like any other file. Refreshed every run,
@@ -273,6 +307,7 @@ def cmd_fetch(args):
         try:
             fetch(p)
             download(p)
+            extra_repos(p)
         except subprocess.CalledProcessError as e:
             failed.append((p["plugin"], e.stderr.strip()))
         except OSError as e:
@@ -317,22 +352,26 @@ def integration_files(repo):
 
 
 def cmd_extract(args):
+    unfetched = []
     for p in selected(args):
         repo = REPOS / p["plugin"]
         if not (repo / ".git").exists():
-            print(f"{p['plugin']}: not fetched; run fetch first", file=sys.stderr)
+            unfetched.append(p["plugin"])
             continue
         config = plugin_config(p["plugin"])
         if config.get("skip"):
             (TARGETS / f"{p['plugin']}.tsv").unlink(missing_ok=True)
             print(f"{p['plugin']}: skipped ({config['skip']})")
             continue
+        include = config.get("include", [])
         exclude = config.get("exclude", [])
         names = config.get("extractors", ["worldpoint"])
         rows = {}
         for name in names:
             for t in extractors.get(name)(repo, config):
                 rel = t.file
+                if include and not any(fnmatch.fnmatch(rel, pattern) for pattern in include):
+                    continue
                 if any(fnmatch.fnmatch(rel, pattern) for pattern in exclude):
                     continue
                 key = (t.x, t.y, t.z, t.group)
@@ -344,6 +383,9 @@ def cmd_extract(args):
         ordered = sorted(rows.values(), key=lambda r: (r["file"], int(r["line"]), r["x"], r["y"], r["z"], r["group"]))
         write_tsv(TARGETS / f"{p['plugin']}.tsv", TARGET_FIELDS, ordered)
         print(f"{p['plugin']}: {len(ordered)} points")
+    if unfetched:
+        print(f"{len(unfetched)} plugins not fetched yet, so not extracted (run fetch): {', '.join(unfetched)}",
+              file=sys.stderr)
 
 
 # ---------------------------------------------------------------- points

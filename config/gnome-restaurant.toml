@@ -1,0 +1,8 @@
+# Routes to the customer's fixed tile (Customer enum, CustomerLocation.fixed), Garkor's fixed tiles,
+# or the live NPC's position (not checkable).
+extractors = ["pattern", "worldpoint"]
+include = ["src/main/java/io/github/mmagicala/gnomeRestaurant/order/*"]
+
+[[pattern]]
+files = ["src/main/java/io/github/mmagicala/gnomeRestaurant/order/Customer.java"]
+regex = '"(?P<label>[^"]+)", CustomerLocation\.fixed\(NpcID\.\w+, (?P<x>\d+), (?P<y>\d+)(?:, (?P<z>\d+))?\)'

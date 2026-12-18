@@ -1,0 +1,11 @@
+# Routes to the current clue's location(s) as RuneLite's built-in Clue Scroll plugin gives them, so
+# the points are the WorldPoints in RuneLite's clue classes, at the newest RuneLite release.
+# STASH units are where emote clue items are stored, not where the clue is solved.
+extractors = ["worldpoint"]
+include = [".repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/*"]
+exclude = ["*/STASHUnit.java"]
+
+[repos.runelite]
+url = "https://github.com/runelite/runelite"
+ref = "latest:runelite-parent-*"
+paths = ["runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/*"]

@@ -1,0 +1,2 @@
+# Routes to the player's preferred location for the current rumour: a RumourLocation enum entry.
+include = ["src/main/java/com/geel/hunterrumours/enums/RumourLocation.java"]

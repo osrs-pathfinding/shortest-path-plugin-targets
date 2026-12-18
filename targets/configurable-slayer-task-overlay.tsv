@@ -1,0 +1,113 @@
+x	y	z	file	line	context	group	extractor	count
+2459	9791	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	176	Aberrant spectres		slayer_task	1
+1662	10081	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	181	Abyssal demons		slayer_task	1
+2006	4950	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	186	Ankous		slayer_task	1
+2262	9846	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	191	Aquanites		slayer_task	1
+3679	9838	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	196	Araxytes		slayer_task	1
+2847	5269	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	201	Aviansie		slayer_task	1
+3032	3681	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	206	Bandits		slayer_task	1
+3444	3540	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	211	Banshees		slayer_task	1
+2744	10011	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	216	Basilisks		slayer_task	1
+3363	3480	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	221	Bats		slayer_task	1
+1246	3479	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	226	Bears		slayer_task	1
+2451	3534	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	236	Black demons		slayer_task	1
+2836	9824	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	241	Black dragons		slayer_task	1
+3020	3507	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	246	Black knights		slayer_task	1
+2452	9818	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	251	Bloodvelds		slayer_task	1
+2895	9769	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	256	Blue dragons		slayer_task	1
+2746	3729	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	261	Brine rats		slayer_task	1
+1970	5026	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	266	Catablepon		slayer_task	1
+2715	5235	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	271	Cave bugs		slayer_task	1
+2789	9995	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	276	Cave crawlers		slayer_task	1
+3814	9446	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	281	Cave horrors		slayer_task	1
+2730	5234	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	286	Cave slimes		slayer_task	2
+2277	10002	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	291	Cave kraken		slayer_task	1
+3113	9928	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	296	Chaos druids		slayer_task	1
+2793	10033	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	301	cockatrice		slayer_task	1
+2925	3282	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	306	Cows		slayer_task	1
+3712	3860	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	311	Crabs		slayer_task	1
+3418	3541	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	316	Crawling hands		slayer_task	1
+3358	2921	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	321	Crocodiles		slayer_task	1
+1393	9742	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	326	Custodian stalkers		slayer_task	1
+2508	3640	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	331	Dagannoths		slayer_task	1
+1993	4654	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	336	Dark beasts		slayer_task	1
+3022	3625	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	341	Dark warriors		slayer_task	1
+3343	2787	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	346	Dogs		slayer_task	1
+1163	10200	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	351	Drakes		slayer_task	1
+1709	10013	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	356	Dust devils		slayer_task	1
+3021	3455	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	361	Dwarves		slayer_task	1
+3123	9991	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	366	Earth warriors		slayer_task	1
+2040	4636	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	371	Elves		slayer_task	1
+3195	3643	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	376	Ents		slayer_task	1
+2150	5096	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	381	Fever spiders		slayer_task	1
+1626	10057	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	386	Fire giants		slayer_task	1
+1947	5093	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	391	Flesh crawlers		slayer_task	1
+3612	10251	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	396	Fossil island wyvern		slayer_task	1
+2898	10462	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	401	Frost dragons		slayer_task	1
+3419	3546	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	406	Gargoyles		slayer_task	1
+1692	10060	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	411	Ghosts		slayer_task	1
+3436	3461	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	416	Ghouls		slayer_task	1
+3248	3233	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	421	Goblins		slayer_task	1
+1303	9982	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	426	Greater demons		slayer_task	1
+3119	3688	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	430	Green dragons		slayer_task	1
+3115	8871	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	435	Gryphons		slayer_task	1
+1714	2911	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	440	Harpie bug swarms		slayer_task	1
+2413	9785	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	445	Hellhounds		slayer_task	1
+1664	10067	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	450	Hill giants		slayer_task	1
+1833	3604	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	455	Hobgoblins		slayer_task	1
+1312	10239	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	460	Hydras		slayer_task	1
+3008	3476	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	465	Icefiends		slayer_task	1
+2963	9566	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	470	Ice giants		slayer_task	1
+3050	9581	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	475	Ice warriors		slayer_task	1
+3437	3564	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	480	Infernal mages		slayer_task	1
+1686	9995	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	485	Jellies		slayer_task	1
+3749	2968	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	490	Jungle horrors		slayer_task	1
+3388	9502	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	495	Kalphites		slayer_task	1
+3110	3355	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	500	Killerwatts		slayer_task	1
+2709	9937	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	505	Kurasks		slayer_task	1
+3204	3817	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	510	Lava dragons		slayer_task	1
+1309	10084	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	515	Lesser demons		slayer_task	1
+1357	9565	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	520	Lesser nagua		slayer_task	1
+1291	3655	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	525	Lizardmen		slayer_task	1
+1181	10142	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	530	Lizards		slayer_task	1
+2961	9783	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	535	Magic axes		slayer_task	1
+3168	3589	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	540	Mammoth		slayer_task	1
+1832	5401	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	545	Metal dragons		slayer_task	1
+1877	5216	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	550	Minotaurs		slayer_task	1
+2998	3113	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	555	Mogres		slayer_task	1
+2787	3000	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	565	Monkeys		slayer_task	1
+1688	10048	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	570	Moss giants		slayer_task	1
+1694	10080	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	575	Nechryael		slayer_task	1
+2508	3102	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	580	Ogres		slayer_task	1
+2384	4424	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	585	Otherworldly beings		slayer_task	1
+2995	9576	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	590	Pirates		slayer_task	1
+2248	2951	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	595	Pyrefiends		slayer_task	1
+1343	3486	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	600	Rats		slayer_task	1
+2750	3151	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	605	Red dragons		slayer_task	1
+3070	3740	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	610	Revenants		slayer_task	1
+2800	10017	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	615	Rockslugs		slayer_task	1
+3286	3932	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	620	Rogues		slayer_task	1
+3317	2797	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	625	Minions of Scabaras		slayer_task	1
+3047	9781	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	630	Scorpions		slayer_task	1
+2600	10272	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	635	Sea snakes		slayer_task	1
+1604	10039	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	640	Shades		slayer_task	1
+2700	9775	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	645	Shadow warriors		slayer_task	1
+3063	9548	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	650	Skeletal wyverns		slayer_task	1
+3372	9746	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	655	Skeletons		slayer_task	1
+2400	9435	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	660	Smoke devils		slayer_task	1
+3167	9696	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	665	Sourhogs		slayer_task	1
+3165	3246	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	670	Spiders		slayer_task	1
+2867	5304	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	675	Spiritual creatures		slayer_task	1
+2110	3934	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	680	Suqahs		slayer_task	1
+3445	3231	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	685	Terror dogs		slayer_task	1
+1238	3520	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	690	Trolls		slayer_task	1
+2723	10001	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	695	Turoth		slayer_task	1
+2446	5136	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	700	TzHaar		slayer_task	1
+3598	3355	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	705	Vampyres		slayer_task	1
+3163	9551	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	710	Wall beasts		slayer_task	1
+2215	3088	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	715	Warped creatures		slayer_task	1
+1740	5348	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	720	Waterfiends		slayer_task	1
+2913	5348	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	725	Werewolves		slayer_task	1
+2836	3496	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	730	Wolves		slayer_task	1
+1272	10183	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	735	Wyrms		slayer_task	1
+2417	4465	0	src/main/java/com/mathiaslj/configurableslayertaskoverlay/SlayerTaskRegistry.java	745	Mutated zygomites		slayer_task	1

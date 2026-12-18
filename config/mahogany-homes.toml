@@ -1,0 +1,2 @@
+# Routes to the current contract's house: the location in the Home enum.
+include = ["src/main/java/thestonedturtle/mahoganyhomes/Home.java"]
