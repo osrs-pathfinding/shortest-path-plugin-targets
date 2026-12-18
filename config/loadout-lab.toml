@@ -1,0 +1,8 @@
+# Mob spawn points, packed as shortest-path packs them. All of a mob's points go in one message and
+# shortest-path walks to the nearest, so one unreachable spawn among many doesn't break the link.
+extractors = ["json"]
+
+[[json]]
+files = ["src/main/resources/com/ll/data/mob_locations.json"]
+packed = true
+grouped = true

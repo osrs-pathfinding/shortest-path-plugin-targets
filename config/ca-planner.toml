@@ -1,0 +1,8 @@
+# places.tsv: where each boss is, for the route plugins. Only a row's first tile is routed to; a second
+# tile on the same row is past the point the route plugins can reach, on purpose. tiles.tsv holds
+# fight tiles that are marked, not routed to.
+extractors = ["pattern"]
+
+[[pattern]]
+files = ["src/main/resources/com/caplanner/places.tsv"]
+regex = '^(?P<label>[^#\t][^\t]*)\t(?P<x>\d+)\t(?P<y>\d+)\t(?P<z>\d+)'

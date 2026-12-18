@@ -1,0 +1,7 @@
+# Slayer master locations, as bare x, y ints in the SlayerMaster enum (plane 0). Mortimer's location
+# is learnt in game and isn't extracted.
+extractors = ["pattern"]
+
+[[pattern]]
+files = ["src/main/java/slayertaskodds/SlayerMaster.java"]
+regex = '^\s*[A-Z_]+\("(?P<label>[^"]+)", "[^"]+", (?P<x>\d+), (?P<y>\d+)\)'

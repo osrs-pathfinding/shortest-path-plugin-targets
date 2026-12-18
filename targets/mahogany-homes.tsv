@@ -1,13 +1,13 @@
-x	y	z	file	line	context	extractor	count
-2621	3292	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	40	JESS	worldpoint	1
-2659	3322	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	42	NOELLA	worldpoint	1
-2613	3316	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	44	ROSS	worldpoint	1
-3038	3364	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	48	LARRY	worldpoint	1
-3038	3344	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	50	NORMAN	worldpoint	1
-3047	3345	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	52	TAU	worldpoint	1
-1750	3534	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	56	BARBARA	worldpoint	1
-1785	3592	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	58	LEELA	worldpoint	1
-1766	3621	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	60	MARIAH	worldpoint	1
-3238	3486	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	64	BOB	worldpoint	1
-3239	3450	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	66	JEFF	worldpoint	1
-3235	3384	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	68	SARAH	worldpoint	1
+x	y	z	file	line	context	group	extractor	count
+2621	3292	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	40	JESS		worldpoint	1
+2659	3322	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	42	NOELLA		worldpoint	1
+2613	3316	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	44	ROSS		worldpoint	1
+3038	3364	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	48	LARRY		worldpoint	1
+3038	3344	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	50	NORMAN		worldpoint	1
+3047	3345	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	52	TAU		worldpoint	1
+1750	3534	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	56	BARBARA		worldpoint	1
+1785	3592	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	58	LEELA		worldpoint	1
+1766	3621	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	60	MARIAH		worldpoint	1
+3238	3486	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	64	BOB		worldpoint	1
+3239	3450	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	66	JEFF		worldpoint	1
+3235	3384	0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	68	SARAH		worldpoint	1

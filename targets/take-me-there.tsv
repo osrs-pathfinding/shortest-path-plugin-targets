@@ -1,1 +1,1057 @@
-x	y	z	file	line	context	extractor	count
+x	y	z	file	line	context	group	extractor	count
+1266	3730	0	src/main/resources/takemethere/allotments.json	5	Farming Guild		json	2
+3794	2836	0	src/main/resources/takemethere/allotments.json	12	Harmony Island		json	2
+3602	3526	0	src/main/resources/takemethere/allotments.json	19	Morytania, West of Port Phasmatys		json	6
+2667	3375	0	src/main/resources/takemethere/allotments.json	26	North of Ardougne		json	3
+2810	3464	0	src/main/resources/takemethere/allotments.json	33	North of Catherby		json	3
+3291	6100	0	src/main/resources/takemethere/allotments.json	40	Prifddinas		json	2
+3055	3308	0	src/main/resources/takemethere/allotments.json	47	South of Falador		json	3
+1735	3555	0	src/main/resources/takemethere/allotments.json	54	South-west corner of Hosidius		json	3
+1586	3099	0	src/main/resources/takemethere/allotments.json	61	West of Civitas illa Fortis		json	3
+3269	3167	0	src/main/resources/takemethere/banks.json	5	Al Kharid		json	1
+1399	9315	0	src/main/resources/takemethere/banks.json	12	Alchemical Society chest		json	1
+1399	2927	0	src/main/resources/takemethere/banks.json	19	Aldarin		json	1
+2781	2784	0	src/main/resources/takemethere/banks.json	26	Ape Atoll		json	1
+1630	3745	0	src/main/resources/takemethere/banks.json	33	Arceuus		json	1
+2617	3333	0	src/main/resources/takemethere/banks.json	40	Ardougne north		json	1
+2653	3284	0	src/main/resources/takemethere/banks.json	47	Ardougne south		json	1
+1416	3352	0	src/main/resources/takemethere/banks.json	54	Auburnvale		json	1
+2537	3574	0	src/main/resources/takemethere/banks.json	61	Barbarian Outpost chest		json	1
+2931	10195	0	src/main/resources/takemethere/banks.json	68	Blast Furnace		json	1
+1479	3857	0	src/main/resources/takemethere/banks.json	75	Blast mine chests		json	2
+2097	3689	0	src/main/resources/takemethere/banks.json	82	Buccaneers' Haven chest		json	1
+3496	3211	0	src/main/resources/takemethere/banks.json	89	Burgh de Rott		json	2
+1452	9568	1	src/main/resources/takemethere/banks.json	96	Cam Torum		json	1
+2978	5799	0	src/main/resources/takemethere/banks.json	103	Camdozaal chest		json	1
+2757	3478	0	src/main/resources/takemethere/banks.json	110	Camelot PvP chest		json	1
+3512	3478	0	src/main/resources/takemethere/banks.json	117	Canifis		json	2
+2445	3081	0	src/main/resources/takemethere/banks.json	124	Castle Wars lobby chest		json	1
+2810	3442	0	src/main/resources/takemethere/banks.json	131	Catherby		json	1
+1234	3573	0	src/main/resources/takemethere/banks.json	138	Chambers of Xeric lobby chest		json	1
+1717	3463	0	src/main/resources/takemethere/banks.json	145	Charcoal camp chest		json	1
+3149	3448	0	src/main/resources/takemethere/banks.json	152	Cook's Guild		json	1
+2570	2865	0	src/main/resources/takemethere/banks.json	159	Corsair Cove		json	1
+2936	3280	0	src/main/resources/takemethere/banks.json	166	Crafting Guild chest		json	1
+3219	9623	0	src/main/resources/takemethere/banks.json	173	Culinaromancer’s Chest		json	1
+3602	3366	0	src/main/resources/takemethere/banks.json	180	Darkmeyer		json	2
+1936	2756	0	src/main/resources/takemethere/banks.json	187	Deepfin Point chest		json	1
+3609	9487	0	src/main/resources/takemethere/banks.json	194	Deposit Pool		json	1
+2702	5350	0	src/main/resources/takemethere/banks.json	201	Dorgesh-Kaan		json	1
+3093	3244	0	src/main/resources/takemethere/banks.json	208	Draynor		json	1
+3095	3494	0	src/main/resources/takemethere/banks.json	215	Edgeville		json	1
+3094	3469	0	src/main/resources/takemethere/banks.json	222	Edgeville PvP chest		json	1
+3040	4969	1	src/main/resources/takemethere/banks.json	229	Emerald Benedict's		json	1
+3384	3270	0	src/main/resources/takemethere/banks.json	236	Emir's Arena		json	1
+1549	9875	0	src/main/resources/takemethere/banks.json	243	Ent dungeon chest		json	1
+2619	3894	0	src/main/resources/takemethere/banks.json	250	Etceteria		json	1
+3015	3357	0	src/main/resources/takemethere/banks.json	257	Falador east		json	1
+2970	3342	0	src/main/resources/takemethere/banks.json	264	Falador PvP chest		json	1
+2946	3368	0	src/main/resources/takemethere/banks.json	271	Falador west		json	1
+1249	3758	0	src/main/resources/takemethere/banks.json	278	Farming Guild		json	1
+1253	3742	0	src/main/resources/takemethere/banks.json	285	Farming Guild chest		json	1
+3130	3632	0	src/main/resources/takemethere/banks.json	292	Ferox Enclave		json	1
+3130	3629	0	src/main/resources/takemethere/banks.json	299	Ferox Enclave mercenary		json	1
+2588	3416	0	src/main/resources/takemethere/banks.json	306	Fishing Guild		json	1
+1805	9503	0	src/main/resources/takemethere/banks.json	313	Fortis Colosseum chest		json	1
+1780	3096	0	src/main/resources/takemethere/banks.json	320	Fortis east		json	1
+1648	3118	0	src/main/resources/takemethere/banks.json	327	Fortis west		json	1
+3741	3804	0	src/main/resources/takemethere/banks.json	334	Fossil Island		json	1
+3038	6129	1	src/main/resources/takemethere/banks.json	341	Gauntlet		json	1
+3361	3149	0	src/main/resources/takemethere/banks.json	348	Giants' Foundry chest		json	1
+2444	3485	1	src/main/resources/takemethere/banks.json	355	Gnome Stronghold north		json	1
+2446	3424	0	src/main/resources/takemethere/banks.json	362	Gnome Stronghold south		json	1
+3165	3490	0	src/main/resources/takemethere/banks.json	369	Grand Exchange		json	2
+3619	9473	0	src/main/resources/takemethere/banks.json	376	Guardians of the Rift chest		json	1
+2202	3409	0	src/main/resources/takemethere/banks.json	383	Gwenith		json	1
+2400	5983	0	src/main/resources/takemethere/banks.json	390	Hallowed Sepulchre		json	1
+1748	3599	0	src/main/resources/takemethere/banks.json	397	Hosidius		json	1
+1676	3616	0	src/main/resources/takemethere/banks.json	404	Hosidius Kitchen chest		json	1
+1542	3040	0	src/main/resources/takemethere/banks.json	411	Hunter Guild		json	1
+2417	3801	0	src/main/resources/takemethere/banks.json	418	Jatizso		json	1
+2838	10210	0	src/main/resources/takemethere/banks.json	425	Keldagrim		json	1
+1612	3682	2	src/main/resources/takemethere/banks.json	432	Kourend Castle		json	1
+1513	3421	0	src/main/resources/takemethere/banks.json	439	Land's End chest		json	1
+2733	3379	2	src/main/resources/takemethere/banks.json	446	Legends' Guild		json	1
+2352	3162	0	src/main/resources/takemethere/banks.json	453	Lletya		json	1
+1526	3739	0	src/main/resources/takemethere/banks.json	460	Lovakengj		json	1
+1438	3829	0	src/main/resources/takemethere/banks.json	467	Lovakengj mine		json	1
+3209	3219	2	src/main/resources/takemethere/banks.json	474	Lumbridge Castle		json	1
+3221	3219	0	src/main/resources/takemethere/banks.json	481	Lumbridge PvP chest		json	1
+2101	3919	0	src/main/resources/takemethere/banks.json	488	Lunar Isle		json	1
+3090	3956	0	src/main/resources/takemethere/banks.json	495	Mage Arena		json	1
+3367	3320	1	src/main/resources/takemethere/banks.json	502	Mage Training Arena chest		json	1
+3012	9718	0	src/main/resources/takemethere/banks.json	509	Mining Guild chest		json	1
+1382	2866	0	src/main/resources/takemethere/banks.json	516	Mistrock		json	1
+3680	2982	0	src/main/resources/takemethere/banks.json	523	Mos Le’Harmless		json	2
+3119	9698	0	src/main/resources/takemethere/banks.json	530	Motherload Mine chest		json	1
+1324	3824	0	src/main/resources/takemethere/banks.json	537	Mount Karuulm chest		json	1
+1254	3572	0	src/main/resources/takemethere/banks.json	544	Mount Quidamortem		json	1
+2463	2848	1	src/main/resources/takemethere/banks.json	551	Myths' Guild chest		json	1
+3427	2891	0	src/main/resources/takemethere/banks.json	558	Nardah		json	1
+2337	3807	0	src/main/resources/takemethere/banks.json	565	Neitiznot		json	1
+1387	3313	0	src/main/resources/takemethere/banks.json	572	Nemus Retreat		json	1
+2468	3246	0	src/main/resources/takemethere/banks.json	579	Ourania		json	1
+2634	3668	0	src/main/resources/takemethere/banks.json	586	Peer the Seer		json	1
+2330	3690	0	src/main/resources/takemethere/banks.json	593	Piscatoris		json	1
+2662	3161	0	src/main/resources/takemethere/banks.json	600	Port Khazard chest		json	1
+3692	3468	0	src/main/resources/takemethere/banks.json	607	Port Phasmatys		json	2
+1803	3788	0	src/main/resources/takemethere/banks.json	614	Port Piscarilius		json	1
+1883	3315	0	src/main/resources/takemethere/banks.json	621	Port Roberts		json	1
+3045	3234	0	src/main/resources/takemethere/banks.json	628	Port Sarim		json	1
+3257	6108	0	src/main/resources/takemethere/banks.json	635	Prifddinas north		json	1
+3295	6060	0	src/main/resources/takemethere/banks.json	642	Prifddinas south		json	1
+1519	3229	0	src/main/resources/takemethere/banks.json	649	Quetzacalli Gorge		json	1
+2782	3094	0	src/main/resources/takemethere/banks.json	656	Rionasta		json	1
+1702	3527	0	src/main/resources/takemethere/banks.json	663	Saltpetre mine		json	1
+2725	3492	0	src/main/resources/takemethere/banks.json	670	Seers’ Village		json	1
+3308	3119	0	src/main/resources/takemethere/banks.json	677	Shantay Pass		json	1
+1487	3593	0	src/main/resources/takemethere/banks.json	684	Shayzien		json	1
+1485	3646	0	src/main/resources/takemethere/banks.json	691	Shayzien Encampment bank chest		json	1
+2852	2955	0	src/main/resources/takemethere/banks.json	698	Shilo Village		json	1
+3312	2799	0	src/main/resources/takemethere/banks.json	705	Sophanem		json	1
+1455	3860	0	src/main/resources/takemethere/banks.json	712	Sulphur mine chest		json	1
+1243	3121	0	src/main/resources/takemethere/banks.json	719	Tal Teklan		json	1
+3195	4570	0	src/main/resources/takemethere/banks.json	726	Tarn's Lair		json	1
+1526	3295	0	src/main/resources/takemethere/banks.json	733	The Darkfrost		json	1
+3182	2419	0	src/main/resources/takemethere/banks.json	740	The Great Conch		json	1
+3039	3001	0	src/main/resources/takemethere/banks.json	747	The Pandemonium bank crab		json	1
+3345	2725	0	src/main/resources/takemethere/banks.json	754	Tombs of Amascut		json	1
+3810	3020	0	src/main/resources/takemethere/banks.json	761	Trouble Brewing chest		json	1
+2446	5179	0	src/main/resources/takemethere/banks.json	768	Tzhaar City		json	1
+3156	2837	0	src/main/resources/takemethere/banks.json	775	Unkah chest		json	1
+3254	3421	0	src/main/resources/takemethere/banks.json	782	Varrock east		json	1
+3185	3441	0	src/main/resources/takemethere/banks.json	789	Varrock west		json	1
+3651	3206	0	src/main/resources/takemethere/banks.json	796	Ver Sinhaza		json	2
+1809	3567	0	src/main/resources/takemethere/banks.json	803	Vinery chest		json	1
+2667	2653	0	src/main/resources/takemethere/banks.json	810	Void Knights' Outpost		json	1
+3819	3809	0	src/main/resources/takemethere/banks.json	817	Volcanic Mine chest		json	1
+2843	3543	0	src/main/resources/takemethere/banks.json	824	Warriors’ Guild		json	1
+1640	3944	0	src/main/resources/takemethere/banks.json	831	Wintertodt chest		json	1
+1591	3478	0	src/main/resources/takemethere/banks.json	838	Woodcutting Guild chest		json	1
+2613	3093	0	src/main/resources/takemethere/banks.json	845	Yanille		json	1
+2383	4459	0	src/main/resources/takemethere/banks.json	852	Zanaris		json	1
+1261	3734	0	src/main/resources/takemethere/bushes.json	5	Farming Guild		json	1
+2941	3222	0	src/main/resources/takemethere/bushes.json	12	Rimmington		json	1
+2618	3226	0	src/main/resources/takemethere/bushes.json	19	South of Ardougne		json	1
+2592	3864	0	src/main/resources/takemethere/bushes.json	26	South-west Etceteria		json	1
+3182	3358	0	src/main/resources/takemethere/bushes.json	33	West of Champions' Guild		json	1
+3290	3185	0	src/main/resources/takemethere/cities.json	5	Al Kharid		json	1
+1700	3800	0	src/main/resources/takemethere/cities.json	12	Arceuus		json	1
+2662	3305	0	src/main/resources/takemethere/cities.json	19	Ardougne		json	2
+1417	3360	0	src/main/resources/takemethere/cities.json	26	Auburnvale		json	1
+3171	2979	0	src/main/resources/takemethere/cities.json	33	Bandit Camp		json	1
+3080	3427	0	src/main/resources/takemethere/cities.json	40	Barbarian Village		json	1
+3169	3036	0	src/main/resources/takemethere/cities.json	47	Bedabin Camp		json	1
+2760	3184	0	src/main/resources/takemethere/cities.json	54	Brimhaven		json	1
+3502	3220	0	src/main/resources/takemethere/cities.json	61	Burgh de Rott		json	2
+2881	3539	0	src/main/resources/takemethere/cities.json	68	Burthorpe		json	1
+1453	9565	1	src/main/resources/takemethere/cities.json	75	Cam Torum		json	1
+2757	3479	0	src/main/resources/takemethere/cities.json	82	Camelot		json	1
+3493	3488	0	src/main/resources/takemethere/cities.json	89	Canifis		json	2
+2440	3090	0	src/main/resources/takemethere/cities.json	96	Castle Wars		json	1
+2814	3443	0	src/main/resources/takemethere/cities.json	103	Catherby		json	1
+1681	3133	0	src/main/resources/takemethere/cities.json	110	Civitas illa Fortis		json	1
+3597	3360	0	src/main/resources/takemethere/cities.json	117	Darkmeyer		json	2
+3341	3445	0	src/main/resources/takemethere/cities.json	124	Digsite		json	1
+2723	5314	0	src/main/resources/takemethere/cities.json	131	Dorgesh-Kaan		json	1
+3103	3259	0	src/main/resources/takemethere/cities.json	138	Draynor Village		json	1
+3099	3491	0	src/main/resources/takemethere/cities.json	152	Edgeville		json	1
+2604	3873	0	src/main/resources/takemethere/cities.json	159	Etceteria		json	1
+2964	3378	0	src/main/resources/takemethere/cities.json	166	Falador		json	1
+1795	3106	0	src/main/resources/takemethere/cities.json	173	Fortis Colosseum		json	2
+2523	3035	0	src/main/resources/takemethere/cities.json	187	Gu'Tanoth		json	1
+3805	2844	0	src/main/resources/takemethere/cities.json	194	Harmony Island		json	2
+2636	3430	0	src/main/resources/takemethere/cities.json	201	Hemenster		json	1
+1762	3598	0	src/main/resources/takemethere/cities.json	208	Hosidius		json	1
+2198	3253	0	src/main/resources/takemethere/cities.json	215	Iorwerth Camp		json	1
+2405	3805	0	src/main/resources/takemethere/cities.json	222	Jatizso		json	1
+2875	10176	0	src/main/resources/takemethere/cities.json	229	Keldagrim		json	1
+2338	3171	0	src/main/resources/takemethere/cities.json	236	Lletya		json	1
+1505	3801	0	src/main/resources/takemethere/cities.json	243	Lovakengj		json	1
+3221	3218	0	src/main/resources/takemethere/cities.json	250	Lumbridge		json	1
+2117	3903	0	src/main/resources/takemethere/cities.json	257	Lunar Isle		json	1
+2765	2786	0	src/main/resources/takemethere/cities.json	264	Marim		json	1
+3605	3161	1	src/main/resources/takemethere/cities.json	271	Meiyerditch		json	2
+2560	3870	0	src/main/resources/takemethere/cities.json	278	Miscellania		json	1
+2856	3168	0	src/main/resources/takemethere/cities.json	285	Mor Ul Rek		json	1
+3487	3288	0	src/main/resources/takemethere/cities.json	292	Mort'ton		json	2
+3735	2999	0	src/main/resources/takemethere/cities.json	299	Mos Le'Harmless		json	2
+3427	2911	0	src/main/resources/takemethere/cities.json	306	Nardah		json	1
+2331	3802	0	src/main/resources/takemethere/cities.json	313	Neitiznot		json	1
+2333	3576	0	src/main/resources/takemethere/cities.json	320	Piscatoris		json	1
+3358	2974	0	src/main/resources/takemethere/cities.json	327	Pollnivneach		json	1
+2653	3159	0	src/main/resources/takemethere/cities.json	334	Port Khazard		json	3
+3679	3486	0	src/main/resources/takemethere/cities.json	341	Port Phasmatys		json	2
+1803	3752	0	src/main/resources/takemethere/cities.json	348	Port Piscarilius		json	1
+3029	3221	0	src/main/resources/takemethere/cities.json	355	Port Sarim		json	1
+3263	6085	0	src/main/resources/takemethere/cities.json	362	Prifddinas		json	1
+1570	3235	0	src/main/resources/takemethere/cities.json	369	Proudspire		json	1
+1450	3140	0	src/main/resources/takemethere/cities.json	376	Ralos' Rise		json	1
+2658	3677	0	src/main/resources/takemethere/cities.json	383	Rellekka		json	1
+2956	3232	0	src/main/resources/takemethere/cities.json	390	Rimmington		json	1
+2710	3485	0	src/main/resources/takemethere/cities.json	397	Seers' Village		json	1
+1517	3592	0	src/main/resources/takemethere/cities.json	404	Shayzien		json	1
+2849	2971	0	src/main/resources/takemethere/cities.json	411	Shilo Village		json	1
+3724	3335	0	src/main/resources/takemethere/cities.json	418	Slepe		json	4
+3297	2783	0	src/main/resources/takemethere/cities.json	425	Sophanem		json	1
+2795	3065	0	src/main/resources/takemethere/cities.json	432	Tai Bwo Wannai		json	1
+2910	3451	0	src/main/resources/takemethere/cities.json	439	Taverley		json	1
+2440	3460	0	src/main/resources/takemethere/cities.json	446	Tree Gnome Stronghold		json	2
+2185	3145	0	src/main/resources/takemethere/cities.json	453	Tyras Camp		json	1
+3480	3095	0	src/main/resources/takemethere/cities.json	460	Uzer		json	1
+3213	3424	0	src/main/resources/takemethere/cities.json	467	Varrock		json	1
+3663	3220	0	src/main/resources/takemethere/cities.json	474	Ver Sinhaza		json	2
+2846	3938	0	src/main/resources/takemethere/cities.json	481	Weiss		json	1
+2500	3305	0	src/main/resources/takemethere/cities.json	488	West Ardougne		json	1
+2720	3287	0	src/main/resources/takemethere/cities.json	495	Witchaven		json	1
+2546	3114	0	src/main/resources/takemethere/cities.json	502	Yanille		json	1
+2193	3060	0	src/main/resources/takemethere/cities.json	509	Zul-Andra		json	1
+2639	3291	0	src/main/resources/takemethere/construction-services.json	5	Estate Agent - Ardougne		json	1
+1703	3101	0	src/main/resources/takemethere/construction-services.json	12	Estate Agent - Civitas illa Fortis		json	1
+2983	3369	0	src/main/resources/takemethere/construction-services.json	19	Estate Agent - Falador		json	1
+1781	3628	0	src/main/resources/takemethere/construction-services.json	26	Estate Agent - Hosidius		json	1
+3219	6057	0	src/main/resources/takemethere/construction-services.json	33	Estate Agent - Prifddinas		json	1
+2737	3502	0	src/main/resources/takemethere/construction-services.json	40	Estate Agent - Seers' Village		json	1
+3240	3476	0	src/main/resources/takemethere/construction-services.json	47	Estate Agent - Varrock		json	1
+2667	3332	0	src/main/resources/takemethere/construction-services.json	54	Servants' Guild - East Ardougne		json	1
+3440	3232	0	src/main/resources/takemethere/dungeons.json	5	Abandoned Mine		json	2
+2922	3000	0	src/main/resources/takemethere/dungeons.json	12	Ah Za Rhoon		json	1
+2511	3512	0	src/main/resources/takemethere/dungeons.json	19	Ancient Cavern		json	1
+2763	2703	0	src/main/resources/takemethere/dungeons.json	26	Ape Atoll Dungeon		json	1
+3008	3152	0	src/main/resources/takemethere/dungeons.json	33	Asgarnian Ice Dungeon		json	1
+3567	3291	0	src/main/resources/takemethere/dungeons.json	40	Barrows		json	3
+3078	3495	0	src/main/resources/takemethere/dungeons.json	47	Basement of Doom		json	1
+2744	3152	0	src/main/resources/takemethere/dungeons.json	54	Brimhaven Dungeon		json	1
+2402	3419	0	src/main/resources/takemethere/dungeons.json	61	Brimstail's cave		json	1
+2080	3687	0	src/main/resources/takemethere/dungeons.json	68	Buccaneers' Laboratory		json	1
+1558	3756	0	src/main/resources/takemethere/dungeons.json	75	Catacombs of Kourend		json	1
+1245	3557	0	src/main/resources/takemethere/dungeons.json	82	Chambers of Xeric		json	2
+2563	3356	0	src/main/resources/takemethere/dungeons.json	89	Chaos Druid Tower Dungeon		json	1
+1435	3668	0	src/main/resources/takemethere/dungeons.json	96	Chasm of Fire		json	1
+3201	3681	0	src/main/resources/takemethere/dungeons.json	103	Corporeal Beast's Lair		json	1
+2523	2861	0	src/main/resources/takemethere/dungeons.json	110	Corsair Cove Dungeon		json	1
+1644	3449	0	src/main/resources/takemethere/dungeons.json	117	Crabclaw Caves		json	1
+2862	9572	0	src/main/resources/takemethere/dungeons.json	124	Crandor and Karamja Dungeon		json	1
+2436	3520	0	src/main/resources/takemethere/dungeons.json	131	Crash Site Cavern		json	1
+1307	3078	0	src/main/resources/takemethere/dungeons.json	138	Crypt of Tonali		json	1
+3045	3925	0	src/main/resources/takemethere/dungeons.json	145	Deep Wilderness Dungeon		json	1
+1948	2784	0	src/main/resources/takemethere/dungeons.json	152	Deepfin Mine		json	1
+1290	3135	0	src/main/resources/takemethere/dungeons.json	159	Dragon Nest		json	1
+3084	3274	0	src/main/resources/takemethere/dungeons.json	166	Draynor Sewers		json	1
+3018	3452	0	src/main/resources/takemethere/dungeons.json	173	Dwarven Mine		json	2
+3097	3471	0	src/main/resources/takemethere/dungeons.json	180	Edgeville Dungeon		json	1
+2710	3497	0	src/main/resources/takemethere/dungeons.json	187	Elemental Workshop		json	1
+2264	3419	0	src/main/resources/takemethere/dungeons.json	194	Elven rabbit cave		json	1
+3104	9312	0	src/main/resources/takemethere/dungeons.json	201	Enakhra's Temple		json	1
+2820	3376	0	src/main/resources/takemethere/dungeons.json	208	Entrana Dungeon		json	1
+3575	3526	0	src/main/resources/takemethere/dungeons.json	215	Experiment cave		json	1
+3152	3644	0	src/main/resources/takemethere/dungeons.json	222	Ferox Enclave Dungeon		json	1
+1690	3575	0	src/main/resources/takemethere/dungeons.json	229	Forthos Dungeon		json	1
+2797	3617	0	src/main/resources/takemethere/dungeons.json	236	Fremennik Slayer Dungeon		json	1
+2919	10328	0	src/main/resources/takemethere/dungeons.json	243	Ghorrock Dungeon		json	1
+1420	3590	0	src/main/resources/takemethere/dungeons.json	250	Giants' Den		json	1
+2556	3445	0	src/main/resources/takemethere/dungeons.json	257	Glarial's Tomb		json	1
+2622	3395	0	src/main/resources/takemethere/dungeons.json	264	Goblin Cave		json	1
+2918	3745	0	src/main/resources/takemethere/dungeons.json	271	God Wars Dungeon		json	1
+3177	2465	0	src/main/resources/takemethere/dungeons.json	278	Gryphons (dungeon)		json	1
+3200	3235	0	src/main/resources/takemethere/dungeons.json	285	H.A.M. Hideout		json	1
+1211	3649	0	src/main/resources/takemethere/dungeons.json	292	Headless Beast's Lair		json	1
+2360	3891	0	src/main/resources/takemethere/dungeons.json	299	Ice Troll Caves		json	1
+3225	6045	0	src/main/resources/takemethere/dungeons.json	306	Iorwerth Dungeon		json	1
+2309	2919	0	src/main/resources/takemethere/dungeons.json	313	Isle of Souls Dungeon		json	2
+2397	3812	0	src/main/resources/takemethere/dungeons.json	320	Jatizso mine		json	2
+2621	3691	0	src/main/resources/takemethere/dungeons.json	327	Jormungand's Prison		json	1
+3320	3122	0	src/main/resources/takemethere/dungeons.json	334	Kalphite Cave		json	1
+2943	2896	0	src/main/resources/takemethere/dungeons.json	341	Karamjan Temple		json	1
+2278	3611	0	src/main/resources/takemethere/dungeons.json	348	Kraken Cove		json	3
+2715	2789	0	src/main/resources/takemethere/dungeons.json	355	Kruk's Dungeon		json	1
+1192	2788	0	src/main/resources/takemethere/dungeons.json	362	Kurask Lair		json	1
+2509	3641	0	src/main/resources/takemethere/dungeons.json	369	Lighthouse		json	1
+1420	3586	0	src/main/resources/takemethere/dungeons.json	376	Lizardman Caves		json	1
+3169	3174	0	src/main/resources/takemethere/dungeons.json	383	Lumbridge Swamp Caves		json	1
+2142	3944	0	src/main/resources/takemethere/dungeons.json	390	Lunar Isle mine		json	2
+2564	3865	0	src/main/resources/takemethere/dungeons.json	397	Miscellania and Etceteria dungeon		json	1
+2664	3160	0	src/main/resources/takemethere/dungeons.json	404	Mogre Camp		json	1
+3657	3409	0	src/main/resources/takemethere/dungeons.json	411	Morytania Spider Cave		json	1
+3748	2976	0	src/main/resources/takemethere/dungeons.json	418	Mos Le'Harmless Cave		json	1
+2459	3184	0	src/main/resources/takemethere/dungeons.json	425	Observatory Dungeon		json	1
+2452	3231	0	src/main/resources/takemethere/dungeons.json	432	Ourania Cave		json	1
+3046	2997	0	src/main/resources/takemethere/dungeons.json	439	Pandemonium Cave		json	1
+3416	3487	0	src/main/resources/takemethere/dungeons.json	446	Paterdomus Temple		json	1
+2825	3118	0	src/main/resources/takemethere/dungeons.json	460	Pothole Dungeon		json	1
+1214	3559	0	src/main/resources/takemethere/dungeons.json	467	Quidamortem Cave		json	1
+2914	3088	0	src/main/resources/takemethere/dungeons.json	474	Rashiliyia's Tomb		json	1
+2526	2894	0	src/main/resources/takemethere/dungeons.json	481	Red chinchompa hunting ground		json	1
+1309	3104	0	src/main/resources/takemethere/dungeons.json	488	Ruins of Mokhaiotl		json	2
+1694	3232	0	src/main/resources/takemethere/dungeons.json	495	Ruins of Tapoyauik		json	1
+3485	3321	0	src/main/resources/takemethere/dungeons.json	502	Shade Catacombs		json	1
+2547	3421	0	src/main/resources/takemethere/dungeons.json	509	Shadow Dungeon		json	1
+2782	2935	0	src/main/resources/takemethere/dungeons.json	516	Shaman Caves		json	2
+1483	3552	0	src/main/resources/takemethere/dungeons.json	523	Shayzien Crypts		json	1
+3176	2477	0	src/main/resources/takemethere/dungeons.json	530	Shellbane Gryphon Cave		json	1
+2412	3061	0	src/main/resources/takemethere/dungeons.json	537	Smoke Devil Dungeon		json	1
+3310	2962	0	src/main/resources/takemethere/dungeons.json	544	Smoke Dungeon		json	1
+3150	3347	0	src/main/resources/takemethere/dungeons.json	551	Sourhog Cave		json	1
+1325	3364	0	src/main/resources/takemethere/dungeons.json	558	Stalker Den		json	1
+2428	3427	0	src/main/resources/takemethere/dungeons.json	565	Stronghold Slayer Cave		json	1
+2884	3398	0	src/main/resources/takemethere/dungeons.json	572	Taverley Dungeon		json	1
+2669	3457	0	src/main/resources/takemethere/dungeons.json	579	Temple of Ikov		json	1
+1813	3747	0	src/main/resources/takemethere/dungeons.json	586	The Warrens		json	1
+3311	3452	0	src/main/resources/takemethere/dungeons.json	593	Tolna's rift		json	1
+2763	2986	0	src/main/resources/takemethere/dungeons.json	600	Tomb of Bervirius		json	1
+2533	3155	0	src/main/resources/takemethere/dungeons.json	607	Tree Gnome Village Dungeon		json	1
+2822	3744	0	src/main/resources/takemethere/dungeons.json	614	Trollweiss Dungeon		json	1
+3284	3468	0	src/main/resources/takemethere/dungeons.json	621	Tunnel of Chaos		json	1
+2449	3312	0	src/main/resources/takemethere/dungeons.json	628	Underground Pass		json	1
+3230	3286	0	src/main/resources/takemethere/dungeons.json	642	Water mill cellar		json	1
+2512	3464	0	src/main/resources/takemethere/dungeons.json	649	Waterfall Dungeon		json	1
+2965	3331	0	src/main/resources/takemethere/dungeons.json	656	White Knights' Castle Crypt		json	1
+3016	3739	0	src/main/resources/takemethere/dungeons.json	663	Wilderness God Wars Dungeon		json	1
+3276	3716	0	src/main/resources/takemethere/dungeons.json	670	Wilderness Slayer Cave		json	1
+2696	3283	0	src/main/resources/takemethere/dungeons.json	677	Witchaven Dungeon		json	1
+3678	3856	0	src/main/resources/takemethere/dungeons.json	684	Wyvern Cave		json	1
+2587	3103	0	src/main/resources/takemethere/dungeons.json	691	Yanille Agility Dungeon		json	1
+2220	3477	0	src/main/resources/takemethere/dungeons.json	698	Ynysdail Cavern		json	1
+1353	3023	0	src/main/resources/takemethere/flowers.json	12	Kastori		json	1
+2861	3434	0	src/main/resources/takemethere/fruit-trees.json	5	East of Catherby		json	1
+1243	3759	0	src/main/resources/takemethere/fruit-trees.json	12	Farming Guild ( 85 Farming required)		json	1
+1350	3057	0	src/main/resources/takemethere/fruit-trees.json	19	Kastori		json	1
+2347	3162	0	src/main/resources/takemethere/fruit-trees.json	26	Lletya		json	1
+2765	3213	0	src/main/resources/takemethere/fruit-trees.json	33	North of Brimhaven		json	1
+2476	3446	0	src/main/resources/takemethere/fruit-trees.json	40	Tree Gnome Stronghold		json	1
+2490	3180	0	src/main/resources/takemethere/fruit-trees.json	47	West of Tree Gnome maze		json	1
+3191	3357	0	src/main/resources/takemethere/guilds.json	5	Champions' Guild		json	1
+3143	3443	0	src/main/resources/takemethere/guilds.json	12	Cooks' Guild		json	1
+2932	3281	0	src/main/resources/takemethere/guilds.json	19	Crafting Guild		json	1
+1249	3737	0	src/main/resources/takemethere/guilds.json	26	Farming Guild		json	2
+2611	3393	0	src/main/resources/takemethere/guilds.json	33	Fishing Guild		json	1
+2893	3510	0	src/main/resources/takemethere/guilds.json	40	Heroes' Guild		json	1
+1559	3048	0	src/main/resources/takemethere/guilds.json	47	Hunter Guild		json	2
+2729	3368	0	src/main/resources/takemethere/guilds.json	54	Legends' Guild		json	1
+3019	3339	0	src/main/resources/takemethere/guilds.json	61	Mining Guild		json	2
+2457	2846	0	src/main/resources/takemethere/guilds.json	68	Myths' Guild		json	1
+2668	3428	0	src/main/resources/takemethere/guilds.json	75	Ranging Guild		json	1
+2857	3545	0	src/main/resources/takemethere/guilds.json	82	Warriors' Guild		json	1
+2591	3088	0	src/main/resources/takemethere/guilds.json	89	Wizards' Guild		json	1
+1610	3495	0	src/main/resources/takemethere/guilds.json	96	Woodcutting Guild		json	1
+1239	3727	0	src/main/resources/takemethere/herbs.json	5	Farming Guild ( 65 Farming required)		json	1
+3790	2838	0	src/main/resources/takemethere/herbs.json	12	Harmony Island ( Elite Morytania Diary required)		json	2
+2828	3696	0	src/main/resources/takemethere/herbs.json	40	Roof of the Troll Stronghold		json	1
+2847	3933	0	src/main/resources/takemethere/herbs.json	61	Weiss		json	1
+1365	2939	0	src/main/resources/takemethere/hops.json	5	Aldarin		json	1
+2811	3337	0	src/main/resources/takemethere/hops.json	12	Entrana		json	1
+3229	3314	0	src/main/resources/takemethere/hops.json	19	North of Lumbridge farm		json	1
+2667	3527	0	src/main/resources/takemethere/hops.json	26	North of McGrubor's Wood		json	1
+2576	3105	0	src/main/resources/takemethere/hops.json	33	Yanille		json	1
+2574	2909	0	src/main/resources/takemethere/hunter-spots.json	5	Barb-tailed kebbit (Feldip Hunter area ( A K S ))		json	1
+3146	3779	0	src/main/resources/takemethere/hunter-spots.json	12	Black chinchompa (South-east of the Lava Maze)		json	1
+3295	3674	0	src/main/resources/takemethere/hunter-spots.json	19	Black salamander (Boneyard Hunter area)		json	1
+1284	3023	0	src/main/resources/takemethere/hunter-spots.json	26	Black warlock (Crypt of Tonali hunter area [ 1 ])		json	1
+2549	2905	0	src/main/resources/takemethere/hunter-spots.json	33	Black warlock (Feldip Hunter area ( A K S ))		json	1
+1240	3756	0	src/main/resources/takemethere/hunter-spots.json	40	Black warlock (In and around the Farming Guild)		json	1
+3177	2455	0	src/main/resources/takemethere/hunter-spots.json	47	Black warlock (The Great Conch)		json	1
+1305	3094	0	src/main/resources/takemethere/hunter-spots.json	54	Black warlock (Tlati Rainforest)		json	1
+3213	2516	0	src/main/resources/takemethere/hunter-spots.json	61	Blue crab (East coast of The Great Conch)		json	1
+3251	2434	0	src/main/resources/takemethere/hunter-spots.json	68	Blue crab (North coast of The Great Conch)		json	1
+2528	2910	0	src/main/resources/takemethere/hunter-spots.json	75	Carnivorous chinchompa (Feldip Hunter area ( A K S ))		json	1
+2272	3409	0	src/main/resources/takemethere/hunter-spots.json	82	Carnivorous chinchompa (Gwenith Hunter area)		json	1
+3258	2378	0	src/main/resources/takemethere/hunter-spots.json	89	Carnivorous chinchompa (The Great Conch Southern Hunting Area ( C J Q ))		json	1
+1317	3170	0	src/main/resources/takemethere/hunter-spots.json	96	Carnivorous chinchompa (Tlati Rainforest)		json	1
+1441	3241	0	src/main/resources/takemethere/hunter-spots.json	103	Cerulean twitch (Mons Gratia)		json	1
+2727	3772	0	src/main/resources/takemethere/hunter-spots.json	110	Cerulean twitch (Rellekka Hunter area (Ground level))		json	1
+2726	3801	0	src/main/resources/takemethere/hunter-spots.json	117	Cerulean twitch (Rellekka Hunter area (Upper level))		json	2
+2128	2953	0	src/main/resources/takemethere/hunter-spots.json	124	Chinchompa (Isle of Souls ( B J P ))		json	1
+1483	3506	0	src/main/resources/takemethere/hunter-spots.json	131	Chinchompa (Kourend Woodland)		json	1
+2339	3585	0	src/main/resources/takemethere/hunter-spots.json	138	Chinchompa (Piscatoris Hunter area ( A K Q ))		json	1
+2331	3571	0	src/main/resources/takemethere/hunter-spots.json	145	Common kebbit (North Woodlands near Eagles' Peak)		json	1
+1359	2978	0	src/main/resources/takemethere/hunter-spots.json	152	Copper longtail (Aldarin)		json	1
+2480	2702	0	src/main/resources/takemethere/hunter-spots.json	159	Copper longtail (Anglers' Retreat)		json	1
+1348	3345	0	src/main/resources/takemethere/hunter-spots.json	166	Copper longtail (Auburnvale)		json	1
+2207	2965	0	src/main/resources/takemethere/hunter-spots.json	173	Copper longtail (Isle of Souls)		json	1
+1557	3438	0	src/main/resources/takemethere/hunter-spots.json	180	Copper longtail (Kourend Woodland)		json	1
+2334	3595	0	src/main/resources/takemethere/hunter-spots.json	187	Copper longtail (Piscatoris Hunter area ( A K Q ))		json	1
+2599	2911	0	src/main/resources/takemethere/hunter-spots.json	194	Crimson swift (Eastern Feldip Hunter area)		json	1
+1372	3133	0	src/main/resources/takemethere/hunter-spots.json	201	Crimson swift (North-east Tlati Rainforest)		json	1
+3435	2792	0	src/main/resources/takemethere/hunter-spots.json	208	Crimson swift (South-east of the Ruins of Ullek)		json	1
+1185	3596	0	src/main/resources/takemethere/hunter-spots.json	215	Crimson swift (South-west coast of the Kebos Lowlands)		json	1
+2158	2825	0	src/main/resources/takemethere/hunter-spots.json	222	Crimson swift (South-west Isle of Souls)		json	1
+2377	3588	0	src/main/resources/takemethere/hunter-spots.json	229	Dark kebbit (Piscatoris falconry area ( A K Q ))		json	1
+2378	3584	0	src/main/resources/takemethere/hunter-spots.json	236	Dashing kebbit (Piscatoris falconry area ( A K Q ))		json	1
+3399	3120	0	src/main/resources/takemethere/hunter-spots.json	243	Desert devil (Uzer Hunter area)		json	1
+1667	3003	0	src/main/resources/takemethere/hunter-spots.json	250	Embertailed jerboa (North-west of the Locus Oasis)		json	1
+1517	3048	0	src/main/resources/takemethere/hunter-spots.json	257	Embertailed jerboa (West of Hunter Guild)		json	1
+2539	2887	0	src/main/resources/takemethere/hunter-spots.json	264	Feldip Weasel (Feldip Hunter area)		json	1
+2315	3516	0	src/main/resources/takemethere/hunter-spots.json	271	Ferret (Piscatoris Hunter area ( A K Q ))		json	1
+3402	3126	0	src/main/resources/takemethere/hunter-spots.json	278	Golden warbler (Uzer Hunter area)		json	1
+3717	3844	0	src/main/resources/takemethere/hunter-spots.json	285	Herbiboar (Mushroom Forest on Fossil Island)		json	1
+2773	3006	0	src/main/resources/takemethere/hunter-spots.json	292	Horned graahk (Karamja Hunter area ( C K R ))		json	1
+3299	3275	0	src/main/resources/takemethere/hunter-spots.json	299	Imp (Al Kharid mine)		json	1
+1624	3020	0	src/main/resources/takemethere/hunter-spots.json	306	Imp (Avium Savannah)		json	1
+3073	3252	0	src/main/resources/takemethere/hunter-spots.json	313	Imp (Draynor Village)		json	1
+2632	3223	0	src/main/resources/takemethere/hunter-spots.json	320	Imp (East of Ardougne Monastery)		json	1
+1722	3694	0	src/main/resources/takemethere/hunter-spots.json	327	Imp (East of Kingstown)		json	1
+3075	3482	0	src/main/resources/takemethere/hunter-spots.json	334	Imp (Edgeville)		json	1
+1283	3722	0	src/main/resources/takemethere/hunter-spots.json	341	Imp (Farming Guild)		json	1
+1577	3160	0	src/main/resources/takemethere/hunter-spots.json	348	Imp (Fortis Aqueduct)		json	1
+1370	3205	0	src/main/resources/takemethere/hunter-spots.json	355	Imp (Gloomthorn Trail)		json	1
+2266	2844	0	src/main/resources/takemethere/hunter-spots.json	362	Imp (Isle of Souls)		json	1
+2848	3179	0	src/main/resources/takemethere/hunter-spots.json	369	Imp (Karamja Volcano)		json	1
+3217	3228	0	src/main/resources/takemethere/hunter-spots.json	376	Imp (Lumbridge Castle)		json	1
+1616	3706	0	src/main/resources/takemethere/hunter-spots.json	383	Imp (North of Kourend Castle)		json	1
+3227	3296	0	src/main/resources/takemethere/hunter-spots.json	390	Imp (North of Lumbridge)		json	1
+1631	3540	0	src/main/resources/takemethere/hunter-spots.json	397	Imp (North of the Woodcutting Guild)		json	1
+2608	3127	0	src/main/resources/takemethere/hunter-spots.json	404	Imp (North of Yanille)		json	1
+1727	3061	0	src/main/resources/takemethere/hunter-spots.json	411	Imp (Outer Fortis)		json	1
+1435	3672	0	src/main/resources/takemethere/hunter-spots.json	418	Imp (Outside the Chasm of Fire)		json	1
+2941	3238	0	src/main/resources/takemethere/hunter-spots.json	425	Imp (Rimmington)		json	1
+3198	3439	0	src/main/resources/takemethere/hunter-spots.json	432	Imp (Scattered around Varrock)		json	1
+3012	3312	0	src/main/resources/takemethere/hunter-spots.json	439	Imp (South of Falador)		json	1
+1793	3653	0	src/main/resources/takemethere/hunter-spots.json	446	Imp (South of Port Piscarilius)		json	1
+1750	2944	0	src/main/resources/takemethere/hunter-spots.json	453	Imp (South of Stonecutter Outpost)		json	1
+1638	3093	0	src/main/resources/takemethere/hunter-spots.json	460	Imp (South-west Civitas illa Fortis)		json	1
+1534	2999	0	src/main/resources/takemethere/hunter-spots.json	467	Imp (Sunset Coast)		json	1
+1766	3495	0	src/main/resources/takemethere/hunter-spots.json	474	Imp (West of Tithe Farm)		json	1
+2949	3346	0	src/main/resources/takemethere/hunter-spots.json	481	Imp (Western Falador)		json	1
+1558	9421	0	src/main/resources/takemethere/hunter-spots.json	488	Moonlight antelope (Hunters' Guild (underground))		json	1
+1563	9438	0	src/main/resources/takemethere/hunter-spots.json	495	Moonlight moth (Hunter Guild)		json	1
+3122	2532	0	src/main/resources/takemethere/hunter-spots.json	502	Orange salamander (Abalone Cliffs ( C J Q ))		json	1
+3286	2741	0	src/main/resources/takemethere/hunter-spots.json	509	Orange salamander (Necropolis Hunter area ( A K P ))		json	1
+3409	3105	0	src/main/resources/takemethere/hunter-spots.json	516	Orange salamander (Uzer Hunter area ( D L Q ))		json	1
+2714	3826	1	src/main/resources/takemethere/hunter-spots.json	523	Polar Kebbit (Rellekka Hunter area ( D K S ))		json	1
+2325	3621	0	src/main/resources/takemethere/hunter-spots.json	530	Prickly kebbit (Piscatoris Hunter area ( A K Q ))		json	1
+1616	3000	0	src/main/resources/takemethere/hunter-spots.json	537	Pyre Fox (Avium Savannah ( A J P ))		json	1
+2356	3611	0	src/main/resources/takemethere/hunter-spots.json	544	Razor-backed kebbit (Piscatoris hunter area ( A K Q ))		json	1
+3034	2979	0	src/main/resources/takemethere/hunter-spots.json	551	Red crab (The Pandemonium)		json	1
+2461	3235	0	src/main/resources/takemethere/hunter-spots.json	558	Red salamander (Ourania Hunter area)		json	1
+1342	2937	0	src/main/resources/takemethere/hunter-spots.json	565	Ruby harvest (Aldarin)		json	1
+2478	2713	0	src/main/resources/takemethere/hunter-spots.json	572	Ruby harvest (Anglers' Retreat)		json	1
+1459	3323	0	src/main/resources/takemethere/hunter-spots.json	579	Ruby harvest (Auburn Valley)		json	1
+1406	3376	0	src/main/resources/takemethere/hunter-spots.json	586	Ruby harvest (Auburnvale)		json	1
+1241	3741	0	src/main/resources/takemethere/hunter-spots.json	593	Ruby harvest (Farming Guild)		json	1
+1514	3480	0	src/main/resources/takemethere/hunter-spots.json	600	Ruby harvest (Kourend Woodland)		json	1
+2336	3574	0	src/main/resources/takemethere/hunter-spots.json	607	Ruby harvest (Piscatoris Hunter area ( A K Q ))		json	1
+2712	3774	0	src/main/resources/takemethere/hunter-spots.json	614	Sabre-toothed kebbit (Rellekka Hunter area ( D K S ))		json	1
+2718	3790	0	src/main/resources/takemethere/hunter-spots.json	621	Sabre-toothed kyatt (Rellekka Hunter area ( D K S ))		json	1
+1247	3748	0	src/main/resources/takemethere/hunter-spots.json	628	Sapphire glacialis (Farming Guild)		json	1
+1442	3249	0	src/main/resources/takemethere/hunter-spots.json	635	Sapphire glacialis (Mons Gratia)		json	1
+1230	3733	0	src/main/resources/takemethere/hunter-spots.json	649	Snowy knight (Farming Guild)		json	1
+1439	3247	0	src/main/resources/takemethere/hunter-spots.json	656	Snowy knight (Mons Gratia)		json	1
+2716	3792	0	src/main/resources/takemethere/hunter-spots.json	663	Snowy knight (Rellekka Hunter area ( D K S ))		json	1
+2719	3821	1	src/main/resources/takemethere/hunter-spots.json	670	Snowy knight (Rellekka Hunter area (Upper level) ( D K S ))		json	1
+2869	3956	0	src/main/resources/takemethere/hunter-spots.json	677	Snowy knight (Weiss)		json	1
+2558	2898	0	src/main/resources/takemethere/hunter-spots.json	684	Spined larupia (Feldip Hunter area ( A K S ))		json	1
+2380	3590	0	src/main/resources/takemethere/hunter-spots.json	691	Spotted kebbit (Piscatoris falconry area ( A K Q ))		json	1
+1745	3010	0	src/main/resources/takemethere/hunter-spots.json	698	Sunlight antelope (Avium Savannah ( A J P ))		json	1
+1595	3043	0	src/main/resources/takemethere/hunter-spots.json	705	Sunlight Moth (Avium Savannah)		json	1
+3547	3447	0	src/main/resources/takemethere/hunter-spots.json	712	Swamp lizard (Canifis Hunter area ( A L Q ))		json	2
+3688	3409	0	src/main/resources/takemethere/hunter-spots.json	719	Swamp lizard (North-west of Slepe)		json	2
+1474	3095	0	src/main/resources/takemethere/hunter-spots.json	726	Tecu salamander (Ralos' Rise)		json	1
+2522	2912	0	src/main/resources/takemethere/hunter-spots.json	733	Tropical wagtail (Feldip Hunter area ( A K S ))		json	1
+3143	2485	0	src/main/resources/takemethere/hunter-spots.json	740	Tropical wagtail (The Great Conch ( C J Q ))		json	1
+1267	3103	0	src/main/resources/takemethere/hunter-spots.json	747	Tropical wagtail (Tlati Rainforest)		json	1
+2324	3582	0	src/main/resources/takemethere/hunter-spots.json	754	White rabbit (Piscatoris Hunter area)		json	1
+1388	3394	0	src/main/resources/takemethere/hunter-spots.json	761	Wild kebbit (Auburnvale)		json	1
+2334	3552	0	src/main/resources/takemethere/hunter-spots.json	768	Wild kebbit (Piscatoris Hunter area ( A K Q ))		json	1
+2694	2706	0	src/main/resources/takemethere/kandarin-fishing-spots.json	3	Ape Atoll Big net/Harpoon fishing spot		json	1
+2511	3562	0	src/main/resources/takemethere/kandarin-fishing-spots.json	10	Barbarian Outpost Small net/Bait fishing spot		json	1
+2846	3429	0	src/main/resources/takemethere/kandarin-fishing-spots.json	17	Catherby Big net/Harpoon fishing spot		json	1
+2844	3429	0	src/main/resources/takemethere/kandarin-fishing-spots.json	26	Catherby Cage/Harpoon fishing spot		json	1
+2836	3432	0	src/main/resources/takemethere/kandarin-fishing-spots.json	33	Catherby Small net/Bait fishing spot		json	1
+2453	2891	0	src/main/resources/takemethere/kandarin-fishing-spots.json	40	Corsair Cove Resource Area Cage/Harpoon fishing spot		json	1
+2668	4710	0	src/main/resources/takemethere/kandarin-fishing-spots.json	45	Fisher Realm Lure/Bait fishing spot		json	1
+2601	3422	0	src/main/resources/takemethere/kandarin-fishing-spots.json	54	Fishing Guild Big net/Harpoon fishing spot		json	1
+2599	3419	0	src/main/resources/takemethere/kandarin-fishing-spots.json	59	Fishing Guild Cage/Harpoon fishing spot		json	1
+2789	3273	0	src/main/resources/takemethere/kandarin-fishing-spots.json	68	Fishing Platform Small net/Bait fishing spot		json	1
+2561	3374	0	src/main/resources/takemethere/kandarin-fishing-spots.json	75	North of Ardougne Lure/Bait fishing spot		json	1
+2714	3532	0	src/main/resources/takemethere/kandarin-fishing-spots.json	82	North of Seers' Village Lure/Bait fishing spot		json	1
+2461	3150	0	src/main/resources/takemethere/kandarin-fishing-spots.json	87	Observatory Lure/Bait fishing spot		json	1
+2326	3699	0	src/main/resources/takemethere/kandarin-fishing-spots.json	96	Piscatoris Fishing Colony Small net fishing spot		json	1
+2508	3421	0	src/main/resources/takemethere/kandarin-fishing-spots.json	101	South of Baxtorian Falls Lure/Bait fishing spot		json	1
+2382	3414	0	src/main/resources/takemethere/kandarin-fishing-spots.json	110	South-western Tree Gnome Stronghold Lure/Bait fishing spot		json	1
+2509	2839	0	src/main/resources/takemethere/kandarin-fishing-spots.json	117	Southern Feldip Hills Small net/Bait fishing spot		json	1
+2551	3554	0	src/main/resources/takemethere/kandarin-general-pois.json	5	Barbarian Outpost Agility Course		json	1
+2597	3490	0	src/main/resources/takemethere/kandarin-general-pois.json	12	Coal Trucks		json	3
+2669	3161	0	src/main/resources/takemethere/kandarin-general-pois.json	19	Fishing Trawler		json	1
+2480	3428	0	src/main/resources/takemethere/kandarin-general-pois.json	26	Gnome Stronghold Agility Course		json	1
+2606	3426	0	src/main/resources/takemethere/kandarin-general-pois.json	33	Minnow platform		json	1
+2605	3115	0	src/main/resources/takemethere/kandarin-general-pois.json	40	Nightmare Zone		json	1
+2729	3489	0	src/main/resources/takemethere/kandarin-general-pois.json	54	Seers' Village Rooftop Agility Course		json	1
+2464	3228	0	src/main/resources/takemethere/kandarin-general-pois.json	61	Shrine of Scorpius		json	1
+2464	3227	0	src/main/resources/takemethere/kandarin-general-pois.json	68	Spirit of Scorpius		json	1
+2797	2789	0	src/main/resources/takemethere/kandarin-general-pois.json	75	Temple of Marimbo		json	1
+2630	3145	0	src/main/resources/takemethere/kandarin-mining-sites.json	12	Fight Arena mine		json	2
+2702	3333	0	src/main/resources/takemethere/kandarin-mining-sites.json	19	Legends' Guild mine		json	2
+2338	3640	0	src/main/resources/takemethere/kandarin-mining-sites.json	26	Piscatoris mine		json	2
+2600	3232	0	src/main/resources/takemethere/kandarin-mining-sites.json	33	South-east Ardougne mine		json	2
+2666	3440	0	src/main/resources/takemethere/kandarin-shops.json	5	Aaron's Archery Appendages - Ranging Guild		json	1
+2614	3293	0	src/main/resources/takemethere/kandarin-shops.json	12	Aemad's Adventuring Supplies - East Ardougne		json	1
+2567	3082	0	src/main/resources/takemethere/kandarin-shops.json	19	Aleck's Hunter Emporium - Yanille		json	2
+2656	3310	0	src/main/resources/takemethere/kandarin-shops.json	26	Ardougne Baker's Stall - East Ardougne		json	1
+2664	3296	0	src/main/resources/takemethere/kandarin-shops.json	33	Ardougne Fur Stall - East Ardougne		json	1
+2668	3303	0	src/main/resources/takemethere/kandarin-shops.json	40	Ardougne Gem Stall - East Ardougne		json	2
+2658	3314	0	src/main/resources/takemethere/kandarin-shops.json	47	Ardougne Silver Stall - East Ardougne		json	1
+2659	3297	0	src/main/resources/takemethere/kandarin-shops.json	54	Ardougne Spice Stall - East Ardougne		json	1
+2803	3432	0	src/main/resources/takemethere/kandarin-shops.json	61	Arhein's General Goods - Catherby		json	1
+2513	3385	0	src/main/resources/takemethere/kandarin-shops.json	68	Armoury - Combat Training Camp		json	1
+2329	3689	0	src/main/resources/takemethere/kandarin-shops.json	75	Arnold's Eclectic Supplies - Piscatoris Fishing Colony		json	1
+2663	3420	0	src/main/resources/takemethere/kandarin-shops.json	82	Authentic Throwing Weapons - Ranging Guild		json	1
+2534	3574	0	src/main/resources/takemethere/kandarin-shops.json	89	Barbarian Assault Reward Shop		json	1
+2418	3497	1	src/main/resources/takemethere/kandarin-shops.json	96	Blurberry Bar - Gnome Stronghold		json	1
+2482	3488	1	src/main/resources/takemethere/kandarin-shops.json	103	Blurberry Bar - Grand Tree		json	1
+2527	3161	0	src/main/resources/takemethere/kandarin-shops.json	110	Bolkoy's Village Shop - Tree Gnome Village,		json	1
+2797	3442	0	src/main/resources/takemethere/kandarin-shops.json	117	Candle Shop - Catherby		json	1
+2441	3089	0	src/main/resources/takemethere/kandarin-shops.json	124	Castle Wars Ticket Exchange		json	1
+2759	2774	0	src/main/resources/takemethere/kandarin-shops.json	131	Daga's Scimitar Smithy - Ape Atoll		json	1
+2521	3036	0	src/main/resources/takemethere/kandarin-shops.json	138	Dal's General Ogre Supplies - Gu'Tanoth		json	1
+2672	3434	0	src/main/resources/takemethere/kandarin-shops.json	145	Dargaud's Bow and Arrows - Ranging Guild		json	1
+2610	3116	0	src/main/resources/takemethere/kandarin-shops.json	152	Dom Onion's Reward Shop - Yanille		json	1
+2553	3080	0	src/main/resources/takemethere/kandarin-shops.json	159	Dragon Inn - Yanille		json	1
+2563	3155	0	src/main/resources/takemethere/kandarin-shops.json	166	Fight Arena Bar - South-western corner of the Fight Arena		json	1
+2482	3510	1	src/main/resources/takemethere/kandarin-shops.json	173	Fine Fashions - Grand Tree		json	1
+2590	3403	0	src/main/resources/takemethere/kandarin-shops.json	180	Fishing Guild Shop		json	1
+2572	3327	0	src/main/resources/takemethere/kandarin-shops.json	187	Flying Horse Inn - East Ardougne		json	1
+2695	3493	0	src/main/resources/takemethere/kandarin-shops.json	194	Forester's Arms - Seers' Village		json	1
+2728	3478	0	src/main/resources/takemethere/kandarin-shops.json	201	Forestry Shop - Seers' Village		json	1
+2565	3105	0	src/main/resources/takemethere/kandarin-shops.json	208	Frenita's Cookery Shop - Yanille		json	1
+2491	3488	1	src/main/resources/takemethere/kandarin-shops.json	215	Funch's Fine Groceries - Grand Tree		json	1
+2449	3502	1	src/main/resources/takemethere/kandarin-shops.json	222	Gianne's Restaurant - Grand Tree		json	1
+2448	3508	1	src/main/resources/takemethere/kandarin-shops.json	229	Grand Tree Groceries		json	1
+2527	3048	0	src/main/resources/takemethere/kandarin-shops.json	236	Grud's Herblore Stall - Gu'Tanoth		json	1
+2469	3488	2	src/main/resources/takemethere/kandarin-shops.json	243	Gulluck and Sons - Grand Tree,		json	1
+2781	2792	0	src/main/resources/takemethere/kandarin-shops.json	250	Hamab's Crafting Emporium - Ape Atoll		json	1
+2830	3447	0	src/main/resources/takemethere/kandarin-shops.json	257	Harry's Fishing Shop - Catherby		json	1
+2823	3443	0	src/main/resources/takemethere/kandarin-shops.json	264	Hickton's Archery Emporium - Catherby		json	1
+2753	2775	0	src/main/resources/takemethere/kandarin-shops.json	271	Ifaba's General Store - Ape Atoll		json	1
+2656	3152	0	src/main/resources/takemethere/kandarin-shops.json	278	Khazard General Store - Port Khazard		json	1
+2466	3496	0	src/main/resources/takemethere/kandarin-shops.json	285	King Narnode's Royal Seed Pods - Grand Tree		json	1
+2729	3378	1	src/main/resources/takemethere/kandarin-shops.json	292	Legends Guild General Store - of Legends' Guild		json	1
+2726	3381	2	src/main/resources/takemethere/kandarin-shops.json	299	Legends Guild Shop of Useful Items - of Legends' Guild		json	1
+2808	3454	0	src/main/resources/takemethere/kandarin-shops.json	313	Lost Property shop - Catherby		json	1
+2731	3295	0	src/main/resources/takemethere/kandarin-shops.json	320	Lovecraft's Tackle - Witchaven		json	1
+2595	3088	1	src/main/resources/takemethere/kandarin-shops.json	325	Magic Guild Store - Wizards' Guild		json	1
+2448	2849	2	src/main/resources/takemethere/kandarin-shops.json	334	Mythical Cape Store - of Myths' Guild		json	1
+2464	2848	2	src/main/resources/takemethere/kandarin-shops.json	341	Myths' Guild Armoury - of Myths' Guild		json	1
+2452	2852	1	src/main/resources/takemethere/kandarin-shops.json	348	Myths' Guild Herbalist - Myths' Guild,		json	1
+2461	2848	2	src/main/resources/takemethere/kandarin-shops.json	355	Myths' Guild Weaponry - of Myths' Guild		json	1
+2775	2778	0	src/main/resources/takemethere/kandarin-shops.json	362	Oobapohk's Javelin Store - Marim		json	1
+2683	3486	0	src/main/resources/takemethere/kandarin-shops.json	369	Pelters' Veg Stall - Seers' Village		json	1
+2606	3102	0	src/main/resources/takemethere/kandarin-shops.json	376	Pelters' Veg Stall - Yanille		json	1
+2997	3373	0	src/main/resources/takemethere/kandarin-shops.json	383	Proselyte Temple Knight Armoury - Falador Park		json	1
+2658	3431	0	src/main/resources/takemethere/kandarin-shops.json	390	Ranging Guild Ticket Exchange		json	1
+2535	3429	0	src/main/resources/takemethere/kandarin-shops.json	397	Rasolo the Wandering Merchant - South of Baxtorian Falls		json	1
+2645	3360	0	src/main/resources/takemethere/kandarin-shops.json	404	Richard's Farming shop - North of East Ardougne		json	1
+2432	3424	0	src/main/resources/takemethere/kandarin-shops.json	411	Slayer Equipment - Nieve/Steve		json	2
+2769	2789	0	src/main/resources/takemethere/kandarin-shops.json	425	Solihib's Food Stall - Ape Atoll		json	1
+2795	3414	0	src/main/resources/takemethere/kandarin-shops.json	432	Trader Stan's Trading Post - Catherby		json	1
+2588	2851	0	src/main/resources/takemethere/kandarin-shops.json	439	Trader Stan's Trading Post - Corsair Cove		json	1
+2674	3144	0	src/main/resources/takemethere/kandarin-shops.json	446	Trader Stan's Trading Post - Port Khazard		json	1
+2758	2770	0	src/main/resources/takemethere/kandarin-shops.json	453	Tutab's Magical Market - Ape Atoll		json	1
+2820	3462	0	src/main/resources/takemethere/kandarin-shops.json	460	Vanessa's Farming shop - Catherby		json	1
+2467	3287	0	src/main/resources/takemethere/kandarin-shops.json	467	West Ardougne General Store		json	1
+2649	3297	0	src/main/resources/takemethere/kandarin-shops.json	474	Zenesha's Plate Mail Body Shop - East Ardougne		json	1
+2445	3049	0	src/main/resources/takemethere/kandarin-shops.json	481	~ Uglug's stuffsies ~ - Jiggig		json	1
+2458	9780	0	src/main/resources/takemethere/kandarin-slayer-monsters.json	3	Aberrant spectre (Stronghold Slayer Cave)		json	1
+2453	9822	0	src/main/resources/takemethere/kandarin-slayer-monsters.json	10	Bloodveld (Stronghold Slayer Cave)		json	1
+2430	9775	0	src/main/resources/takemethere/kandarin-slayer-monsters.json	24	Hellhound (Stronghold Slayer Cave)		json	1
+2655	3311	0	src/main/resources/takemethere/kandarin-thieving-spots.json	3	Bakery stall (East Ardougne)		json	1
+2645	3367	0	src/main/resources/takemethere/kandarin-thieving-spots.json	10	Farmer (Ardougne farm)		json	1
+2663	3296	0	src/main/resources/takemethere/kandarin-thieving-spots.json	19	Fur stall (East Ardougne)		json	1
+2456	3467	0	src/main/resources/takemethere/kandarin-thieving-spots.json	31	Gnome (Tree Gnome Stronghold)		json	1
+2651	3307	0	src/main/resources/takemethere/kandarin-thieving-spots.json	38	Guard (East Ardougne)		json	1
+2647	3306	0	src/main/resources/takemethere/kandarin-thieving-spots.json	45	Hero (East Ardougne)		json	1
+2538	3304	0	src/main/resources/takemethere/kandarin-thieving-spots.json	52	Knight of Ardougne		json	1
+2636	3364	0	src/main/resources/takemethere/kandarin-thieving-spots.json	61	Master Farmer (north of East Ardougne)		json	1
+2463	9424	2	src/main/resources/takemethere/kandarin-thieving-spots.json	66	Ogre coffin (Jiggig)		json	1
+2548	3298	0	src/main/resources/takemethere/kandarin-thieving-spots.json	73	Paladin (Ardougne)		json	1
+2656	3302	0	src/main/resources/takemethere/kandarin-thieving-spots.json	80	Silk stall (East Ardougne)		json	1
+2657	3314	0	src/main/resources/takemethere/kandarin-thieving-spots.json	89	Silver stall (East Ardougne)		json	1
+2658	3297	0	src/main/resources/takemethere/kandarin-thieving-spots.json	96	Spice stall (East Ardougne)		json	1
+2584	3305	0	src/main/resources/takemethere/kandarin-thieving-spots.json	101	Warrior (Ardougne)		json	1
+2544	3112	1	src/main/resources/takemethere/kandarin-thieving-spots.json	110	Watchman (Yanille)		json	1
+3323	2875	0	src/main/resources/takemethere/mines.json	12	Agility Pyramid		json	1
+3298	3293	0	src/main/resources/takemethere/mines.json	19	Al Kharid		json	1
+1635	3010	0	src/main/resources/takemethere/mines.json	26	Avium Savannah crevice		json	1
+3087	3762	0	src/main/resources/takemethere/mines.json	33	Bandit Camp		json	1
+3172	2912	0	src/main/resources/takemethere/mines.json	40	Bandit Camp Quarry		json	1
+3080	3430	0	src/main/resources/takemethere/mines.json	47	Barbarian Village		json	1
+2473	3252	0	src/main/resources/takemethere/mines.json	54	Battlefield		json	1
+1508	9541	1	src/main/resources/takemethere/mines.json	61	Cam Torum		json	2
+2923	5825	0	src/main/resources/takemethere/mines.json	68	Camdozaal		json	1
+2375	3850	0	src/main/resources/takemethere/mines.json	75	Central Fremennik Isles		json	1
+2932	3283	0	src/main/resources/takemethere/mines.json	89	Crafting Guild mining site		json	1
+3288	3021	0	src/main/resources/takemethere/mines.json	96	Desert Mining Camp		json	1
+2408	3860	0	src/main/resources/takemethere/mines.json	110	East Fremennik Isles		json	1
+1672	3284	0	src/main/resources/takemethere/mines.json	117	East Salvager Overlook		json	2
+1353	3113	0	src/main/resources/takemethere/mines.json	124	East Tlati Rainforest		json	2
+3773	3814	0	src/main/resources/takemethere/mines.json	138	Fossil Island		json	1
+2964	3903	0	src/main/resources/takemethere/mines.json	145	Frozen Waste Plateau		json	1
+1778	3489	0	src/main/resources/takemethere/mines.json	152	Hosidius		json	1
+2278	3158	0	src/main/resources/takemethere/mines.json	159	Isafdar		json	1
+2198	2793	0	src/main/resources/takemethere/mines.json	166	Isle of Souls		json	1
+2849	3033	0	src/main/resources/takemethere/mines.json	187	Karamja Jungle		json	1
+2859	9580	0	src/main/resources/takemethere/mines.json	194	Karamja Volcano		json	1
+1212	3657	0	src/main/resources/takemethere/mines.json	201	Kebos Lowlands		json	1
+2715	3705	0	src/main/resources/takemethere/mines.json	208	Keldagrim entrance		json	1
+3060	3884	0	src/main/resources/takemethere/mines.json	215	Lava Maze runite		json	1
+1477	3778	0	src/main/resources/takemethere/mines.json	229	Lovakengj		json	1
+1433	3830	0	src/main/resources/takemethere/mines.json	236	Lovakite		json	1
+3227	3148	0	src/main/resources/takemethere/mines.json	243	Lumbridge Swamp training		json	1
+2527	3891	0	src/main/resources/takemethere/mines.json	264	Miscellania		json	1
+2506	10287	0	src/main/resources/takemethere/mines.json	271	Miscellania and Etceteria Dungeon		json	1
+1279	3814	0	src/main/resources/takemethere/mines.json	278	Mount Karuulm		json	1
+2165	3417	0	src/main/resources/takemethere/mines.json	285	Mynydd		json	1
+2733	3225	0	src/main/resources/takemethere/mines.json	292	North Brimhaven		json	1
+2846	3300	0	src/main/resources/takemethere/mines.json	299	North Crandor		json	1
+1274	3168	0	src/main/resources/takemethere/mines.json	306	North Tlati Rainforest		json	2
+2477	2892	0	src/main/resources/takemethere/mines.json	313	Ogress Settlement		json	1
+3056	3944	0	src/main/resources/takemethere/mines.json	320	Pirates' Hideout		json	1
+1760	3718	0	src/main/resources/takemethere/mines.json	327	Piscarilius		json	1
+2647	3160	0	src/main/resources/takemethere/mines.json	341	Port Khazard		json	1
+1482	3085	0	src/main/resources/takemethere/mines.json	348	Ralos' Rise		json	2
+2683	3704	0	src/main/resources/takemethere/mines.json	355	Rellekka		json	1
+2978	3239	0	src/main/resources/takemethere/mines.json	362	Rimmington		json	1
+3379	2776	0	src/main/resources/takemethere/mines.json	369	Ruins of Ullek		json	1
+3170	2870	0	src/main/resources/takemethere/mines.json	376	Ruins of Unkah		json	1
+1600	3647	0	src/main/resources/takemethere/mines.json	383	Shayzien		json	1
+2744	3150	0	src/main/resources/takemethere/mines.json	390	South Brimhaven		json	1
+2829	3245	0	src/main/resources/takemethere/mines.json	397	South Crandor		json	1
+1632	3277	0	src/main/resources/takemethere/mines.json	404	South Salvager Overlook		json	2
+3287	3365	0	src/main/resources/takemethere/mines.json	418	South-east Varrock		json	1
+1239	3043	0	src/main/resources/takemethere/mines.json	425	South-west Tlati Rainforest		json	2
+3177	3370	0	src/main/resources/takemethere/mines.json	432	South-west Varrock		json	1
+3014	3589	0	src/main/resources/takemethere/mines.json	439	South-west Wilderness		json	1
+3105	3569	0	src/main/resources/takemethere/mines.json	446	Southern Wilderness		json	1
+1740	2963	0	src/main/resources/takemethere/mines.json	453	Stonecutter Outpost		json	2
+1168	3320	0	src/main/resources/takemethere/mines.json	460	Stranglewood		json	2
+3271	6050	0	src/main/resources/takemethere/mines.json	467	Trahaearn		json	2
+3416	3160	0	src/main/resources/takemethere/mines.json	474	Uzer		json	1
+3489	3041	0	src/main/resources/takemethere/mines.json	481	Uzer Oasis		json	1
+3760	3760	0	src/main/resources/takemethere/mines.json	488	Verdant Valley		json	1
+2908	3362	0	src/main/resources/takemethere/mines.json	495	West Falador		json	1
+2315	3854	0	src/main/resources/takemethere/mines.json	502	West Fremennik Isles		json	1
+3142	3145	0	src/main/resources/takemethere/mines.json	509	West Lumbridge Swamp		json	1
+3316	3203	0	src/main/resources/takemethere/misc-farming-patches.json	5	Al Kharid (cactus)		json	1
+2471	2703	0	src/main/resources/takemethere/misc-farming-patches.json	12	Anglers' Retreat (hardwood)		json	1
+1450	3354	0	src/main/resources/takemethere/misc-farming-patches.json	19	Auburnvale (belladonna)		json	1
+2919	3564	0	src/main/resources/takemethere/misc-farming-patches.json	26	Burthorpe (unferths patch)		json	1
+3087	3355	0	src/main/resources/takemethere/misc-farming-patches.json	33	Draynor Manor (belladonna)		json	1
+1232	3723	0	src/main/resources/takemethere/misc-farming-patches.json	40	Farming Guild (anima)		json	1
+1265	3748	0	src/main/resources/takemethere/misc-farming-patches.json	47	Farming Guild (cactus)		json	1
+1244	3750	0	src/main/resources/takemethere/misc-farming-patches.json	54	Farming Guild (celastrus)		json	1
+1230	3730	0	src/main/resources/takemethere/misc-farming-patches.json	61	Farming Guild (hespori)		json	1
+1229	3757	0	src/main/resources/takemethere/misc-farming-patches.json	68	Farming Guild (redwood)		json	1
+3709	3835	0	src/main/resources/takemethere/misc-farming-patches.json	75	Fossil Island Mushroom Forest (hardwood)		json	1
+1808	3556	0	src/main/resources/takemethere/misc-farming-patches.json	82	Hosidius Vinery (grape)		json	1
+1367	3032	0	src/main/resources/takemethere/misc-farming-patches.json	89	Kastori (calquat)		json	1
+2855	10205	0	src/main/resources/takemethere/misc-farming-patches.json	96	Keldagrim (kelda hops)		json	1
+2322	3153	0	src/main/resources/takemethere/misc-farming-patches.json	103	Lletya (elder cadantine)		json	1
+1687	2972	0	src/main/resources/takemethere/misc-farming-patches.json	110	Locus Oasis (hardwood)		json	1
+2796	3101	0	src/main/resources/takemethere/misc-farming-patches.json	117	North of Tai Bwo Wannai (calquat)		json	1
+3292	6119	0	src/main/resources/takemethere/misc-farming-patches.json	124	Prifddinas (crystal tree)		json	1
+2922	3425	0	src/main/resources/takemethere/misc-farming-patches.json	131	Taverley (magic beans)		json	1
+3128	2405	0	src/main/resources/takemethere/misc-farming-patches.json	138	The Summer Shore (calquat)		json	1
+3452	3473	0	src/main/resources/takemethere/misc-farming-patches.json	145	West of Canifis (mushroom)		json	2
+2963	3340	3	src/main/resources/takemethere/misc-farming-patches.json	152	White Knights' Castle (enriched snapdragon)		json	1
+3440	3541	2	src/main/resources/takemethere/morytania-bosses.json	12	Grotesque Guardians		json	1
+3749	2973	0	src/main/resources/takemethere/morytania-dungeons.json	12	Morytania Spider Cave		json	1
+3748	2974	0	src/main/resources/takemethere/morytania-dungeons.json	19	Mos Le'Harmless Cave		json	1
+3633	3359	0	src/main/resources/takemethere/morytania-general-pois.json	5	Blisterwood tree		json	1
+3660	3520	0	src/main/resources/takemethere/morytania-general-pois.json	12	Ectofuntus		json	1
+3654	3386	0	src/main/resources/takemethere/morytania-general-pois.json	19	Hallowed Sepulchre		json	1
+3480	3240	0	src/main/resources/takemethere/morytania-general-pois.json	26	Temple Trekking		json	1
+3663	3219	0	src/main/resources/takemethere/morytania-general-pois.json	33	Theatre of Blood		json	1
+3801	3015	0	src/main/resources/takemethere/morytania-general-pois.json	40	Trouble Brewing		json	1
+3691	3496	0	src/main/resources/takemethere/morytania-shop-locations.json	5	Ak-Haranu's Exotic Shop - Port Phasmatys docks (Bolt racks)		json	1
+3628	3526	0	src/main/resources/takemethere/morytania-shop-locations.json	12	Alice's Farming shop		json	1
+3515	3241	0	src/main/resources/takemethere/morytania-shop-locations.json	19	Aurel's Supplies - Burgh de Rott (General store)		json	1
+3497	3508	0	src/main/resources/takemethere/morytania-shop-locations.json	26	Barkers' Haberdashery - Canifis (Clothing)		json	1
+3641	3336	0	src/main/resources/takemethere/morytania-shop-locations.json	33	Darkmeyer General Store		json	1
+3645	3359	0	src/main/resources/takemethere/morytania-shop-locations.json	40	Darkmeyer Lantern Shop (Candle shop)		json	1
+3620	3387	0	src/main/resources/takemethere/morytania-shop-locations.json	47	Darkmeyer Meat Shop (Food shop)		json	1
+3601	3379	0	src/main/resources/takemethere/morytania-shop-locations.json	54	Darkmeyer Seamstress (Clothes shop)		json	1
+3687	2979	0	src/main/resources/takemethere/morytania-shop-locations.json	61	Dodgy Mike's Second Hand Clothing - Mos Le'Harmless (Clothes shop)		json	1
+3474	3500	0	src/main/resources/takemethere/morytania-shop-locations.json	68	General Store - Canifis		json	1
+3488	3478	0	src/main/resources/takemethere/morytania-shop-locations.json	75	Hair of the Dog - Canifis (Moonlight mead)		json	1
+3666	2993	0	src/main/resources/takemethere/morytania-shop-locations.json	82	Harpoon Joe's House of 'Rum' - Mos Le'Harmless (Pub)		json	1
+3810	3023	0	src/main/resources/takemethere/morytania-shop-locations.json	89	Honest Jimmy's House of Stuff - Trouble Brewing		json	1
+3673	3222	0	src/main/resources/takemethere/morytania-shop-locations.json	96	Mysterious Stranger - Theatre of Blood (Teleports)		json	1
+3659	3477	0	src/main/resources/takemethere/morytania-shop-locations.json	103	Port Phasmatys General Store		json	1
+3746	3301	0	src/main/resources/takemethere/morytania-shop-locations.json	110	Rat & Bat - Slepe (Bloody bracer)		json	1
+3489	3296	0	src/main/resources/takemethere/morytania-shop-locations.json	117	Razmire Builders Merchants - Mort'ton (Building supplies)		json	1
+3489	3297	0	src/main/resources/takemethere/morytania-shop-locations.json	124	Razmire General Store - Mort'ton		json	1
+3505	3499	0	src/main/resources/takemethere/morytania-shop-locations.json	131	Rufus' Meat Emporium - Canifis (Food)		json	1
+3619	3310	0	src/main/resources/takemethere/morytania-shop-locations.json	138	Skull in a Chest Inn - North-eastern Meiyerditch (None)		json	1
+3511	3508	0	src/main/resources/takemethere/morytania-shop-locations.json	145	Slayer Equipment - Mazchna/Achtryn		json	2
+3689	2954	0	src/main/resources/takemethere/morytania-shop-locations.json	159	Smithing Smith's Shop - Mos Le'Harmless (Sword shop)		json	1
+3619	9475	0	src/main/resources/takemethere/morytania-shop-locations.json	166	Temple Supplies - Temple of the Eye		json	1
+3594	3398	0	src/main/resources/takemethere/morytania-shop-locations.json	173	The Crypt - Darkmeyer (Blood pint)		json	1
+3676	3494	0	src/main/resources/takemethere/morytania-shop-locations.json	180	The Green Ghost - Port Phasmatys (Nothing)		json	1
+3662	2985	0	src/main/resources/takemethere/morytania-shop-locations.json	187	The Other Inn - Mos Le'Harmless (Pub)		json	1
+3671	2932	0	src/main/resources/takemethere/morytania-shop-locations.json	194	Trader Stan's Trading Post - Mos Le'Harmless (General store)		json	1
+3701	3501	0	src/main/resources/takemethere/morytania-shop-locations.json	201	Trader Stan's Trading Post - Port Phasmatys (General store)		json	1
+3604	3201	0	src/main/resources/takemethere/morytania-shop-locations.json	208	Trader Sven's Black-market Goods - Meiyerditch (Clothing)		json	1
+3671	2972	0	src/main/resources/takemethere/morytania-shop-locations.json	215	Two Feet Charley's Fish Shop - Mos Le'Harmless (Fishing shop)		json	1
+3423	3542	1	src/main/resources/takemethere/morytania-slayer-locations.json	3	Aberrant spectre - Slayer Tower (Floor 1)		json	1
+3408	3573	2	src/main/resources/takemethere/morytania-slayer-locations.json	10	Abyssal demon - Slayer Tower (Floor 2)		json	1
+3748	9373	0	src/main/resources/takemethere/morytania-slayer-locations.json	19	Araxxor - Morytania Spider Cave		json	2
+3433	3552	0	src/main/resources/takemethere/morytania-slayer-locations.json	31	Banshee - Slayer Tower (Floor 0)		json	1
+3412	3560	1	src/main/resources/takemethere/morytania-slayer-locations.json	38	Bloodveld - Slayer Tower (Floor 1)		json	1
+3756	9432	0	src/main/resources/takemethere/morytania-slayer-locations.json	45	Cave horror - Mos Le'Harmless Cave		json	1
+3419	3574	0	src/main/resources/takemethere/morytania-slayer-locations.json	52	Crawling Hand - Slayer Tower (Floor 0)		json	1
+3617	3477	0	src/main/resources/takemethere/morytania-slayer-locations.json	59	Feral Vampyre - Haunted Woods		json	1
+3443	3548	2	src/main/resources/takemethere/morytania-slayer-locations.json	66	Gargoyle - Slayer Tower top floor		json	1
+3412	3512	0	src/main/resources/takemethere/morytania-slayer-locations.json	75	Ghoul - South of the Slayer Tower		json	1
+3434	3570	1	src/main/resources/takemethere/morytania-slayer-locations.json	80	Infernal Mage - Slayer Tower (Floor 1)		json	1
+3739	3034	0	src/main/resources/takemethere/morytania-slayer-locations.json	87	Jungle horror - Mos Le'Harmless		json	1
+3492	3285	0	src/main/resources/takemethere/morytania-slayer-locations.json	94	Loar Shade - Mort'ton		json	1
+3443	3570	2	src/main/resources/takemethere/morytania-slayer-locations.json	101	Nechryael - Slayer Tower Top Floor		json	1
+3752	3358	0	src/main/resources/takemethere/morytania-slayer-locations.json	108	Swamp Crab - Slepe		json	1
+3602	3363	0	src/main/resources/takemethere/morytania-slayer-locations.json	115	Vyrewatch Sentinel - Darkmeyer		json	1
+3803	2843	0	src/main/resources/takemethere/morytania-slayer-locations.json	122	Zombie pirate - Harmony Island		json	1
+3439	3354	0	src/main/resources/takemethere/morytania-snail-locations.json	3	Bark Blamish Snail - Mort Myre Swamp		json	1
+3519	3439	0	src/main/resources/takemethere/morytania-snail-locations.json	10	Blood Blamish Snail - Mort Myre Swamp		json	1
+3517	3437	0	src/main/resources/takemethere/morytania-snail-locations.json	17	Bruise Blamish Snail - Mort Myre Swamp		json	1
+3463	3404	0	src/main/resources/takemethere/morytania-snail-locations.json	24	Myre Blamish Snail - Mort Myre Swamp		json	1
+3467	3404	0	src/main/resources/takemethere/morytania-snail-locations.json	31	Ochre Blamish Snail - Mort Myre Swamp		json	1
+3598	3356	0	src/main/resources/takemethere/morytania-thieving-spots.json	5	Alek Constantine - Pickpocket		json	1
+3609	3384	0	src/main/resources/takemethere/morytania-thieving-spots.json	12	Caninelle Draynar - Pickpocket		json	2
+3613	3390	0	src/main/resources/takemethere/morytania-thieving-spots.json	19	Carnivus Belamorta - Pickpocket		json	1
+3600	3392	0	src/main/resources/takemethere/morytania-thieving-spots.json	26	Crimsonette van Marr - Pickpocket		json	3
+3644	3378	0	src/main/resources/takemethere/morytania-thieving-spots.json	33	Diphylla Bechstein - Pickpocket		json	2
+3784	9225	0	src/main/resources/takemethere/morytania-thieving-spots.json	38	Dr Fenkenstrain - Pickpocket		json	1
+3630	3382	0	src/main/resources/takemethere/morytania-thieving-spots.json	47	Draconis Sanguine - Pickpocket		json	2
+3599	3337	0	src/main/resources/takemethere/morytania-thieving-spots.json	54	Episcula Helsing - Pickpocket		json	1
+3598	3362	0	src/main/resources/takemethere/morytania-thieving-spots.json	68	Haemas Lamescus - Pickpocket		json	1
+3621	3394	0	src/main/resources/takemethere/morytania-thieving-spots.json	75	Lasenna Rasputin - Pickpocket		json	2
+3610	3345	0	src/main/resources/takemethere/morytania-thieving-spots.json	82	Misdrievus Shadum - Pickpocket		json	1
+3620	3383	0	src/main/resources/takemethere/morytania-thieving-spots.json	89	Mort Nightshade - Pickpocket		json	1
+3598	3382	0	src/main/resources/takemethere/morytania-thieving-spots.json	96	Mortina Daubenton - Pickpocket		json	1
+3610	3325	0	src/main/resources/takemethere/morytania-thieving-spots.json	103	Nakasa Jovkai - Pickpocket		json	1
+3610	3340	0	src/main/resources/takemethere/morytania-thieving-spots.json	110	Natalidae Shadum - Pickpocket		json	1
+3607	3362	0	src/main/resources/takemethere/morytania-thieving-spots.json	117	Noctillion Lugosi - Pickpocket		json	1
+3656	3378	0	src/main/resources/takemethere/morytania-thieving-spots.json	131	Remus Kaninus - Pickpocket		json	1
+3598	3358	0	src/main/resources/takemethere/morytania-thieving-spots.json	145	Valentina Diaemus - Pickpocket		json	1
+3631	3391	0	src/main/resources/takemethere/morytania-thieving-spots.json	152	Vallessia Dracyula - Pickpocket		json	1
+3664	3379	0	src/main/resources/takemethere/morytania-thieving-spots.json	159	Vallessia von Pitt - Pickpocket		json	1
+3657	3378	0	src/main/resources/takemethere/morytania-thieving-spots.json	166	Vampyressa van Von - Pickpocket		json	1
+3636	3386	0	src/main/resources/takemethere/morytania-thieving-spots.json	173	Vampyrus Diaemus - Pickpocket		json	1
+3611	3393	0	src/main/resources/takemethere/morytania-thieving-spots.json	194	Vlad Diaemus - Pickpocket		json	1
+3600	3327	0	src/main/resources/takemethere/morytania-thieving-spots.json	201	Von van Von - Pickpocket		json	1
+3644	3387	0	src/main/resources/takemethere/morytania-thieving-spots.json	208	Vonnetta Varnis - Pickpocket		json	1
+3527	3209	0	src/main/resources/takemethere/morytania-utilities.json	5	Burgh de Rott Furnace		json	1
+3665	3364	0	src/main/resources/takemethere/morytania-utilities.json	12	Darkmeyer Anvil		json	1
+3657	3336	0	src/main/resources/takemethere/morytania-utilities.json	19	Darkmeyer Furnace		json	1
+3647	3371	0	src/main/resources/takemethere/morytania-utilities.json	26	Darkmeyer Potter's wheel		json	1
+3646	3368	0	src/main/resources/takemethere/morytania-utilities.json	33	Darkmeyer Pottery oven		json	1
+3688	3480	0	src/main/resources/takemethere/morytania-utilities.json	40	Port Phasmatys Furnace		json	1
+3754	3321	0	src/main/resources/takemethere/morytania-utilities.json	47	Ver Sinhaza Anvil		json	1
+3451	3235	0	src/main/resources/takemethere/shooting-stars.json	5	Abandoned Mine		json	1
+3316	2869	0	src/main/resources/takemethere/shooting-stars.json	12	Agility Pyramid mine		json	1
+3276	3166	0	src/main/resources/takemethere/shooting-stars.json	19	Al Kharid		json	1
+3296	3300	0	src/main/resources/takemethere/shooting-stars.json	26	Al Kharid mine		json	1
+2318	3271	0	src/main/resources/takemethere/shooting-stars.json	33	Arandar mine		json	1
+3093	3758	0	src/main/resources/takemethere/shooting-stars.json	40	Bandit Camp mine		json	1
+3500	3221	0	src/main/resources/takemethere/shooting-stars.json	47	Burgh de Rott		json	1
+3505	3487	0	src/main/resources/takemethere/shooting-stars.json	54	Canifis		json	1
+2804	3436	0	src/main/resources/takemethere/shooting-stars.json	61	Catherby		json	1
+2375	3834	0	src/main/resources/takemethere/shooting-stars.json	68	Central Fremennik Isles mine		json	1
+1771	3104	0	src/main/resources/takemethere/shooting-stars.json	75	Civitas illa Fortis		json	1
+2589	3480	0	src/main/resources/takemethere/shooting-stars.json	82	Coal Trucks		json	1
+2567	2860	0	src/main/resources/takemethere/shooting-stars.json	89	Corsair Cove		json	1
+2483	2888	0	src/main/resources/takemethere/shooting-stars.json	96	Corsair Cove Resource Area		json	1
+2940	3282	0	src/main/resources/takemethere/shooting-stars.json	103	Crafting Guild		json	1
+1287	3415	0	src/main/resources/takemethere/shooting-stars.json	110	Custodia Mountains		json	1
+3635	3342	0	src/main/resources/takemethere/shooting-stars.json	117	Daeyalt essence mine		json	1
+1760	3855	0	src/main/resources/takemethere/shooting-stars.json	124	Dense essence mine		json	1
+3171	2912	0	src/main/resources/takemethere/shooting-stars.json	131	Desert quarry		json	1
+3094	3237	0	src/main/resources/takemethere/shooting-stars.json	138	Draynor Village		json	1
+3018	3446	0	src/main/resources/takemethere/shooting-stars.json	145	Dwarven Mine		json	1
+3230	3157	0	src/main/resources/takemethere/shooting-stars.json	152	East Lumbridge Swamp mine		json	1
+3351	3283	0	src/main/resources/takemethere/shooting-stars.json	159	Emir's Arena		json	1
+2571	2966	0	src/main/resources/takemethere/shooting-stars.json	166	Feldip Hunter area		json	1
+3774	3816	0	src/main/resources/takemethere/shooting-stars.json	173	Fossil Island mine		json	1
+2444	3492	0	src/main/resources/takemethere/shooting-stars.json	180	Grand Tree		json	1
+1778	3495	0	src/main/resources/takemethere/shooting-stars.json	187	Hosidius mine		json	1
+2269	3160	0	src/main/resources/takemethere/shooting-stars.json	194	Isafdar mine		json	1
+2200	2794	0	src/main/resources/takemethere/shooting-stars.json	201	Isle of Souls mine		json	1
+2393	3816	0	src/main/resources/takemethere/shooting-stars.json	208	Jatizso mine		json	1
+2845	3039	0	src/main/resources/takemethere/shooting-stars.json	215	Karamja Jungle mine		json	1
+1210	3653	0	src/main/resources/takemethere/shooting-stars.json	222	Kebos Lowlands mine		json	1
+2727	3685	0	src/main/resources/takemethere/shooting-stars.json	229	Keldagrim entrance mine		json	1
+3057	3889	0	src/main/resources/takemethere/shooting-stars.json	236	Lava Maze runite mine		json	1
+2705	3335	0	src/main/resources/takemethere/shooting-stars.json	243	Legends' Guild mine		json	1
+2329	3165	0	src/main/resources/takemethere/shooting-stars.json	250	Lletya		json	1
+1534	3749	0	src/main/resources/takemethere/shooting-stars.json	257	Lovakengj		json	1
+1437	3842	0	src/main/resources/takemethere/shooting-stars.json	264	Lovakite mine		json	1
+2139	3940	0	src/main/resources/takemethere/shooting-stars.json	271	Lunar Isle mine		json	1
+3091	3964	0	src/main/resources/takemethere/shooting-stars.json	278	Mage Arena		json	1
+3030	3350	0	src/main/resources/takemethere/shooting-stars.json	285	Mining Guild		json	1
+2528	3889	0	src/main/resources/takemethere/shooting-stars.json	292	Miscellania mine		json	1
+1422	2875	0	src/main/resources/takemethere/shooting-stars.json	299	Mistrock		json	1
+3686	2971	0	src/main/resources/takemethere/shooting-stars.json	306	Mos Le'Harmless		json	1
+1322	3818	0	src/main/resources/takemethere/shooting-stars.json	313	Mount Karuulm		json	1
+1279	3819	0	src/main/resources/takemethere/shooting-stars.json	320	Mount Karuulm mine		json	1
+1258	3566	0	src/main/resources/takemethere/shooting-stars.json	327	Mount Quidamortem		json	1
+2173	3411	0	src/main/resources/takemethere/shooting-stars.json	334	Mynydd mine		json	1
+2468	2844	0	src/main/resources/takemethere/shooting-stars.json	341	Myths' Guild		json	1
+3434	2891	0	src/main/resources/takemethere/shooting-stars.json	348	Nardah		json	1
+2736	3223	0	src/main/resources/takemethere/shooting-stars.json	355	North Brimhaven mine		json	1
+2835	3298	0	src/main/resources/takemethere/shooting-stars.json	362	North Crandor mine		json	1
+3049	3942	0	src/main/resources/takemethere/shooting-stars.json	369	Pirates' Hideout mine		json	1
+1769	3711	0	src/main/resources/takemethere/shooting-stars.json	376	Piscarilius mine		json	1
+2341	3637	0	src/main/resources/takemethere/shooting-stars.json	383	Piscatoris mine		json	1
+2624	3143	0	src/main/resources/takemethere/shooting-stars.json	390	Port Khazard mine		json	1
+1486	3091	0	src/main/resources/takemethere/shooting-stars.json	397	Ralos' Rise		json	1
+2630	2995	0	src/main/resources/takemethere/shooting-stars.json	404	Rantz's cave		json	1
+2683	3701	0	src/main/resources/takemethere/shooting-stars.json	411	Rellekka mine		json	1
+3188	3934	0	src/main/resources/takemethere/shooting-stars.json	418	Resource Area		json	1
+2974	3243	0	src/main/resources/takemethere/shooting-stars.json	425	Rimmington mine		json	1
+1625	3277	0	src/main/resources/takemethere/shooting-stars.json	432	Salvager Overlook		json	1
+1597	3650	0	src/main/resources/takemethere/shooting-stars.json	439	Shayzien mine		json	1
+2827	3001	0	src/main/resources/takemethere/shooting-stars.json	446	Shilo Village mine		json	1
+2742	3145	0	src/main/resources/takemethere/shooting-stars.json	453	South Brimhaven mine		json	1
+2822	3240	0	src/main/resources/takemethere/shooting-stars.json	460	South Crandor mine		json	1
+3108	3571	0	src/main/resources/takemethere/shooting-stars.json	467	South Wilderness mine		json	1
+2608	3235	0	src/main/resources/takemethere/shooting-stars.json	474	South-east Ardougne mine		json	1
+3290	3355	0	src/main/resources/takemethere/shooting-stars.json	481	South-east Varrock mine		json	1
+3175	3364	0	src/main/resources/takemethere/shooting-stars.json	488	South-west Varrock mine		json	1
+3018	3595	0	src/main/resources/takemethere/shooting-stars.json	495	South-west Wilderness mine		json	1
+1742	2956	0	src/main/resources/takemethere/shooting-stars.json	502	Stonecutter Outpost		json	1
+2882	3476	0	src/main/resources/takemethere/shooting-stars.json	509	Taverley		json	1
+2448	3438	0	src/main/resources/takemethere/shooting-stars.json	523	Tree Gnome Stronghold		json	1
+3424	3162	0	src/main/resources/takemethere/shooting-stars.json	530	Uzer mine		json	1
+3258	3410	0	src/main/resources/takemethere/shooting-stars.json	537	Varrock		json	1
+3650	3216	0	src/main/resources/takemethere/shooting-stars.json	544	Ver Sinhaza		json	1
+3818	3803	0	src/main/resources/takemethere/shooting-stars.json	551	Volcanic Mine		json	1
+2906	3357	0	src/main/resources/takemethere/shooting-stars.json	558	West Falador mine		json	1
+3153	3152	0	src/main/resources/takemethere/shooting-stars.json	565	West Lumbridge Swamp mine		json	1
+2602	3088	0	src/main/resources/takemethere/shooting-stars.json	572	Yanille		json	1
+3511	3509	0	src/main/resources/takemethere/slayer-masters.json	5	Achtryn		json	2
+2931	3536	0	src/main/resources/takemethere/slayer-masters.json	12	Aya		json	2
+2444	4431	0	src/main/resources/takemethere/slayer-masters.json	19	Chaeldar		json	1
+2869	2982	1	src/main/resources/takemethere/slayer-masters.json	26	Duradel		json	2
+1309	3785	0	src/main/resources/takemethere/slayer-masters.json	33	Konar quo Maten		json	2
+3109	3518	0	src/main/resources/takemethere/slayer-masters.json	40	Krystilia		json	1
+2432	3425	0	src/main/resources/takemethere/slayer-masters.json	61	Nieve		json	2
+3091	3269	0	src/main/resources/takemethere/slayer-masters.json	68	Spria		json	1
+3060	3258	0	src/main/resources/takemethere/spirit-trees.json	5	East of Port Sarim		json	1
+2802	3203	0	src/main/resources/takemethere/spirit-trees.json	12	North of Brimhaven		json	1
+1253	3750	0	src/main/resources/takemethere/spirit-trees.json	19	Northern section of the Farming Guild (85 Farming is required to enter, even if planted via boost)		json	1
+2613	3858	0	src/main/resources/takemethere/spirit-trees.json	26	South-east Etceteria		json	1
+1693	3542	0	src/main/resources/takemethere/spirit-trees.json	33	South-west of Hosidius		json	1
+3004	3373	0	src/main/resources/takemethere/trees.json	5	Falador Park [ t 1 ]		json	1
+1232	3736	0	src/main/resources/takemethere/trees.json	12	Farming Guild ( 65 Farming required)		json	1
+2436	3415	0	src/main/resources/takemethere/trees.json	19	Gnome Stronghold		json	1
+1366	3321	0	src/main/resources/takemethere/trees.json	26	Nemus Retreat		json	1
+2936	3438	0	src/main/resources/takemethere/trees.json	33	Taverley		json	1
+3229	3459	0	src/main/resources/takemethere/trees.json	40	Varrock Castle courtyard		json	1
+3193	3231	0	src/main/resources/takemethere/trees.json	47	West of Lumbridge Castle		json	1
+1313	2962	0	src/main/resources/takemethere/varlamore-fishing-spots.json	3	Aldarin Small net/Bait fishing spot		json	1
+1288	3382	0	src/main/resources/takemethere/varlamore-fishing-spots.json	10	Custodia Pass Lure/Bait fishing spot		json	1
+1770	2966	0	src/main/resources/takemethere/varlamore-fishing-spots.json	19	East of Stonecutter Outpost Big net/Harpoon fishing spot		json	1
+1773	2989	0	src/main/resources/takemethere/varlamore-fishing-spots.json	26	East of Stonecutter Outpost Small net/Bait fishing spot		json	1
+1575	2953	0	src/main/resources/takemethere/varlamore-fishing-spots.json	31	East of Sunset Coast Big net/Harpoon fishing spot		json	1
+1577	2963	0	src/main/resources/takemethere/varlamore-fishing-spots.json	40	East of Sunset Coast Cage/Harpoon fishing spot		json	1
+1336	3010	0	src/main/resources/takemethere/varlamore-fishing-spots.json	45	Kastori Small net/Bait fishing spot		json	1
+1370	2844	0	src/main/resources/takemethere/varlamore-fishing-spots.json	54	Mistrock Cage/Harpoon fishing spot		json	1
+1394	3310	0	src/main/resources/takemethere/varlamore-fishing-spots.json	59	Nemus Retreat Lure/Bait fishing spot		json	1
+1738	3101	0	src/main/resources/takemethere/varlamore-fishing-spots.json	68	Park in Civitas illa Fortis Big net fishing spot		json	1
+1588	3299	0	src/main/resources/takemethere/varlamore-fishing-spots.json	75	Shipwreck Cove Big net/Harpoon fishing spot		json	1
+1565	3327	0	src/main/resources/takemethere/varlamore-fishing-spots.json	80	Shipwreck Cove Small net/Bait fishing spot		json	1
+1317	9785	0	src/main/resources/takemethere/varlamore-fishing-spots.json	87	Stalker Den Lure/Bait fishing spot		json	1
+1219	3147	0	src/main/resources/takemethere/varlamore-fishing-spots.json	94	Tal Teklan Big net/Harpoon fishing spot		json	1
+1108	3356	0	src/main/resources/takemethere/varlamore-fishing-spots.json	103	The Stranglewood Cast fishing spot		json	1
+1263	3131	0	src/main/resources/takemethere/varlamore-fishing-spots.json	108	Tlati Rainforest Lure/Bait fishing spot		json	1
+1553	3188	0	src/main/resources/takemethere/varlamore-fishing-spots.json	115	Varlamore in the river Ortus Lure/Bait fishing spot		json	1
+1693	3232	0	src/main/resources/takemethere/varlamore-general-pois.json	5	Amoxliatl		json	1
+1763	3096	0	src/main/resources/takemethere/varlamore-general-pois.json	10	Civitas illa Fortis Pottery Wheel		json	1
+1640	2921	0	src/main/resources/takemethere/varlamore-general-pois.json	19	Colossal Wyrm Agility Course		json	1
+1436	3143	0	src/main/resources/takemethere/varlamore-general-pois.json	33	Exposed altar		json	1
+1275	3160	0	src/main/resources/takemethere/varlamore-general-pois.json	45	Gemstone Crab		json	1
+1458	3188	0	src/main/resources/takemethere/varlamore-general-pois.json	61	Libation bowl		json	1
+1389	2918	0	src/main/resources/takemethere/varlamore-general-pois.json	68	Mastering Mixology		json	1
+1435	3128	0	src/main/resources/takemethere/varlamore-general-pois.json	75	Moons of Peril entrance		json	1
+1389	2899	0	src/main/resources/takemethere/varlamore-general-pois.json	82	Quetzal landing - Aldarin		json	1
+1410	3363	0	src/main/resources/takemethere/varlamore-general-pois.json	89	Quetzal landing - Auburnvale		json	1
+1448	3108	0	src/main/resources/takemethere/varlamore-general-pois.json	96	Quetzal landing - Cam Torum		json	1
+1696	3141	0	src/main/resources/takemethere/varlamore-general-pois.json	103	Quetzal landing - Civitas illa Fortis		json	1
+1672	2933	0	src/main/resources/takemethere/varlamore-general-pois.json	110	Quetzal landing - Colossal Wyrm Remains		json	1
+1776	3111	0	src/main/resources/takemethere/varlamore-general-pois.json	117	Quetzal landing - Fortis Colosseum		json	1
+1584	3055	0	src/main/resources/takemethere/varlamore-general-pois.json	124	Quetzal landing - Hunter Guild		json	1
+1343	3020	0	src/main/resources/takemethere/varlamore-general-pois.json	131	Quetzal landing - Kastori		json	1
+1703	3037	0	src/main/resources/takemethere/varlamore-general-pois.json	138	Quetzal landing - Outer Fortis		json	1
+1512	3222	0	src/main/resources/takemethere/varlamore-general-pois.json	145	Quetzal landing - Quetzacalli Gorge		json	1
+1613	3302	0	src/main/resources/takemethere/varlamore-general-pois.json	152	Quetzal landing - Salvager Overlook		json	1
+1548	2997	0	src/main/resources/takemethere/varlamore-general-pois.json	159	Quetzal landing - Sunset Coast		json	1
+1225	3090	0	src/main/resources/takemethere/varlamore-general-pois.json	166	Quetzal landing - Tal Teklan		json	1
+1437	3169	0	src/main/resources/takemethere/varlamore-general-pois.json	173	Quetzal landing - The Teomat		json	1
+1701	3085	0	src/main/resources/takemethere/varlamore-general-pois.json	178	Shrine of Ralos		json	1
+1680	3102	0	src/main/resources/takemethere/varlamore-general-pois.json	185	Stealing valuables		json	2
+1509	3289	0	src/main/resources/takemethere/varlamore-general-pois.json	194	The Hueycoatl		json	1
+1365	3370	0	src/main/resources/takemethere/varlamore-general-pois.json	201	Vale Totems		json	1
+1618	2993	0	src/main/resources/takemethere/varlamore-mining-sites.json	5	Avium Savannah crevice		json	1
+1282	3412	0	src/main/resources/takemethere/varlamore-mining-sites.json	19	Custodia Mountains mine		json	1
+1432	2882	0	src/main/resources/takemethere/varlamore-mining-sites.json	40	Mistrock mine		json	1
+1593	3106	0	src/main/resources/takemethere/varlamore-shops.json	5	Agelus' Farm Shop - Ortus Farm (Farming shop)		json	1
+1413	2972	0	src/main/resources/takemethere/varlamore-shops.json	12	Aldarin General Store		json	1
+1210	3096	0	src/main/resources/takemethere/varlamore-shops.json	19	Arcuani's Archery Supplies - Tal Teklan		json	1
+1764	3104	0	src/main/resources/takemethere/varlamore-shops.json	26	Artima's Crafting Supplies - Civitas illa Fortis		json	1
+1720	3076	0	src/main/resources/takemethere/varlamore-shops.json	33	Atlazora's Rest - Outer Fortis (Pub)		json	1
+1395	3354	0	src/main/resources/takemethere/varlamore-shops.json	40	Auburn Pub - Auburnvale		json	1
+1377	3347	0	src/main/resources/takemethere/varlamore-shops.json	47	Auburnvale General Store		json	1
+1449	9584	1	src/main/resources/takemethere/varlamore-shops.json	54	Cam Torum Blacksmith (Weapons and square shields)		json	1
+1426	9559	1	src/main/resources/takemethere/varlamore-shops.json	61	Cam Torum General Store		json	1
+1703	3120	0	src/main/resources/takemethere/varlamore-shops.json	68	Cobado's Groceries - Civitas illa Fortis (Cookery shop)		json	1
+1437	9560	1	src/main/resources/takemethere/varlamore-shops.json	75	Conara's Jewels - Cam Torum (Jewellery shop)		json	1
+1394	3366	0	src/main/resources/takemethere/varlamore-shops.json	82	Construction supplies - Auburnvale (Sawmill)		json	1
+1203	3119	0	src/main/resources/takemethere/varlamore-shops.json	89	Dyes to Die For - Tal Teklan		json	1
+1754	3075	0	src/main/resources/takemethere/varlamore-shops.json	96	Emelio's Kebab Shop - Varlamore		json	1
+1419	2984	0	src/main/resources/takemethere/varlamore-shops.json	103	Faustus' Fruit and Veg - Aldarin (Food)		json	1
+1656	3104	0	src/main/resources/takemethere/varlamore-shops.json	110	Floria's Fashion - Civitas illa Fortis (Clothes shop)		json	1
+1352	3298	0	src/main/resources/takemethere/varlamore-shops.json	117	Forestry Shop - Nemus Retreat		json	1
+1687	3112	0	src/main/resources/takemethere/varlamore-shops.json	124	Fortis Baker's Stall - Civitas illa Fortis (Food shop)		json	1
+1656	3143	0	src/main/resources/takemethere/varlamore-shops.json	131	Fortis Blacksmith - Civitas illa Fortis (Sword shop)		json	1
+1675	3112	0	src/main/resources/takemethere/varlamore-shops.json	138	Fortis Fur Stall - Civitas illa Fortis (Furs)		json	1
+1675	3101	0	src/main/resources/takemethere/varlamore-shops.json	145	Fortis Gem Stall - Civitas illa Fortis		json	1
+1667	3126	0	src/main/resources/takemethere/varlamore-shops.json	152	Fortis General Store - Civitas illa Fortis		json	1
+1677	3114	0	src/main/resources/takemethere/varlamore-shops.json	159	Fortis Silk Stall - Civitas illa Fortis		json	1
+1686	3101	0	src/main/resources/takemethere/varlamore-shops.json	166	Fortis Spice Stall - Civitas illa Fortis		json	1
+1437	9553	1	src/main/resources/takemethere/varlamore-shops.json	173	Huito's Herbal Supplies - Cam Torum (Herbalist)		json	1
+1562	3060	0	src/main/resources/takemethere/varlamore-shops.json	180	Imia's Supplies - Hunter Guild		json	1
+1357	3061	0	src/main/resources/takemethere/varlamore-shops.json	187	Kastori Farming Supplies		json	1
+1377	3044	0	src/main/resources/takemethere/varlamore-shops.json	194	Kastori General Store		json	1
+1402	3344	0	src/main/resources/takemethere/varlamore-shops.json	201	Lunami's Axe Shop - Auburnvale		json	1
+1398	2870	0	src/main/resources/takemethere/varlamore-shops.json	208	Mistrock Mining Supplies		json	1
+1395	9312	0	src/main/resources/takemethere/varlamore-shops.json	215	Mixology Rewards - Mastering Mixology		json	1
+1360	2922	0	src/main/resources/takemethere/varlamore-shops.json	222	Moonrise Wines - Moonrise Brewery and Winery		json	1
+1366	3304	0	src/main/resources/takemethere/varlamore-shops.json	229	Nemus Retreat (Pub)		json	1
+1720	3060	0	src/main/resources/takemethere/varlamore-shops.json	236	Outer Fortis General Store		json	1
+1565	3034	0	src/main/resources/takemethere/varlamore-shops.json	243	Pellem's Fur Store - Hunter Guild		json	1
+1557	2962	0	src/main/resources/takemethere/varlamore-shops.json	250	Picaria's Fishing Shop - Sunset Coast		json	1
+1515	3226	0	src/main/resources/takemethere/varlamore-shops.json	257	Quetzacalli Gorge General Store		json	1
+1618	3293	0	src/main/resources/takemethere/varlamore-shops.json	264	Salius' Armour Shop - Salvager Overlook (Platebodies)		json	1
+1625	3291	0	src/main/resources/takemethere/varlamore-shops.json	271	Salvager Overlook General Store		json	1
+1412	3343	0	src/main/resources/takemethere/varlamore-shops.json	278	Sebamo's Sublime Staffs - Auburnvale		json	1
+1384	2872	0	src/main/resources/takemethere/varlamore-shops.json	285	Shields of Mistrock		json	1
+1772	3062	0	src/main/resources/takemethere/varlamore-shops.json	292	Spike's Spikes - Outer Fortis (Mace shop)		json	1
+1390	2856	0	src/main/resources/takemethere/varlamore-shops.json	299	Stick Your Ore Inn - Mistrock, South of Aldarin (Pub)		json	1
+1742	2977	0	src/main/resources/takemethere/varlamore-shops.json	306	Stonecutter Supplies - Stonecutter Outpost (Stonemason)		json	1
+1375	3037	0	src/main/resources/takemethere/varlamore-shops.json	313	Sulisal's Superb Fishing Store - Kastori		json	1
+1382	2931	0	src/main/resources/takemethere/varlamore-shops.json	320	Sunlight's Sanctum - Aldarin (Pub)		json	1
+1514	2988	0	src/main/resources/takemethere/varlamore-shops.json	327	Sunset Coast General Store		json	1
+1241	3109	0	src/main/resources/takemethere/varlamore-shops.json	334	Tal Teklan General Store		json	1
+1211	3118	0	src/main/resources/takemethere/varlamore-shops.json	341	Tal Teklan Rune Shop (Magic shop)		json	1
+1558	9451	0	src/main/resources/takemethere/varlamore-shops.json	348	The Burrow - Hunter Guild (Trapper's tipple)		json	1
+1711	3121	0	src/main/resources/takemethere/varlamore-shops.json	355	The Flaming Arrow - Civitas illa Fortis (Pub)		json	1
+1226	3118	0	src/main/resources/takemethere/varlamore-shops.json	362	The King's Inn - Tal Teklan (Pub)		json	1
+1431	9584	1	src/main/resources/takemethere/varlamore-shops.json	369	The Lost Pickaxe - Cam Torum (Pub)		json	1
+1426	9571	1	src/main/resources/takemethere/varlamore-shops.json	376	The Runic Emporium - Cam Torum (Magic shop)		json	1
+1496	3223	0	src/main/resources/takemethere/varlamore-shops.json	383	The Windbreaker - Quetzacalli Gorge (Pub)		json	1
+1515	2994	0	src/main/resources/takemethere/varlamore-shops.json	390	Thurid's Brain Buckets - Sunset Coast (Helmet shop)		json	1
+1443	9553	1	src/main/resources/takemethere/varlamore-shops.json	397	Tizoro's Pickaxes - Cam Torum (Mining Shop)		json	1
+1430	2975	0	src/main/resources/takemethere/varlamore-shops.json	404	Toci's Gem Store - Aldarin		json	1
+1455	2968	0	src/main/resources/takemethere/varlamore-shops.json	411	Trader Stan's Trading Post - Aldarin (General store)		json	1
+1743	3136	0	src/main/resources/takemethere/varlamore-shops.json	418	Trader Stan's Trading Post - Civitas illa Fortis (General store)		json	1
+1514	2970	0	src/main/resources/takemethere/varlamore-shops.json	425	Trader Stan's Trading Post - Sunset Coast (General store)		json	1
+1366	3367	0	src/main/resources/takemethere/varlamore-shops.json	432	Vale Research Exchange - Auburnvale		json	1
+1639	2923	0	src/main/resources/takemethere/varlamore-shops.json	439	Worm Tongue's Wares - Colossal Wyrm Remains		json	1
+1443	9559	1	src/main/resources/takemethere/varlamore-shops.json	446	Yarnio's Baked Goods - Cam Torum (Cookery shop)		json	1
+1688	3111	0	src/main/resources/takemethere/varlamore-thieving-spots.json	5	Bakery stall (Civitas illa Fortis)		json	1
+1867	3297	0	src/main/resources/takemethere/varlamore-thieving-spots.json	12	Cannonball stall (Port Roberts)		json	1
+1549	3120	0	src/main/resources/takemethere/varlamore-thieving-spots.json	17	Farmer (Ortus Farm)		json	1
+1861	3292	0	src/main/resources/takemethere/varlamore-thieving-spots.json	26	Fish stall (Port Roberts)		json	1
+1673	3111	0	src/main/resources/takemethere/varlamore-thieving-spots.json	31	Fur stall (Civitas illa Fortis)		json	1
+1674	3101	0	src/main/resources/takemethere/varlamore-thieving-spots.json	38	Gem stall (Civitas illa Fortis)		json	1
+1424	2971	0	src/main/resources/takemethere/varlamore-thieving-spots.json	45	Guard (Aldarin market)		json	1
+1394	3344	0	src/main/resources/takemethere/varlamore-thieving-spots.json	52	Guard (Auburnvale)		json	1
+1683	3114	0	src/main/resources/takemethere/varlamore-thieving-spots.json	59	Guard (Civitas illa Fortis)		json	1
+1347	3026	0	src/main/resources/takemethere/varlamore-thieving-spots.json	66	Guard (Kastori)		json	1
+1242	3104	0	src/main/resources/takemethere/varlamore-thieving-spots.json	73	Guard (Tal Teklan)		json	1
+1631	3101	0	src/main/resources/takemethere/varlamore-thieving-spots.json	80	Jewellery case (Civitas illa Fortis)		json	1
+1659	3150	0	src/main/resources/takemethere/varlamore-thieving-spots.json	87	Knight of Varlamore (Civitas illa Fortis)		json	1
+1582	3131	0	src/main/resources/takemethere/varlamore-thieving-spots.json	96	Master Farmer (Ortus Farm)		json	1
+1682	3052	0	src/main/resources/takemethere/varlamore-thieving-spots.json	101	Master Farmer (Outer Fortis)		json	1
+1862	3295	0	src/main/resources/takemethere/varlamore-thieving-spots.json	110	Ore stall (Port Roberts)		json	1
+1676	3114	0	src/main/resources/takemethere/varlamore-thieving-spots.json	115	Silk stall (Civitas illa Fortis)		json	1
+1867	3288	0	src/main/resources/takemethere/varlamore-thieving-spots.json	124	Silver stall (Port Roberts)		json	1
+1685	3098	0	src/main/resources/takemethere/varlamore-thieving-spots.json	129	Spice stall (Civitas illa Fortis)		json	1
+1864	3297	0	src/main/resources/takemethere/varlamore-thieving-spots.json	138	Vegetable stall (Port Roberts)		json	1
+1309	3807	0	src/main/resources/takemethere/zeah-bosses.json	5	Alchemical Hydra		json	1
+1840	9900	0	src/main/resources/takemethere/zeah-bosses.json	12	Sarachnis		json	1
+1666	10050	0	src/main/resources/takemethere/zeah-bosses.json	19	Skotizo		json	1
+1630	3981	0	src/main/resources/takemethere/zeah-bosses.json	26	Wintertodt		json	2
+1199	3737	0	src/main/resources/takemethere/zeah-fishing-spots.json	3	Around the Farming Guild Big net/Harpoon fishing spot		json	1
+1536	3414	0	src/main/resources/takemethere/zeah-fishing-spots.json	12	East of Land's End Small net/Bait fishing spot		json	1
+1676	3489	0	src/main/resources/takemethere/zeah-fishing-spots.json	17	Hosidius Big net/Harpoon fishing spot		json	1
+1669	3475	0	src/main/resources/takemethere/zeah-fishing-spots.json	26	Hosidius Cage/Harpoon fishing spot		json	1
+1714	3607	0	src/main/resources/takemethere/zeah-fishing-spots.json	33	Hosidius Lure/Bait fishing spot		json	1
+1819	3603	0	src/main/resources/takemethere/zeah-fishing-spots.json	38	Hosidius Small net/Bait fishing spot		json	1
+1369	3639	0	src/main/resources/takemethere/zeah-fishing-spots.json	47	Lake Molch aerial fishing spot		json	1
+1747	3802	0	src/main/resources/takemethere/zeah-fishing-spots.json	54	Port Piscarilius Cage/Harpoon fishing spot		json	1
+1720	3683	0	src/main/resources/takemethere/zeah-fishing-spots.json	61	Port Piscarilius Lure/Bait fishing spot		json	1
+1826	3771	0	src/main/resources/takemethere/zeah-fishing-spots.json	68	Port Piscarilius Rod/Sandworms fishing spot		json	1
+1761	3795	0	src/main/resources/takemethere/zeah-fishing-spots.json	75	Port Piscarilius Small net/Bait fishing spot		json	1
+1581	3563	0	src/main/resources/takemethere/zeah-fishing-spots.json	82	Shayzien Lure/Bait fishing spot		json	1
+1644	3558	0	src/main/resources/takemethere/zeah-fishing-spots.json	89	South of Watson's house Lure/Bait fishing spot		json	1
+1271	3707	0	src/main/resources/takemethere/zeah-fishing-spots.json	96	South-east of the Farming Guild Lure/Bait fishing spot		json	1
+1485	3434	0	src/main/resources/takemethere/zeah-fishing-spots.json	103	West of Land's End Big net/Harpoon fishing spot		json	1
+1493	3441	0	src/main/resources/takemethere/zeah-fishing-spots.json	110	West of Land's End Cage/Harpoon fishing spot		json	1
+1486	3431	0	src/main/resources/takemethere/zeah-fishing-spots.json	117	West of Land's End Small net/Bait fishing spot		json	1
+1632	3810	0	src/main/resources/takemethere/zeah-general-pois.json	5	Arceuus Library		json	1
+1368	3716	0	src/main/resources/takemethere/zeah-general-pois.json	12	Battlefront		json	1
+1716	3883	0	src/main/resources/takemethere/zeah-general-pois.json	40	Dark Altar		json	1
+1764	3853	0	src/main/resources/takemethere/zeah-general-pois.json	47	Dense essence mine		json	1
+1795	9925	0	src/main/resources/takemethere/zeah-general-pois.json	61	Grubby Chest		json	1
+1679	3618	0	src/main/resources/takemethere/zeah-general-pois.json	68	Hosidius Kitchen		json	1
+1628	3673	0	src/main/resources/takemethere/zeah-general-pois.json	75	Kourend Castle		json	1
+1370	3633	0	src/main/resources/takemethere/zeah-general-pois.json	82	Lake Molch		json	1
+1311	3807	0	src/main/resources/takemethere/zeah-general-pois.json	89	Mount Karuulm		json	1
+1246	3550	0	src/main/resources/takemethere/zeah-general-pois.json	96	Mount Quidamortem		json	1
+1768	3751	0	src/main/resources/takemethere/zeah-general-pois.json	101	Stealing artefacts		json	1
+1823	3497	0	src/main/resources/takemethere/zeah-general-pois.json	110	Tithe Farm		json	1
+1250	3735	0	src/main/resources/takemethere/zeah-shops.json	5	Allanna's Farming Shop - Farming Guild		json	1
+1367	3635	0	src/main/resources/takemethere/zeah-shops.json	12	Alry the Angler's Angling Accessories - Molch lake		json	1
+1246	3740	0	src/main/resources/takemethere/zeah-shops.json	19	Amelia's Seed Shop - Farming Guild		json	1
+1561	3572	0	src/main/resources/takemethere/zeah-shops.json	26	Blair's Armour - Shayzien		json	1
+1567	3545	0	src/main/resources/takemethere/zeah-shops.json	33	Briget's Weapons - Shayzien		json	1
+1622	3500	0	src/main/resources/takemethere/zeah-shops.json	40	Construction supplies - Woodcutting Guild		json	1
+1538	3559	0	src/main/resources/takemethere/zeah-shops.json	47	Daryl's Ranging Surplus - Shayzien		json	1
+1800	3501	0	src/main/resources/takemethere/zeah-shops.json	54	Farmer Gricoller's Rewards - Hosidius		json	1
+1664	3732	0	src/main/resources/takemethere/zeah-shops.json	61	Filamina's Wares - Arceuus		json	1
+1829	3724	0	src/main/resources/takemethere/zeah-shops.json	68	Frankie's Fishing Emporium - Port Piscarilius		json	1
+1247	3735	0	src/main/resources/takemethere/zeah-shops.json	75	Garden Centre - Farming Guild		json	1
+1517	3594	0	src/main/resources/takemethere/zeah-shops.json	82	Jennifer's General Supplies - Shayzien		json	1
+1785	3757	0	src/main/resources/takemethere/zeah-shops.json	89	Kenelme's Wares - Port Piscarilius		json	1
+1639	3684	0	src/main/resources/takemethere/zeah-shops.json	96	Kourend Castle Baker's Stall		json	1
+1634	3684	0	src/main/resources/takemethere/zeah-shops.json	103	Kourend Castle Gem Stall		json	2
+1808	3726	0	src/main/resources/takemethere/zeah-shops.json	110	Leenz's General Supplies - Port Piscarilius		json	1
+1548	3755	0	src/main/resources/takemethere/zeah-shops.json	117	Little Munty's Little Shop - Lovakengj		json	1
+1770	3590	0	src/main/resources/takemethere/zeah-shops.json	124	Little Shop of Horace - Hosidius		json	1
+1767	3599	0	src/main/resources/takemethere/zeah-shops.json	131	Logava Gricoller's Cooking Supplies - Hosidius		json	1
+1298	3797	0	src/main/resources/takemethere/zeah-shops.json	138	Mount Karuulm Weapon Shop		json	1
+1752	3608	0	src/main/resources/takemethere/zeah-shops.json	145	Pelters' Veg Stall - Hosidius		json	1
+1649	3502	0	src/main/resources/takemethere/zeah-shops.json	152	Perry's Chop-chop Shop - Woodcutting Guild		json	1
+1717	3732	0	src/main/resources/takemethere/zeah-shops.json	159	Regath's Wares - Arceuus		json	1
+1504	3596	0	src/main/resources/takemethere/zeah-shops.json	166	Shayzien Styles		json	1
+1309	3784	0	src/main/resources/takemethere/zeah-shops.json	173	Slayer Equipment - Konar quo Maten		json	2
+1548	3569	0	src/main/resources/takemethere/zeah-shops.json	187	The Cloak and Stagger - Shayzien		json	1
+1561	3767	0	src/main/resources/takemethere/zeah-shops.json	194	The Deeper Lode - Lovakengj		json	1
+1737	3623	0	src/main/resources/takemethere/zeah-shops.json	201	The Golden Field - Hosidius		json	1
+1766	3687	0	src/main/resources/takemethere/zeah-shops.json	208	The Legless Faun - Kingstown		json	1
+1517	3834	0	src/main/resources/takemethere/zeah-shops.json	215	Thirus Urkar's Fine Dynamite Store - Lovakengj		json	1
+1716	3750	0	src/main/resources/takemethere/zeah-shops.json	222	Thyria's Wares - Arceuus		json	1
+1454	3858	0	src/main/resources/takemethere/zeah-shops.json	229	Toothy's Pickaxes - Lovakengj		json	1
+1495	3403	0	src/main/resources/takemethere/zeah-shops.json	236	Trader Stan's Trading Post - Land's End		json	1
+1809	3679	0	src/main/resources/takemethere/zeah-shops.json	243	Trader Stan's Trading Post - Port Piscarilius		json	1
+1841	3786	0	src/main/resources/takemethere/zeah-shops.json	250	Tynan's Fishing Supplies - Port Piscarilius		json	1
+1763	3594	0	src/main/resources/takemethere/zeah-shops.json	257	Vannah's Farming Stall - Hosidius		json	1
+1812	3745	0	src/main/resources/takemethere/zeah-shops.json	264	Warrens Fish Monger - The Warrens		json	2
+1638	3683	0	src/main/resources/takemethere/zeah-thieving-spots.json	3	Bakery stall (Kingstown)		json	1
+1633	3662	0	src/main/resources/takemethere/zeah-thieving-spots.json	10	Fruit stall (Kingstown)		json	1
+1743	3565	0	src/main/resources/takemethere/zeah-thieving-spots.json	24	Guard (Hosidius)		json	1
+1469	3556	0	src/main/resources/takemethere/zeah-thieving-spots.json	31	Kourend Guard (Shayzien)		json	1
+1236	3727	0	src/main/resources/takemethere/zeah-thieving-spots.json	38	Master Farmer (Farming Guild)		json	1
+1761	3633	0	src/main/resources/takemethere/zeah-thieving-spots.json	45	Master Farmer (Hosidius)		json	1
+1626	3681	0	src/main/resources/takemethere/zeah-thieving-spots.json	54	Silk stall (Kingstown)		json	1
+1626	3664	0	src/main/resources/takemethere/zeah-thieving-spots.json	61	Silver stall (Kingstown)		json	1
+1648	3683	0	src/main/resources/takemethere/zeah-thieving-spots.json	68	Tea stall (Kingstown)		json	1

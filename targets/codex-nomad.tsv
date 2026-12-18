@@ -1,1 +1,81 @@
-x	y	z	file	line	context	extractor	count
+x	y	z	file	line	context	group	extractor	count
+3211	3247	0	src/main/resources/com/codex/nomad/route.txt	6	Setting up for Agility		pattern	2
+3238	3199	0	src/main/resources/com/codex/nomad/route.txt	7	Setting up for Agility		pattern	1
+3081	3421	0	src/main/resources/com/codex/nomad/route.txt	9	Setting up for Agility		pattern	1
+3231	3203	0	src/main/resources/com/codex/nomad/route.txt	10	Setting up for Agility		pattern	1
+3103	3279	0	src/main/resources/com/codex/nomad/route.txt	14	Setting up for Agility		pattern	1
+3081	3250	0	src/main/resources/com/codex/nomad/route.txt	15	Setting up for Agility		pattern	4
+2667	3157	0	src/main/resources/com/codex/nomad/route.txt	20	Setting up for Agility		pattern	1
+2668	3311	0	src/main/resources/com/codex/nomad/route.txt	24	Setting up for Agility		pattern	1
+2809	3191	0	src/main/resources/com/codex/nomad/route.txt	26	Setting up for Agility		pattern	2
+3347	2827	0	src/main/resources/com/codex/nomad/route.txt	29	Setting up for Agility		pattern	2
+3233	3421	0	src/main/resources/com/codex/nomad/route.txt	31	Setting up for Agility		pattern	1
+3013	3224	0	src/main/resources/com/codex/nomad/route.txt	35	Setting up for Agility		pattern	2
+3133	3621	0	src/main/resources/com/codex/nomad/route.txt	42	Setting up for Agility		pattern	2
+2949	3820	0	src/main/resources/com/codex/nomad/route.txt	44	Setting up for Agility		pattern	1
+3286	3930	0	src/main/resources/com/codex/nomad/route.txt	46	Setting up for Agility		pattern	1
+1440	2940	0	src/main/resources/com/codex/nomad/route.txt	49	Setting up for Agility		pattern	1
+3222	3218	0	src/main/resources/com/codex/nomad/route.txt	51	Setting up for Agility		pattern	1
+3147	3175	0	src/main/resources/com/codex/nomad/route.txt	54	Setting up for Agility		pattern	1
+3253	3401	0	src/main/resources/com/codex/nomad/route.txt	55	Setting up for Agility		pattern	2
+3218	3238	0	src/main/resources/com/codex/nomad/route.txt	57	Setting up for Agility		pattern	1
+3085	3251	0	src/main/resources/com/codex/nomad/route.txt	59	Setting up for Agility		pattern	1
+3164	3252	0	src/main/resources/com/codex/nomad/route.txt	60	Setting up for Agility		pattern	1
+3054	3246	0	src/main/resources/com/codex/nomad/route.txt	61	Setting up for Agility		pattern	1
+3014	3204	0	src/main/resources/com/codex/nomad/route.txt	62	Setting up for Agility		pattern	1
+3256	3449	0	src/main/resources/com/codex/nomad/route.txt	69	Setting up for Agility		pattern	4
+2676	3152	0	src/main/resources/com/codex/nomad/route.txt	71	Setting up for Agility		pattern	1
+2675	3170	0	src/main/resources/com/codex/nomad/route.txt	72	Setting up for Agility		pattern	1
+2662	3314	0	src/main/resources/com/codex/nomad/route.txt	73	Setting up for Agility		pattern	1
+2683	3326	0	src/main/resources/com/codex/nomad/route.txt	74	Setting up for Agility		pattern	1
+2614	3292	0	src/main/resources/com/codex/nomad/route.txt	75	Setting up for Agility		pattern	2
+2449	3510	0	src/main/resources/com/codex/nomad/route.txt	76	Setting up for Agility		pattern	1
+2655	3300	0	src/main/resources/com/codex/nomad/route.txt	78	Setting up for Agility		pattern	1
+2518	3356	0	src/main/resources/com/codex/nomad/route.txt	80	Setting up for Agility		pattern	1
+3271	3410	0	src/main/resources/com/codex/nomad/route.txt	83	Setting up for Agility		pattern	1
+2574	3323	0	src/main/resources/com/codex/nomad/route.txt	90	Setting up for Agility		pattern	2
+3210	3220	1	src/main/resources/com/codex/nomad/route.txt	91	Setting up for Agility		pattern	1
+2789	3183	0	src/main/resources/com/codex/nomad/route.txt	96	Wilderness Agility		pattern	1
+2997	3916	0	src/main/resources/com/codex/nomad/route.txt	97	Wilderness Agility		pattern	2
+2905	3537	0	src/main/resources/com/codex/nomad/route.txt	99	Wilderness Agility		pattern	4
+3138	3635	0	src/main/resources/com/codex/nomad/route.txt	101	Wilderness Agility		pattern	1
+3164	3480	0	src/main/resources/com/codex/nomad/route.txt	105	MTA and Protect Melee		pattern	1
+3150	3635	0	src/main/resources/com/codex/nomad/route.txt	107	MTA and Protect Melee		pattern	4
+3090	3956	0	src/main/resources/com/codex/nomad/route.txt	109	MTA and Protect Melee		pattern	1
+3202	3434	0	src/main/resources/com/codex/nomad/route.txt	114	MTA and Protect Melee		pattern	1
+3097	3468	0	src/main/resources/com/codex/nomad/route.txt	115	MTA and Protect Melee		pattern	1
+3362	3318	0	src/main/resources/com/codex/nomad/route.txt	117	MTA and Protect Melee		pattern	6
+3240	3471	0	src/main/resources/com/codex/nomad/route.txt	125	MTA and Protect Melee		pattern	2
+2676	3404	0	src/main/resources/com/codex/nomad/route.txt	128	MTA and Protect Melee		pattern	1
+2531	3569	0	src/main/resources/com/codex/nomad/route.txt	130	MTA and Protect Melee		pattern	2
+2557	2912	0	src/main/resources/com/codex/nomad/route.txt	138	MTA and Protect Melee		pattern	1
+3281	3398	0	src/main/resources/com/codex/nomad/route.txt	139	MTA and Protect Melee		pattern	1
+3204	3398	0	src/main/resources/com/codex/nomad/route.txt	141	MTA and Protect Melee		pattern	1
+3423	3485	0	src/main/resources/com/codex/nomad/route.txt	142	MTA and Protect Melee		pattern	1
+3304	3211	0	src/main/resources/com/codex/nomad/route.txt	151	MTA and Protect Melee		pattern	5
+3095	3245	0	src/main/resources/com/codex/nomad/route.txt	165	Tempoross Setup		pattern	1
+1940	4963	0	src/main/resources/com/codex/nomad/route.txt	168	Tempoross Setup		pattern	1
+2823	3443	0	src/main/resources/com/codex/nomad/route.txt	178	Tempoross Setup		pattern	1
+3274	3186	0	src/main/resources/com/codex/nomad/route.txt	182	Tempoross Setup		pattern	1
+3104	3424	0	src/main/resources/com/codex/nomad/route.txt	200	Tempoross Setup		pattern	1
+3148	2832	0	src/main/resources/com/codex/nomad/route.txt	203	Tempoross Setup		pattern	1
+1393	3320	0	src/main/resources/com/codex/nomad/route.txt	209	Wintertodt		pattern	1
+3093	3244	0	src/main/resources/com/codex/nomad/route.txt	211	Wintertodt		pattern	1
+1630	3962	0	src/main/resources/com/codex/nomad/route.txt	227	Wintertodt		pattern	2
+2846	3516	0	src/main/resources/com/codex/nomad/route.txt	239	Smithing and Renovation		pattern	1
+3360	3150	0	src/main/resources/com/codex/nomad/route.txt	240	Smithing and Renovation		pattern	1
+2531	3420	0	src/main/resources/com/codex/nomad/route.txt	254	Smithing and Renovation		pattern	1
+1796	3501	0	src/main/resources/com/codex/nomad/route.txt	271	Farming and Building		pattern	2
+3727	3300	0	src/main/resources/com/codex/nomad/route.txt	278	Farming and Building		pattern	1
+3257	3448	0	src/main/resources/com/codex/nomad/route.txt	282	Farming and Building		pattern	1
+3687	3467	0	src/main/resources/com/codex/nomad/route.txt	284	Farming and Building		pattern	1
+1780	3623	0	src/main/resources/com/codex/nomad/route.txt	286	Farming and Building		pattern	1
+3151	3415	0	src/main/resources/com/codex/nomad/route.txt	293	Questing for Combats		pattern	1
+3723	3807	0	src/main/resources/com/codex/nomad/route.txt	325	Questing for Combats		pattern	2
+1231	3729	0	src/main/resources/com/codex/nomad/route.txt	334	Barrows Gloves		pattern	1
+2876	3546	0	src/main/resources/com/codex/nomad/route.txt	351	Barrows Gloves		pattern	2
+2637	3362	0	src/main/resources/com/codex/nomad/route.txt	357	Barrows Gloves		pattern	1
+3207	3217	0	src/main/resources/com/codex/nomad/route.txt	363	Barrows Gloves		pattern	1
+3104	9571	0	src/main/resources/com/codex/nomad/route.txt	373	Guardians of the Rift		pattern	1
+3740	9373	0	src/main/resources/com/codex/nomad/route.txt	390	Slayer		pattern	1
+1388	2920	0	src/main/resources/com/codex/nomad/route.txt	409	70 Herblore		pattern	1

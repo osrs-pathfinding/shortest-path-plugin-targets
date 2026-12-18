@@ -1,0 +1,5 @@
+# Every place in the bundled category lists can be picked as a destination.
+extractors = ["json"]
+
+[[json]]
+files = ["src/main/resources/takemethere/*.json"]

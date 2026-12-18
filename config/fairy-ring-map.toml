@@ -1,0 +1,1 @@
+skip = "only listens to other plugins' shortest-path messages"

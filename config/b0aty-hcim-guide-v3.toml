@@ -1,0 +1,11 @@
+# Guide steps: ShortestPathBridge sends a step's place only when it resolves to exactly one tile:
+# its destination (unless ambiguous), else its target (unless scattered), else an item spawn.
+# Points from the guide's bundled Quest Helper data are left to the Quest Helper audit.
+extractors = ["json"]
+
+[[json]]
+files = ["src/main/resources/com/b0atyguide/guide.json"]
+within = ["destination", "target", "spawns"]
+skip_if = ["ambiguous", "scattered"]
+point_lists = ["points"]
+max_points = 1

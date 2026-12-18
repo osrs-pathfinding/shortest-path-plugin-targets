@@ -1,1 +1,206 @@
-x	y	z	file	line	context	extractor	count
+x	y	z	file	line	context	group	extractor	count
+3269	3164	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	7	Al Kharid		pattern	1
+1624	3741	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	8	Arceuus		pattern	1
+2655	3280	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	9	Ardougne		pattern	1
+2536	3573	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	10	Barbarian Outpost		pattern	1
+2443	3083	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	11	Castle Wars		pattern	1
+2807	3441	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	12	Catherby		pattern	1
+3092	3242	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	13	Draynor Village		pattern	1
+3094	3489	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	14	Edgeville		pattern	1
+3010	3355	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	15	Falador East		pattern	1
+2946	3368	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	16	Falador West		pattern	1
+3130	3631	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	17	Ferox Enclave		pattern	1
+3162	3489	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	18	Grand Exchange		pattern	1
+1746	3598	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	19	Hosidius		pattern	1
+1610	3681	2	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	20	Kourend Castle		pattern	1
+1512	3421	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	21	Land's End		pattern	1
+1522	3738	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	22	Lovakengj		pattern	1
+3208	3220	2	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	23	Lumbridge Castle		pattern	1
+3427	2889	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	24	Nardah		pattern	1
+2661	3162	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	25	Port Khazard		pattern	1
+1796	3790	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	26	Port Piscarilius		pattern	1
+2721	3493	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	27	Seers' Village		pattern	1
+3308	3120	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	28	Shantay Pass		pattern	1
+1487	3590	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	29	Shayzien		pattern	1
+2445	3424	1	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	30	Tree Gnome Stronghold		pattern	1
+3251	3420	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	31	Varrock East		pattern	1
+3185	3438	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	32	Varrock West		pattern	1
+2665	2653	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	33	Void Knights' Outpost		pattern	1
+1640	3944	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	34	Wintertodt Camp		pattern	1
+2613	3091	0	src/main/resources/com/vinnyvangogh/groupironman/banks.tsv	35	Yanille		pattern	1
+2614	3293	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	42	Aemad's Adventuring Supplies.		json	1
+1595	3103	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	43	Agelus' Farm Shop		json	1
+3315	3182	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	44	Al Kharid General Store		json	1
+3302	3211	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	45	Ali's Discount Wares.		json	1
+3628	3526	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	46	Alice's Farming shop.		json	1
+1250	3735	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	47	Allanna's Farming Shop		json	1
+3222	6115	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	48	Amlodd's Magical Supplies		json	1
+2656	3310	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	49	Ardougne Baker's Stall.		json	1
+2658	3314	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	50	Ardougne Silver Stall.		json	1
+2659	3297	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	51	Ardougne Spice Stall.		json	1
+2803	3432	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	52	Arhein's General Goods		json	1
+2329	3689	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	53	Arnold's Eclectic Supplies.		json	1
+1766	3101	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	54	Artima's Crafting Supplies		json	1
+1723	3075	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	55	Atlazora's Rest		json	1
+1395	3354	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	56	Auburn Pub		json	1
+1379	3351	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	57	Auburnvale General Store		json	1
+3253	3402	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	58	Aubury's Rune Shop.		json	1
+3515	3241	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	59	Aurel's Supplies		json	1
+3094	3358	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	60	Ava's Odds and Ends		json	1
+2086	3931	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	61	Baba Yaga's Magic Shop.		json	1
+3177	2988	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	62	Bandit Bargains		json	1
+3026	3702	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	63	Bandit Duty Free		json	1
+2916	10194	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	64	Barmaid		json	1
+3105	3558	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	65	Battle Runes		json	1
+3172	3028	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	66	Bedabin Village Bartering		json	1
+3014	3259	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	67	Betty's Magic Emporium		json	1
+2527	3161	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	68	Bolkoy's Village Shop		json	1
+3295	6089	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	69	Branwen's Farming Shop		json	1
+2927	3547	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	70	Burthorpe Supplies		json	1
+1426	9556	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	71	Cam Torum General Store		json	1
+2887	10207	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	72	Carefree Crafting Stall		json	1
+1702	3115	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	73	Cobado's Groceries		json	1
+1396	3370	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	74	Construction supplies		json	1
+3230	3400	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	75	Cook (Blue Moon Inn)		json	1
+3214	9620	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	76	Culinaromancer's Chest		json	1
+3641	3336	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	77	Darkmeyer General Store		json	1
+3645	3359	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	78	Darkmeyer Lantern Shop		json	1
+3601	3379	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	79	Darkmeyer Seamstress		json	1
+1940	2760	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	80	Deepfin Inn		json	1
+2610	3116	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	81	Dom Onion's Reward Shop		json	1
+2553	3080	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	82	Dragon Inn		json	1
+1956	9172	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	83	Durrik's Goods		json	1
+1203	3119	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	84	Dyes to Die For		json	1
+3170	2406	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	85	Elder Coco's Crafting Stall		json	1
+3164	2416	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	86	Elder Krill's Fishing Stall		json	1
+3175	2413	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	87	Elder Raley's Herblore Stall		json	1
+3250	2468	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	88	Elder Reggle's Farming Shop		json	1
+2600	3878	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	89	Etceteria Fish		json	1
+1420	2981	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	90	Faustus' Fruit and Veg		json	1
+2871	2969	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	91	Fernahei's Fishing Hut.		json	1
+2595	3401	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	92	Fishing Guild Shop.		json	1
+2417	3815	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	93	Flosi's Fishmongers		json	1
+3013	3207	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	94	Food Store		json	1
+2695	3493	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	95	Forester's Arms		json	1
+1687	3112	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	96	Fortis Baker's Stall		json	1
+1669	3122	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	97	Fortis General Store		json	1
+1677	3114	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	98	Fortis Silk Stall		json	1
+1686	3101	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	99	Fortis Spice Stall		json	1
+1831	3720	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	100	Frankie's Fishing Emporium		json	1
+2647	3676	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	101	Fremennik Fish Monger		json	1
+2567	3099	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	102	Frenita's Cookery Shop.		json	1
+2810	3343	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	103	Frincos' Fabulous Herb Store.		json	1
+2491	3488	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	104	Funch's Fine Groceries		json	1
+3014	3225	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	105	Gerrant's Fishy Business.		json	1
+2449	3510	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	106	Grand Tree Groceries		json	1
+2649	3452	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	107	Grandpa Jack		json	1
+2516	3865	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	108	Greengrocer of Miscellania		json	2
+2527	3048	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	109	Grud's Herblore Stall.		json	1
+3229	6057	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	110	Guinevere's Dyes		json	1
+2871	10189	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	111	Gunslik's Assorted Items		json	1
+3290	6044	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	112	Gwyn's Mining Emporium		json	1
+2781	2792	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	113	Hamab's Crafting Emporium		json	1
+3666	2993	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	114	Harpoon Joe's House of 'Rum'.		json	1
+2834	3444	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	115	Harry's Fishing Shop.		json	1
+3238	6125	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	116	Hefin Inn		json	1
+3046	2983	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	117	Henderson's Catch of the Day		json	1
+1437	9553	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	118	Huito's Herbal Supplies		json	1
+2753	2775	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	119	Ifaba's General Store		json	1
+3160	2848	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	120	Ishmael's Fish He Sells		json	1
+2600	3875	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	122	Island Greengrocer		json	1
+2898	3428	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	123	Jatix's Herblore Shop.		json	1
+2767	3122	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	124	Jiminua's Jungle Store.		json	1
+3142	3635	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	125	Justine's stuff for the Last Shopper Standing		json	1
+1357	3061	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	126	Kastori Farming Supplies		json	1
+1373	3045	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	127	Kastori General Store		json	1
+1785	3757	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	128	Kenelme's Wares		json	1
+2648	3165	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	129	Khazard General Store		json	1
+1639	3684	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	130	Kourend Castle Baker's Stall.		json	1
+1808	3726	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	131	Leenz's General Supplies		json	1
+1553	3750	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	132	Little Munty's Little Shop		json	1
+1773	3588	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	133	Little Shop of Horace		json	1
+2341	3158	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	134	Lletya Food Store		json	1
+2326	3178	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	135	Lletya Seamstress		json	1
+1767	3599	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	136	Logava Gricoller's Cooking Supplies		json	1
+2734	3292	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	137	Lovecraft's Tackle		json	1
+1402	3342	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	138	Lunami's Axe Shop		json	1
+3109	10357	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	139	Lundail's Arena-side Rune Shop.		json	1
+2595	3088	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	140	Magic Guild Store (Runes and Staves)		json	1
+3051	4974	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	141	Martin Thwait's Lost and Found.		json	1
+2721	5322	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	142	Miltog's Lamps		json	1
+2520	10251	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	143	Miscellanian Food Shop		json	1
+1400	2866	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	144	Mistrock Mining Supplies		json	1
+2105	3908	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	145	Moon Clan Fine Clothes.		json	1
+2452	2852	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	146	Myths' Guild Herbalist		json	1
+3304	2770	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	147	Nathifa's Bake Stall.		json	1
+3099	3259	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	148	Ned's Handmade Rope (100% Wool)		json	1
+2337	3807	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	149	Neitiznot supplies.		json	1
+1366	3304	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	150	Nemus Retreat (pub)		json	1
+2825	2959	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	151	Obli's General Store.		json	1
+1720	3063	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	152	Outer Fortis General Store		json	1
+1652	3498	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	153	Perry's Chop-chop Shop		json	1
+1560	2959	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	154	Picaria's Fishing Shop		json	1
+3358	2988	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	155	Pollnivneach general store.		json	1
+3659	3477	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	156	Port Phasmatys General Store		json	1
+1861	3292	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	157	Port Roberts Fish Stall		json	1
+1888	3298	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	158	Port Roberts General Store		json	1
+1871	3295	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	159	Port Roberts Silk Stall		json	1
+1867	3288	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	160	Port Roberts Silver Stall		json	1
+1863	3288	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	161	Port Roberts Spice Stall		json	1
+1864	3297	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	162	Port Roberts Veg Stall		json	1
+3274	6105	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	163	Prifddinas Foodstuffs		json	1
+3302	6052	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	164	Prifddinas General Store		json	1
+3286	6118	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	165	Prifddinas Herbal Supplies		json	1
+3282	6101	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	166	Prifddinas Silver Stall		json	1
+3278	6094	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	167	Prifddinas Spice Stall		json	1
+3222	6074	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	168	Prifddinas' Seamstress		json	1
+2195	3140	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	169	Quartermaster's Stores		json	1
+1517	3223	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	170	Quetzacalli Gorge General Store		json	1
+3316	2787	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	171	Raetul and Co's Cloth Store.		json	1
+2535	3429	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	172	Rasolo the Wandering Merchant		json	1
+1936	4689	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	173	Ratpit bar (Keldagrim)		json	1
+2976	9643	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	174	Ratpit bar (Port Sarim)		json	1
+2909	5090	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	175	Ratpit bar (Varrock)		json	1
+3489	3296	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	176	Razmire Builders Merchants.		json	1
+3489	3297	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	177	Razmire General Store.		json	1
+1720	3723	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	178	Regath's Wares		json	1
+2645	3360	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	179	Richard's Farming shop.		json	1
+2957	3372	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	180	Rising Sun Inn		json	1
+3430	2914	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	181	Rok's Chocs Box.		json	1
+1628	3288	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	182	Salvager Overlook General Store		json	1
+3038	3294	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	183	Sarah's Farming shop.		json	1
+3383	3270	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	184	Shop of Distaste		json	1
+2642	3678	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	185	Sigmund the Merchant (shop)		json	1
+2888	10196	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	186	Silver Cog Silver Stall		json	1
+2769	2789	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	187	Solihib's Food Stall		json	1
+1390	2857	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	188	Stick Your Ore Inn		json	1
+1375	3037	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	189	Sulisal's Superb Fishing Store		json	1
+1379	2927	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	190	Sunlight's Sanctum		json	1
+1517	2985	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	191	Sunset Coast General Store		json	1
+2566	2255	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	192	Supplies's Supplies		json	1
+1241	3109	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	193	Tal Teklan General Store		json	1
+1212	3120	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	194	Tal Teklan Rune Shop		json	1
+2821	3556	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	195	Tenzing		json	1
+1551	3564	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	196	The Cloak and Stagger		json	1
+2529	10257	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	197	The Esoterican Arms		json	1
+1714	3116	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	198	The Flaming Arrow		json	1
+1743	3616	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	199	The Golden Field		json	1
+1226	3118	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	200	The King's Inn		json	1
+2509	3641	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	201	The Lighthouse Store		json	1
+3668	2980	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	202	The Other Inn.		json	1
+1426	9568	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	203	The Runic Emporium		json	1
+1722	3743	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	204	Thyria's Wares		json	1
+1443	9553	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	205	Tizoro's Pickaxes		json	1
+1454	3858	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	206	Toothy's Pickaxes		json	1
+2758	2770	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	207	Tutab's Magical Market		json	1
+3674	2968	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	208	Two Feet Charley's Fish Shop.		json	1
+1841	3786	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	209	Tynan's Fishing Supplies		json	1
+2462	5125	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	210	TzHaar-Mej-Roh's Rune Store		json	1
+2820	3462	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	211	Vanessa's Farming shop.		json	1
+1763	3594	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	212	Vannah's Farming Stall		json	1
+2659	2654	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	213	Void Knight Magic Store		json	1
+1825	10145	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	214	Warrens Fish Monger		json	1
+2467	3287	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	215	West Ardougne General Store		json	1
+1443	9559	1	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	216	Yarnio's Baked Goods		json	1
+3270	3412	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	217	Ye olde Tea Shoppe.		json	1
+2445	3049	0	src/main/resources/com/vinnyvangogh/groupironman/quest-items.json	218	~ Uglug's stuffsies ~		json	1

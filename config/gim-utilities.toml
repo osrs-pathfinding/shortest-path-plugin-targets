@@ -1,0 +1,10 @@
+# "Path to" an item: shops from quest-items.json (no plane given: 0) and the group-storage banks.
+extractors = ["json", "pattern"]
+
+[[json]]
+files = ["src/main/resources/com/vinnyvangogh/groupironman/quest-items.json"]
+within = ["shops"]
+
+[[pattern]]
+files = ["src/main/resources/com/vinnyvangogh/groupironman/banks.tsv"]
+regex = '^(?P<x>\d+) (?P<y>\d+) (?P<z>\d+)\t(?P<label>.*)'

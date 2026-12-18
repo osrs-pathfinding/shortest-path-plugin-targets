@@ -1,1 +1,75 @@
-x	y	z	file	line	context	extractor	count
+x	y	z	file	line	context	group	extractor	count
+1641	3222	0	src/main/resources/com/caplanner/places.tsv	11	Amoxliatl		pattern	1
+1310	1253	0	src/main/resources/com/caplanner/places.tsv	12	Cerberus		pattern	1
+2979	3846	0	src/main/resources/com/caplanner/places.tsv	13	Chaos Fanatic		pattern	1
+2977	3702	0	src/main/resources/com/caplanner/places.tsv	14	Crazy Archaeologist		pattern	1
+2546	3748	0	src/main/resources/com/caplanner/places.tsv	15	Dagannoth Rex		pattern	3
+2996	3377	0	src/main/resources/com/caplanner/places.tsv	18	Giant Mole		pattern	1
+3422	3549	0	src/main/resources/com/caplanner/places.tsv	19	Grotesque Guardians		pattern	1
+1528	3289	0	src/main/resources/com/caplanner/places.tsv	20	The Hueycoatl		pattern	1
+3227	3108	0	src/main/resources/com/caplanner/places.tsv	21	Kalphite Queen		pattern	1
+3017	3850	0	src/main/resources/com/caplanner/places.tsv	22	King Black Dragon		pattern	1
+2278	3611	0	src/main/resources/com/caplanner/places.tsv	23	Kraken		pattern	1
+3096	9833	0	src/main/resources/com/caplanner/places.tsv	24	Obor		pattern	1
+2909	10317	0	src/main/resources/com/caplanner/places.tsv	25	Phantom Muspah		pattern	1
+3008	3150	0	src/main/resources/com/caplanner/places.tsv	26	Royal Titans		pattern	1
+1844	9902	0	src/main/resources/com/caplanner/places.tsv	27	Sarachnis		pattern	1
+3282	9868	0	src/main/resources/com/caplanner/places.tsv	28	Scurrius		pattern	1
+3146	2842	0	src/main/resources/com/caplanner/places.tsv	29	Tempoross		pattern	1
+1117	3428	0	src/main/resources/com/caplanner/places.tsv	30	Vardorvis		pattern	1
+1630	3963	0	src/main/resources/com/caplanner/places.tsv	31	Wintertodt		pattern	1
+1435	3668	0	src/main/resources/com/caplanner/places.tsv	32	Yama		pattern	1
+3281	6058	0	src/main/resources/com/caplanner/places.tsv	33	Zalcano		pattern	1
+2457	9788	0	src/main/resources/com/caplanner/places.tsv	34	Aberrant Spectre		pattern	1
+1311	3807	0	src/main/resources/com/caplanner/places.tsv	35	Alchemical Hydra		pattern	2
+3656	3408	0	src/main/resources/com/caplanner/places.tsv	36	Araxxor		pattern	1
+3566	3291	0	src/main/resources/com/caplanner/places.tsv	37	Barrows		pattern	1
+2455	10388	0	src/main/resources/com/caplanner/places.tsv	38	Basilisk Knight		pattern	1
+2839	9829	0	src/main/resources/com/caplanner/places.tsv	39	Black Dragon		pattern	1
+2459	9832	0	src/main/resources/com/caplanner/places.tsv	40	Bloodveld		pattern	1
+3293	3848	0	src/main/resources/com/caplanner/places.tsv	41	Callisto		pattern	1
+1245	3557	0	src/main/resources/com/caplanner/places.tsv	42	Chambers of Xeric		pattern	2
+2965	4254	2	src/main/resources/com/caplanner/places.tsv	44	Corporeal Beast		pattern	1
+2309	2919	0	src/main/resources/com/caplanner/places.tsv	45	Fire Giant		pattern	2
+1795	3107	0	src/main/resources/com/caplanner/places.tsv	46	Fortis Colosseum		pattern	1
+3452	9935	3	src/main/resources/com/caplanner/places.tsv	47	Gargoyle		pattern	1
+2424	9793	0	src/main/resources/com/caplanner/places.tsv	49	Hellhound		pattern	1
+1231	3728	0	src/main/resources/com/caplanner/places.tsv	50	Hespori		pattern	1
+2701	10001	0	src/main/resources/com/caplanner/places.tsv	51	Kurask		pattern	1
+3057	9547	0	src/main/resources/com/caplanner/places.tsv	52	Skeletal Wyvern		pattern	1
+3808	9762	1	src/main/resources/com/caplanner/places.tsv	53	The Nightmare		pattern	2
+3663	3219	0	src/main/resources/com/caplanner/places.tsv	55	Theatre of Blood		pattern	3
+2412	3061	0	src/main/resources/com/caplanner/places.tsv	58	Thermonuclear Smoke Devil		pattern	1
+3345	2725	0	src/main/resources/com/caplanner/places.tsv	59	Tombs of Amascut		pattern	3
+2545	5110	0	src/main/resources/com/caplanner/places.tsv	62	TzHaar-Ket-Rak's Challenges		pattern	1
+3223	3786	0	src/main/resources/com/caplanner/places.tsv	63	Vet'ion		pattern	1
+2215	3057	0	src/main/resources/com/caplanner/places.tsv	65	Zulrah		pattern	1
+3107	4791	0	src/main/resources/com/caplanner/places.tsv	66	Abyssal Sire		pattern	1
+1611	10090	0	src/main/resources/com/caplanner/places.tsv	67	Brutal Black Dragon		pattern	1
+3263	3297	0	src/main/resources/com/caplanner/places.tsv	68	Brutus		pattern	1
+3174	9901	0	src/main/resources/com/caplanner/places.tsv	69	Bryophyta		pattern	1
+3159	9901	0	src/main/resources/com/caplanner/places.tsv	70	Bryophyta		pattern	1
+3261	3927	0	src/main/resources/com/caplanner/places.tsv	71	Chaos Elemental		pattern	1
+2436	3520	0	src/main/resources/com/caplanner/places.tsv	72	Demonic Gorilla		pattern	1
+3683	3706	0	src/main/resources/com/caplanner/places.tsv	73	Deranged Archaeologist		pattern	1
+2914	3744	0	src/main/resources/com/caplanner/places.tsv	74	General Graardor		pattern	3
+1424	3718	0	src/main/resources/com/caplanner/places.tsv	77	Lizardman Shaman		pattern	1
+2532	2215	0	src/main/resources/com/caplanner/places.tsv	78	Mad Angel		pattern	1
+2658	7792	0	src/main/resources/com/caplanner/places.tsv	79	Maggot King		pattern	1
+1439	9550	1	src/main/resources/com/caplanner/places.tsv	80	Moons of Peril		pattern	1
+3233	10341	0	src/main/resources/com/caplanner/places.tsv	81	Scorpia		pattern	1
+3176	2477	0	src/main/resources/com/caplanner/places.tsv	82	Shellbane gryphon		pattern	1
+3245	9500	2	src/main/resources/com/caplanner/places.tsv	83	Tormented Demon		pattern	1
+3319	3798	0	src/main/resources/com/caplanner/places.tsv	84	Venenatis		pattern	1
+2272	4053	0	src/main/resources/com/caplanner/places.tsv	85	Vorkath		pattern	1
+2912	10336	0	src/main/resources/com/caplanner/places.tsv	86	Duke Sucellus		pattern	1
+2064	6436	0	src/main/resources/com/caplanner/places.tsv	87	Leviathan		pattern	1
+1639	3673	0	src/main/resources/com/caplanner/places.tsv	88	Skotizo		pattern	1
+2496	5122	0	src/main/resources/com/caplanner/places.tsv	89	TzKal-Zuk		pattern	1
+2588	6435	0	src/main/resources/com/caplanner/places.tsv	90	Whisperer		pattern	1
+2466	2846	0	src/main/resources/com/caplanner/places.tsv	94	Galvek		pattern	1
+2384	3508	1	src/main/resources/com/caplanner/places.tsv	95	Glough		pattern	1
+3264	6075	2	src/main/resources/com/caplanner/places.tsv	96	Fragment of Seren		pattern	1
+1491	3283	0	src/main/resources/com/caplanner/places.tsv	97	The Hueycoatl		pattern	1
+1312	3686	0	src/main/resources/com/caplanner/places.tsv	100	Lizardman Shaman		pattern	1
+1420	3588	0	src/main/resources/com/caplanner/places.tsv	101	Giants		pattern	1

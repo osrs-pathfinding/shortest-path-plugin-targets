@@ -1,0 +1,11 @@
+# route.txt steps: Route.target() routes to a step's go: tile, else its at: tile, else an area's
+# centre or a quest start (not extracted).
+extractors = ["pattern"]
+
+[[pattern]]
+files = ["src/main/resources/com/codex/nomad/route.txt"]
+regex = '^(?P<label>[^|~#][^|]*)\|.*?\bgo:(?P<x>\d+),(?P<y>\d+),(?P<z>\d+)'
+
+[[pattern]]
+files = ["src/main/resources/com/codex/nomad/route.txt"]
+regex = '^(?!.*\bgo:\d)(?P<label>[^|~#][^|]*)\|.*?\bat:(?P<x>\d+),(?P<y>\d+),(?P<z>\d+)'

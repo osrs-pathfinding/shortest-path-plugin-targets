@@ -1,1 +1,9 @@
-x	y	z	file	line	context	extractor	count
+x	y	z	file	line	context	group	extractor	count
+2931	3536	0	src/main/java/slayertaskodds/SlayerMaster.java	9	Turael / Aya		pattern	1
+3109	3514	0	src/main/java/slayertaskodds/SlayerMaster.java	10	Krystilia		pattern	1
+3510	3507	0	src/main/java/slayertaskodds/SlayerMaster.java	11	Mazchna / Achtryn		pattern	1
+3145	9914	0	src/main/java/slayertaskodds/SlayerMaster.java	12	Vannaka		pattern	1
+2445	4431	0	src/main/java/slayertaskodds/SlayerMaster.java	13	Chaeldar		pattern	1
+1308	3786	0	src/main/java/slayertaskodds/SlayerMaster.java	14	Konar quo Maten		pattern	1
+2432	3424	0	src/main/java/slayertaskodds/SlayerMaster.java	15	Nieve / Steve		pattern	1
+2869	2982	0	src/main/java/slayertaskodds/SlayerMaster.java	16	Duradel / Kuradal		pattern	1

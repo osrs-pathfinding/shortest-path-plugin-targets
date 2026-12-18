@@ -1,0 +1,1 @@
+skip = "shop and spawn locations come from a downloaded H2 database; needs an extractor that reads it"

@@ -34,32 +34,50 @@ Routing is heavy, so run the check on cedric. It needs a shortest-path-tooling c
 whatever that checkout's submodule has checked out.
 
 ```sh
-python3 -I scripts/plugin_targets.py discover          # code search; add --full to scan every Hub plugin
-python3 -I scripts/plugin_targets.py fetch
-TOOLING_DIR=../worktrees/plugin-targets-tooling ./check.sh   # extract + points + check + report
+python3 -I scripts/plugin_targets.py discover   # code search; add --full to scan every Hub plugin
+python3 -I scripts/plugin_targets.py fetch      # plugin source at its Hub commit, plus runtime downloads
+python3 -I scripts/plugin_targets.py check --tooling-dir ../worktrees/plugin-targets-tooling
 ```
 
-`check.sh <plugin>…` limits extraction to those plugins. `report --accept` adds every new failure to
-`known.tsv`; fill in its `blame` (`plugin`, `shortest-path`, `unclear`) and `note` columns.
+`check` runs `extract`, `points`, `route` and `report`; each also runs on its own. `check <plugin>…`
+limits extraction to those plugins. The report prints one line per plugin; `--list` prints every new
+failure, and `results.tsv` has them all with file and line. `report --accept` adds every new failure
+to `known.tsv`; fill in its `blame` (`plugin`, `shortest-path`, `unclear`) and `note` columns.
+
+Some plugins send several points in one message (every spawn of a mob) and shortest-path walks to
+the nearest. Those points share a group: a failing point whose group has another point that routes
+is counted as `covered`, not as a failure.
 
 Rerun after a shortest-path change to see which known failures are fixed (the report lists them),
 or after `discover` picks up new Hub commits to catch new plugin mistakes.
 
 ## Adding or tuning a plugin
 
-The default extractor, `worldpoint`, finds `WorldPoint(x, y, z)` literals and skips area corners
-(`Zone`, `WorldArea`, `fromCorners`, …). Per-plugin tuning lives in `config/<plugin>.toml`:
+Each plugin can have a `config/<plugin>.toml` (the existing ones are worked examples). First find
+what the plugin really sends: follow its `"shortestpath"` message back to where the point comes from.
+
+| Extractor | For | Config |
+|---|---|---|
+| `worldpoint` (default) | `WorldPoint(x, y, z)` literals in source; skips area corners (`Zone`, `WorldArea`, `fromCorners`, …) | `skip_calls` |
+| `json` | x/y/plane objects, `[x, y, z]` lists or packed ints in JSON files | `[[json]]` tables |
+| `pattern` | a regex over lines of any text file: TSVs, custom formats, enums of bare ints | `[[pattern]]` tables |
+
+The docstrings at the top of `scripts/extractors/*.py` list every option. Other keys:
 
 ```toml
-skip = "reason"                # leave the plugin out entirely
-exclude = ["src/main/java/…/*"] # files whose points are never sent
-skip_calls = ["Zone", "MyArea"] # replace the list of area calls whose points are ignored
-extractors = ["worldpoint", "my_plugin"]
+skip = "reason"                    # leave the plugin out (it only routes to runtime places)
+exclude = ["src/main/java/…/*"]    # files whose points are never sent
+extractors = ["json", "pattern"]   # which extractors run (default: worldpoint)
+
+[downloads]                         # data the plugin downloads at runtime; fetch saves it to .downloads/
+"tasks.json" = "https://…"
 ```
 
-A plugin that keeps locations in data files or builds them at runtime needs its own extractor:
-`scripts/extractors/<name>.py` with `extract(repo, config)` yielding `Target`s. Test with
-`pytest tests`.
+A plugin no general extractor fits gets its own: `scripts/extractors/<name>.py` with
+`extract(repo, config)` yielding `Target`s. Test with `pytest tests`.
+
+Skipped for now: plugins that only route to places decided at runtime (see their configs), and
+`not-enough-runes`, whose shop and spawn locations are in a downloaded H2 database.
 
 Quest Helper is skipped: it has a specialist extractor in the tooling `quest-itinerary` branch
 (see `quest-helper-audit/HANDOFF.md` on cedric).

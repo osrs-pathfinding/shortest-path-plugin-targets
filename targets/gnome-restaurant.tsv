@@ -1,4 +1,4 @@
-x	y	z	file	line	context	extractor	count
-2479	3463	0	src/main/java/io/github/mmagicala/gnomeRestaurant/order/GarkorLocation.java	32		worldpoint	1
-2434	3519	0	src/main/java/io/github/mmagicala/gnomeRestaurant/order/GarkorLocation.java	35		worldpoint	1
-2805	2762	0	src/main/java/io/github/mmagicala/gnomeRestaurant/order/GarkorLocation.java	38		worldpoint	1
+x	y	z	file	line	context	group	extractor	count
+2479	3463	0	src/main/java/io/github/mmagicala/gnomeRestaurant/order/GarkorLocation.java	32			worldpoint	1
+2434	3519	0	src/main/java/io/github/mmagicala/gnomeRestaurant/order/GarkorLocation.java	35			worldpoint	1
+2805	2762	0	src/main/java/io/github/mmagicala/gnomeRestaurant/order/GarkorLocation.java	38			worldpoint	1

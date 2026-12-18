@@ -8,8 +8,9 @@ Subcommands, in the order a full run uses them:
   fetch      shallow-fetch each listed plugin at its Hub commit  -> work/repos/<plugin>/
   extract    pull locations out of each fetched plugin          -> targets/<plugin>.tsv
   points     merge every targets file into one unique list      -> build/points.tsv
-  (run the Java checker: ./gradlew checkTargets)                 -> build/results.tsv
+  route      run the Java checker on those points (heavy: cedric) -> build/results.tsv
   report     join results to plugins and compare with known.tsv -> results.tsv, exit 1 on new failures
+  check      extract + points + route + report in one go
 
 Fetched plugin code is only ever read as text here; it is never built or run.
 """
@@ -23,6 +24,7 @@ import re
 import subprocess
 import sys
 import tomllib
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,6 +54,8 @@ SEARCH_QUERIES = [
 ]
 
 OK_STATUSES = {"REACHED", "SNAPPED"}
+FAIL_STATUSES = ["BLOCKED_TILE", "UNREACHABLE", "NO_MAP_DATA", "INVALID_COORDINATE"]
+TARGET_FIELDS = ["x", "y", "z", "file", "line", "context", "group", "extractor", "count"]
 
 
 def valid_coordinate(x, y, z):
@@ -190,6 +194,20 @@ def fetch(p):
     return path
 
 
+def download(p):
+    """Fetch the data a plugin downloads at runtime: `downloads = {"<name>" = "<url>"}` in its config,
+    saved as <repo>/.downloads/<name> so extractors find it like any other file. Refreshed every run,
+    since runtime data isn't pinned to the Hub commit."""
+    downloads = plugin_config(p["plugin"]).get("downloads", {})
+    for name, url in downloads.items():
+        target = REPOS / p["plugin"] / ".downloads" / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        request = urllib.request.Request(url, headers={"User-Agent": "plugin-targets"})
+        with urllib.request.urlopen(request, timeout=60) as response:
+            target.write_bytes(response.read())
+    return len(downloads)
+
+
 def cmd_fetch(args):
     plugins = selected(args)
     failed = []
@@ -197,8 +215,11 @@ def cmd_fetch(args):
     def one(p):
         try:
             fetch(p)
+            download(p)
         except subprocess.CalledProcessError as e:
             failed.append((p["plugin"], e.stderr.strip()))
+        except OSError as e:
+            failed.append((p["plugin"], f"download: {e}"))
     with concurrent.futures.ThreadPoolExecutor(args.jobs) as pool:
         list(pool.map(one, plugins))
     for name, error in failed:
@@ -257,14 +278,14 @@ def cmd_extract(args):
                 rel = t.file
                 if any(fnmatch.fnmatch(rel, pattern) for pattern in exclude):
                     continue
-                key = (t.x, t.y, t.z)
+                key = (t.x, t.y, t.z, t.group)
                 if key in rows:
                     rows[key]["count"] += 1
                 else:
                     rows[key] = {"x": t.x, "y": t.y, "z": t.z, "file": rel, "line": t.line,
-                                 "context": t.context, "extractor": name, "count": 1}
-        ordered = sorted(rows.values(), key=lambda r: (r["file"], int(r["line"]), r["x"], r["y"], r["z"]))
-        write_tsv(TARGETS / f"{p['plugin']}.tsv", ["x", "y", "z", "file", "line", "context", "extractor", "count"], ordered)
+                                 "context": t.context, "group": t.group, "extractor": name, "count": 1}
+        ordered = sorted(rows.values(), key=lambda r: (r["file"], int(r["line"]), r["x"], r["y"], r["z"], r["group"]))
+        write_tsv(TARGETS / f"{p['plugin']}.tsv", TARGET_FIELDS, ordered)
         print(f"{p['plugin']}: {len(ordered)} points")
 
 
@@ -284,6 +305,31 @@ def cmd_points(args):
     print(f"{len(unique)} unique points -> {out}")
 
 
+# ---------------------------------------------------------------- route
+
+def cmd_route(args):
+    """Route to every point with the Java checker, through shortest-path-tooling's routing library."""
+    results = Path(args.results)
+    results.unlink(missing_ok=True)
+    command = ["nix", "shell", "nixpkgs#jdk11", "--command", "./gradlew", "-q", f"-PtoolingDir={args.tooling_dir}",
+               "checkTargets", f"-Pin={args.points}", f"-Pout={results}", f"-Pthreads={args.threads}"]
+    run = subprocess.run(command, cwd=ROOT, stderr=subprocess.PIPE, text=True)
+    # Progress lines are noise; anything else on stderr is worth seeing.
+    for line in run.stderr.splitlines():
+        if not re.fullmatch(r"\[\d+/\d+\]", line.strip()):
+            print(line, file=sys.stderr)
+    if run.returncode != 0 or not results.exists():
+        sys.exit(f"checker failed (exit {run.returncode})")
+    print(f"routed -> {results}")
+
+
+def cmd_check(args):
+    cmd_extract(args)
+    cmd_points(args)
+    cmd_route(args)
+    return cmd_report(args)
+
+
 # ---------------------------------------------------------------- report
 
 def cmd_report(args):
@@ -292,7 +338,7 @@ def cmd_report(args):
         sys.exit(f"no results in {args.results}; run the checker first")
     commits = {p["plugin"]: p["commit"] for p in read_tsv(PLUGINS_TSV)}
     known = {(k["plugin"], k["x"], k["y"], k["z"]): k for k in read_tsv(KNOWN_TSV)}
-    rows, new, fixed, missing = [], [], [], 0
+    rows, missing = [], 0
     for plugin, t in all_targets():
         key = (t["x"], t["y"], t["z"])
         r = results.get(key)
@@ -301,38 +347,58 @@ def cmd_report(args):
         if r is None:
             missing += 1
             continue
-        row = {"plugin": plugin, "commit": commits.get(plugin, "")[:10], **t, "status": r["status"],
-               "closest": r["closest"], "distance": r["distance"]}
-        rows.append(row)
-        k = known.get((plugin, *key))
-        if r["status"] not in OK_STATUSES and k is None:
-            new.append(row)
-        elif r["status"] in OK_STATUSES and k is not None:
-            fixed.append(row)
-    rows.sort(key=lambda r: (r["plugin"], r["file"], int(r["line"])))
-    write_tsv(RESULTS_TSV, ["plugin", "commit", "x", "y", "z", "status", "closest", "distance", "file", "line",
-                            "context", "extractor"], rows)
+        rows.append({"plugin": plugin, "commit": commits.get(plugin, "")[:10], **t, "status": r["status"],
+                     "closest": r["closest"], "distance": r["distance"]})
 
-    by_status = {}
+    # A failing point in a group is fine when another point of the group routes.
+    groups_ok = {(r["plugin"], r["group"]) for r in rows if r.get("group") and r["status"] in OK_STATUSES}
     for r in rows:
-        by_status[r["status"]] = by_status.get(r["status"], 0) + 1
-    print(f"{len(rows)} plugin points: " + ", ".join(f"{s} {n}" for s, n in sorted(by_status.items())))
+        r["failing"] = r["status"] not in OK_STATUSES and (r["plugin"], r.get("group", "")) not in groups_ok
+        r["covered"] = "yes" if r["status"] not in OK_STATUSES and not r["failing"] else ""
+
+    rows.sort(key=lambda r: (r["plugin"], r["file"], int(r["line"] or 0)))
+    write_tsv(RESULTS_TSV, ["plugin", "commit", "x", "y", "z", "status", "covered", "closest", "distance", "file",
+                            "line", "context", "group", "extractor"], rows)
+
+    new = [r for r in rows if r["failing"] and (r["plugin"], r["x"], r["y"], r["z"]) not in known]
+    fixed_keys = {(r["plugin"], r["x"], r["y"], r["z"]) for r in rows if not r["failing"]} & set(known)
+
+    # One line per plugin: points that route, points failing, and how many of those are new.
+    per = {}
+    for r in rows:
+        c = per.setdefault(r["plugin"], {"points": 0, "ok": 0, "covered": 0, "new": 0, **{s: 0 for s in FAIL_STATUSES}})
+        c["points"] += 1
+        if r["status"] in OK_STATUSES:
+            c["ok"] += 1
+        elif r["covered"]:
+            c["covered"] += 1
+        else:
+            c[r["status"]] += 1
+    for r in new:
+        per[r["plugin"]]["new"] += 1
+    headers = ["points", "ok", "covered", "BLOCKED_TILE", "UNREACHABLE", "NO_MAP_DATA", "INVALID_COORDINATE", "new"]
+    short = ["points", "ok", "covered", "blocked", "unreach", "no-map", "invalid", "new"]
+    width = max(len(p) for p in per) + 2
+    print(f"{'plugin':{width}}" + "".join(f"{h:>9}" for h in short))
+    for plugin in sorted(per):
+        print(f"{plugin:{width}}" + "".join(f"{per[plugin][h]:>9}" for h in headers))
+    print("\nok: reached or snapped beside; covered: fails, but another point sent with it routes")
     if missing:
-        print(f"warning: {missing} points have no result; rerun points + checker", file=sys.stderr)
-    if fixed:
-        print(f"\n{len(fixed)} known failures now route (remove them from known.tsv):")
-        for r in fixed:
-            print(f"  {r['plugin']}\t{r['x']} {r['y']} {r['z']}\t{r['status']}")
+        print(f"warning: {missing} points have no result; rerun points + route", file=sys.stderr)
+    if fixed_keys:
+        print(f"\n{len(fixed_keys)} known failures now route (remove them from known.tsv):")
+        for k in sorted(fixed_keys):
+            print("  " + "\t".join(k))
     if new:
-        print(f"\n{len(new)} new failures (fix, or add to known.tsv with a note):")
-        for r in new:
-            print(f"  {r['plugin']}\t{r['x']} {r['y']} {r['z']}\t{r['status']}\t{r['file']}:{r['line']}")
+        print(f"\n{len(new)} new failures; full list in {RESULTS_TSV.name}" + ("" if args.list else " (--list prints them)"))
+        if args.list:
+            for r in new:
+                where = f"{r['file']}:{r['line']}" if r["line"] not in ("", "0") else r["file"]
+                print(f"  {r['plugin']}\t{r['x']} {r['y']} {r['z']}\t{r['status']}\t{r['context']}\t{where}")
     if args.accept:
-        accepted = list(known.values()) + [
+        accepted = [k for key, k in known.items() if key not in fixed_keys] + [
             {"plugin": r["plugin"], "x": r["x"], "y": r["y"], "z": r["z"], "status": r["status"], "blame": "",
              "note": ""} for r in new]
-        accepted = [k for k in accepted if (k["plugin"], k["x"], k["y"], k["z"]) not in
-                    {(r["plugin"], r["x"], r["y"], r["z"]) for r in fixed}]
         accepted.sort(key=lambda k: (k["plugin"], int(k["x"]), int(k["y"]), int(k["z"])))
         write_tsv(KNOWN_TSV, ["plugin", "x", "y", "z", "status", "blame", "note"], accepted)
         print(f"\nknown.tsv updated: {len(accepted)} rows")
@@ -359,14 +425,39 @@ def main():
         s.add_argument("--jobs", type=int, default=8)
         s.set_defaults(func=func)
 
+    def points_args(s):
+        s.add_argument("--points", dest="out", default=str(BUILD / "points.tsv"), help="unique points file")
+
+    def route_args(s):
+        s.add_argument("--tooling-dir", default=os.environ.get("TOOLING_DIR", "../shortest-path-tooling"),
+                       help="shortest-path-tooling checkout (default $TOOLING_DIR or ../shortest-path-tooling)")
+        s.add_argument("--threads", type=int, default=12)
+
+    def report_args(s):
+        s.add_argument("--results", default=str(BUILD / "results.tsv"))
+        s.add_argument("--accept", action="store_true", help="add every new failure to known.tsv")
+        s.add_argument("--list", action="store_true", help="print every new failure")
+
     pts = sub.add_parser("points", help="write the unique points for the checker")
-    pts.add_argument("--out", default=str(BUILD / "points.tsv"))
+    points_args(pts)
     pts.set_defaults(func=cmd_points)
 
+    rt = sub.add_parser("route", help="route to every point with the Java checker (run on cedric)")
+    points_args(rt)
+    route_args(rt)
+    rt.add_argument("--results", default=str(BUILD / "results.tsv"))
+    rt.set_defaults(func=lambda a: cmd_route(argparse.Namespace(**vars(a), points=a.out)))
+
     r = sub.add_parser("report", help="join checker results and compare with known.tsv")
-    r.add_argument("--results", default=str(BUILD / "results.tsv"))
-    r.add_argument("--accept", action="store_true", help="add every new failure to known.tsv")
+    report_args(r)
     r.set_defaults(func=cmd_report)
+
+    c = sub.add_parser("check", help="extract, route and report in one go (run on cedric)")
+    c.add_argument("plugin", nargs="*", help="only extract these plugins (default: all)")
+    points_args(c)
+    route_args(c)
+    report_args(c)
+    c.set_defaults(func=lambda a: cmd_check(argparse.Namespace(**vars(a), points=a.out)))
 
     args = parser.parse_args()
     sys.exit(args.func(args) or 0)

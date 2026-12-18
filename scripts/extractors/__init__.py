@@ -20,6 +20,9 @@ class Target:
     file: str  # path relative to the plugin repository
     line: int
     context: str = ""  # the call the point is passed to, e.g. NpcStep, when the extractor knows it
+    # Points sent together in one message: shortest-path walks to the nearest, so a group fails only
+    # when none of its points routes. Empty for a point sent on its own.
+    group: str = ""
 
 
 def get(name):

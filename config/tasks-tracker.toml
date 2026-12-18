@@ -1,0 +1,15 @@
+# Task locations come from the osrs-reldo task store at runtime (main branch, not pinned): a task's
+# own location, or its place in a premade route. These are League 6 tasks, routed here on a normal
+# world, so some failures may be League-only transports.
+extractors = ["json"]
+
+[downloads]
+"locations-LEAGUE_6.json" = "https://raw.githubusercontent.com/osrs-reldo/task-json-store/main/mapped-data/LEAGUE_6/locations.json"
+"route-doubleshine-day1-v1.json" = "https://raw.githubusercontent.com/osrs-reldo/task-json-store/main/premade-routes/doubleshine-day1-v1.json"
+"route-faux-l6-v1.json" = "https://raw.githubusercontent.com/osrs-reldo/task-json-store/main/premade-routes/faux-l6-v1.json"
+"route-felkrane-l6-v4.json" = "https://raw.githubusercontent.com/osrs-reldo/task-json-store/main/premade-routes/felkrane-l6-v4.json"
+"route-laef-l6-v1.json" = "https://raw.githubusercontent.com/osrs-reldo/task-json-store/main/premade-routes/laef-l6-v1.json"
+
+[[json]]
+files = [".downloads/*.json"]
+labels = ["taskId", "dbRowId", "name", "id"]

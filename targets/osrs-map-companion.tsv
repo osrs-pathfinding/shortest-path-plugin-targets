@@ -1,10 +1,10 @@
-x	y	z	file	line	context	extractor	count
-3051	3192	0	docs/review-evidence/sailing-voyage-2026-11-01/VoyageShot.java	76	advance	worldpoint	2
-3100	3200	0	docs/review-evidence/sailing-voyage-2026-11-01/VoyageShot.java	88	advance	worldpoint	1
-2811	3462	0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	382	observe	worldpoint	1
-3053	3309	0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	382	observe	worldpoint	1
-3221	3219	0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	389	route	worldpoint	1
-3092	3243	0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	399	route	worldpoint	1
-2272	4049	0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	439	set	worldpoint	1
-3208	3220	2	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	794		worldpoint	1
-3222	3218	0	src/harness/java/com/pbolduc/mapcompanion/HarnessGame.java	150		worldpoint	2
+x	y	z	file	line	context	group	extractor	count
+3051	3192	0	docs/review-evidence/sailing-voyage-2026-11-01/VoyageShot.java	76	advance		worldpoint	2
+3100	3200	0	docs/review-evidence/sailing-voyage-2026-11-01/VoyageShot.java	88	advance		worldpoint	1
+2811	3462	0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	382	observe		worldpoint	1
+3053	3309	0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	382	observe		worldpoint	1
+3221	3219	0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	389	route		worldpoint	1
+3092	3243	0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	399	route		worldpoint	1
+2272	4049	0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	439	set		worldpoint	1
+3208	3220	2	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	794			worldpoint	1
+3222	3218	0	src/harness/java/com/pbolduc/mapcompanion/HarnessGame.java	150			worldpoint	2

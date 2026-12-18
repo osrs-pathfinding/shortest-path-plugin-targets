@@ -1,0 +1,6 @@
+# Gang meeting locations; each anchor's plane sits beside its worldPoint.
+extractors = ["json"]
+
+[[json]]
+files = ["src/main/resources/com/tzjakejad/intelligencegathering/oc-location-anchors.json"]
+labels = ["id"]
