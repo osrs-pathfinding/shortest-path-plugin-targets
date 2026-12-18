@@ -1,0 +1,43 @@
+plugin	x	y	z	status	blame	note
+configurable-slayer-task-overlay	1163	10200	0	NO_MAP_DATA	plugin	points into empty space, no map nearby
+configurable-slayer-task-overlay	1181	10142	0	NO_MAP_DATA	plugin	points into empty space, no map nearby
+configurable-slayer-task-overlay	1272	10183	0	UNREACHABLE	shortest-path	Mount Karuulm slayer dungeon: no transports into it (only seasonal teleports)
+configurable-slayer-task-overlay	1303	9982	0	BLOCKED_TILE	plugin	points into empty space between corridors, 9 tiles from reachable ground
+configurable-slayer-task-overlay	1312	10239	0	BLOCKED_TILE	shortest-path	Mount Karuulm slayer dungeon: no transports into it (only seasonal teleports)
+configurable-slayer-task-overlay	1357	9565	0	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
+configurable-slayer-task-overlay	1393	9742	0	BLOCKED_TILE	plugin	empty on plane 0; walkable on plane 1
+configurable-slayer-task-overlay	1832	5401	0	NO_MAP_DATA	plugin	points into empty space, no map nearby
+configurable-slayer-task-overlay	1947	5093	0	BLOCKED_TILE	plugin	points into empty space, no map nearby
+configurable-slayer-task-overlay	1970	5026	0	UNREACHABLE	shortest-path	walkable area, no transport in or out
+configurable-slayer-task-overlay	2006	4950	0	NO_MAP_DATA	plugin	empty on plane 0; walkable on plane 3
+configurable-slayer-task-overlay	2150	5096	0	UNREACHABLE	test-account	Braindeath boat (boats.tsv:9) needs varplayer 600 (Rum Deal) >1; maxed account doesn't set it
+configurable-slayer-task-overlay	2262	9846	0	UNREACHABLE	shortest-path	walkable cave, no transport in or out
+configurable-slayer-task-overlay	2277	10002	0	UNREACHABLE	shortest-path	Kraken Cove: no entrance in transports (only a seasonal teleport to the surface)
+configurable-slayer-task-overlay	2451	3534	0	BLOCKED_TILE	plugin	points into unwalkable forest, 15 tiles from reachable ground
+configurable-slayer-task-overlay	2709	9937	0	BLOCKED_TILE	plugin	points into empty space, 17 tiles from reachable ground
+configurable-slayer-task-overlay	2847	5269	0	NO_MAP_DATA	plugin	God Wars Dungeon is plane 2 here; plugin uses plane 0
+configurable-slayer-task-overlay	2867	5304	0	NO_MAP_DATA	plugin	God Wars Dungeon is plane 2 here; plugin uses plane 0
+configurable-slayer-task-overlay	2898	10462	0	UNREACHABLE	shortest-path	walkable cave, no transport in or out
+configurable-slayer-task-overlay	2913	5348	0	BLOCKED_TILE	plugin	God Wars Dungeon is plane 2 here; plugin uses plane 0
+configurable-slayer-task-overlay	3167	9696	0	UNREACHABLE	shortest-path	Sourhog cave: walkable, no transport in or out
+configurable-slayer-task-overlay	3372	9746	0	UNREACHABLE	shortest-path	walkable cave with ladders on the map; no transport in or out
+configurable-slayer-task-overlay	3388	9502	0	BLOCKED_TILE	plugin	points into empty space, 37 tiles from reachable ground
+hunter-rumours	1349	9574	0	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
+hunter-rumours	1434	9632	1	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
+hunter-rumours	1437	9636	1	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
+hunter-rumours	1441	9626	1	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
+hunter-rumours	1444	9633	1	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
+hunter-rumours	1481	9690	0	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
+hunter-rumours	1507	9677	0	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
+shortest-clue	1500	5596	0	UNREACHABLE	shortest-path	walkable lava cave, no transport in
+shortest-clue	1720	3652	1	BLOCKED_TILE	unclear	RuneLite clue plane 1 is empty; walkable on plane 0 (clue data or collision plane)
+shortest-clue	1856	2415	0	BLOCKED_TILE	unclear	Isle of Serpents (sailing): dig spot on a tree with no walkable neighbour; route needs a sailing check
+shortest-clue	1910	4367	0	UNREACHABLE	shortest-path	walkable cave with a ladder at the clue spot; no transport in
+shortest-clue	1934	4427	0	BLOCKED_TILE	unclear	map draws rooms on plane 0, collision has them on plane 3 (collision plane shift?)
+shortest-clue	1944	4427	0	UNREACHABLE	unclear	map draws rooms on plane 0, collision has them mostly on plane 3 (collision plane shift?)
+shortest-clue	2011	4712	0	NO_MAP_DATA	unclear	RuneLite clue plane 0 is empty; walkable on plane 1 (clue data or collision plane)
+shortest-clue	2222	3331	0	BLOCKED_TILE	unclear	large walkable forest nothing reaches; may be the pre-quest Tirannwn/Prifddinas area
+shortest-clue	2410	4714	0	UNREACHABLE	shortest-path	large walkable cave, no transport in
+shortest-clue	2671	10396	0	UNREACHABLE	shortest-path	rooms 8 tiles from reached rooms behind red door marks: doors likely missing
+shortest-clue	2953	9523	1	UNREACHABLE	test-account	Mogre Camp dive (Murphy) needs diving gear the maxed account doesn't carry
+shortest-clue	3551	9694	0	UNREACHABLE	shortest-path	Barrows chest room: tunnels not modelled; only a seasonal teleport lands here

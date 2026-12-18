@@ -81,3 +81,16 @@ Skipped for now: plugins that only route to places decided at runtime (see their
 
 Quest Helper is skipped: it has a specialist extractor in the tooling `quest-itinerary` branch
 (see `quest-helper-audit/HANDOFF.md` on cedric).
+
+## Triaging failures
+
+1. `./gradlew gates -Pin=<points.tsv>` (cedric) says why each point fails: no walkable tile, no
+   transport into its area at all (missing data), or the transports the account can't use on the
+   way in (a requirement gate, with the row's origin and destination).
+2. `scripts/entrances.py` lists the transport rows into (and with `--exits`, out of) a point's
+   walking area; `scripts/nearby.py` checks other planes and the nearest walkable tile.
+3. `scripts/render_failures.py boxes`, `./gradlew reachMask` (cedric), then `render_failures.py render`
+   draw every failure on CollisionLab's map: locator plus close-up, reached ground green, walkable but
+   never reached blue, the gate verdict in the header. Images land in `build/target-maps/<plugin>/`.
+4. Record the verdict in `known.tsv`: `blame` is `plugin`, `shortest-path`, `test-account` (the
+   maxed account lacks a quest variable or item a real player would have) or `unclear`.

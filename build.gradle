@@ -35,3 +35,20 @@ tasks.register('checkTargets', JavaExec) {
     if (project.hasProperty('threads')) { argList += ['--threads', project.property('threads')] }
     args = argList
 }
+
+// ./gradlew reachMask -Pboxes=build/boxes.tsv -Pout=build/masks.txt
+tasks.register('reachMask', JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'plugintargets.ReachMask'
+    maxHeapSize = '8g'
+    args = [project.findProperty('boxes') ?: 'build/boxes.tsv', project.findProperty('out') ?: 'build/masks.txt']
+}
+
+// ./gradlew gates -Pin=build/failing.tsv -Pout=build/gates.tsv [-Pprofile=maxed]
+tasks.register('gates', JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'plugintargets.Gates'
+    maxHeapSize = '8g'
+    args = [project.findProperty('in') ?: 'build/failing.tsv', project.findProperty('out') ?: 'build/gates.tsv',
+            project.findProperty('profile') ?: 'maxed']
+}
