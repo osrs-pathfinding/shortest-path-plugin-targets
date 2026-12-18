@@ -1,0 +1,37 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    maven {
+        url = 'https://repo.runelite.net'
+        content {
+            includeGroupByRegex("net\\.runelite.*")
+        }
+    }
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'tooling:routing'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release.set(11)
+}
+
+// ./gradlew checkTargets -Pin=build/points.tsv -Pout=build/results.tsv [-Pstarts="3222 3218 0;..."] [-Pthreads=N]
+tasks.register('checkTargets', JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'plugintargets.Checker'
+    maxHeapSize = '8g'
+    def argList = []
+    argList += ['--in', project.findProperty('in') ?: 'build/points.tsv']
+    argList += ['--out', project.findProperty('out') ?: 'build/results.tsv']
+    if (project.hasProperty('starts')) { argList += ['--starts', project.property('starts')] }
+    if (project.hasProperty('profile')) { argList += ['--profile', project.property('profile')] }
+    if (project.hasProperty('threads')) { argList += ['--threads', project.property('threads')] }
+    args = argList
+}

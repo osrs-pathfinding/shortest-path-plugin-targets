@@ -1,0 +1,16 @@
+rootProject.name = 'shortest-path-plugin-targets'
+
+// The checker routes with shortest-path-tooling's headless routing library, which in turn
+// builds the shortest-path checkout it is configured with. Point at another tooling checkout
+// with -PtoolingDir=<path>.
+def toolingDir = providers.gradleProperty('toolingDir').orElse('../shortest-path-tooling').get()
+def toolingProjectDir = file(toolingDir)
+if (!new File(toolingProjectDir, 'routing/build.gradle').isFile()) {
+    throw new GradleException("No shortest-path-tooling checkout at ${toolingProjectDir.canonicalPath}; set -PtoolingDir=<path>")
+}
+
+includeBuild(toolingProjectDir) {
+    dependencySubstitution {
+        substitute module('tooling:routing') using project(':routing')
+    }
+}
