@@ -19,6 +19,7 @@ import argparse
 import concurrent.futures
 import csv
 import fnmatch
+import json as jsonlib
 import os
 import re
 import subprocess
@@ -31,6 +32,8 @@ ROOT = Path(__file__).resolve().parent.parent
 WORK = ROOT / "work"
 HUB = WORK / "plugin-hub"
 REPOS = WORK / "repos"
+SCAN = WORK / "scan"
+SCAN_TSV = ROOT / "scan.tsv"
 TARGETS = ROOT / "targets"
 CONFIG = ROOT / "config"
 PLUGINS_TSV = ROOT / "plugins.tsv"
@@ -41,8 +44,9 @@ BUILD = ROOT / "build"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import extractors  # noqa: E402
 
-# A plugin integrates with shortest-path when it names the plugin's message namespace.
-INTEGRATION = re.compile(r'"shortestpath"')
+# A plugin integrates with shortest-path when it names the plugin's message namespace. Any case, so a
+# plugin that misspells it ("shortestPath", which shortest-path ignores) is found too.
+INTEGRATION = re.compile(r'"shortestpath"', re.IGNORECASE)
 SOURCE_SUFFIXES = (".java", ".kt")
 
 # GitHub code search finds candidates quickly but misses some; `discover --full` scans every Hub plugin.
@@ -82,8 +86,10 @@ def write_tsv(path, fields, rows):
 
 def git(*args, cwd=None, check=True):
     # Hooks off: fetched repositories are untrusted.
+    # No prompts: a deleted or private repository must fail, not wait for a password.
+    env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
     return subprocess.run(["git", "-c", "core.hooksPath=/dev/null", *args], cwd=cwd, check=check,
-                          capture_output=True, text=True)
+                          capture_output=True, text=True, env=env)
 
 
 def repo_slug(url):
@@ -136,12 +142,30 @@ def search_slugs():
     return slugs
 
 
+def install_counts():
+    """Active installs per Hub plugin, as the RuneLite client shows them: {plugin: count}."""
+    def get(url):
+        request = urllib.request.Request(url, headers={"User-Agent": "plugin-targets"})
+        with urllib.request.urlopen(request, timeout=60) as response:
+            return jsonlib.load(response)
+    version = get("https://static.runelite.net/bootstrap.json")["version"]
+    return get(f"https://api.runelite.net/runelite-{version}/pluginhub")
+
+
 def cmd_discover(args):
     update_hub()
     plugins = hub_plugins()
+    installs = install_counts()
     previous = {row["plugin"]: row for row in read_tsv(PLUGINS_TSV)}
     if args.full:
-        found = {p["plugin"] for p in scan_all(plugins, args.jobs)}
+        scanned = scan_all(plugins, args.jobs)
+        found = {name for name, row in scanned.items() if row["status"] == "match"}
+        errors = [row for row in scanned.values() if row["status"] == "error"]
+        write_tsv(SCAN_TSV, ["plugin", "installs", "status", "files"],
+                  sorted(({"plugin": p["plugin"], "installs": installs.get(p["plugin"], 0), **scanned[p["plugin"]]}
+                          for p in plugins), key=lambda r: (-int(r["installs"]), r["plugin"])))
+        print(f"scanned {len(scanned)} Hub plugins: {len(found)} match, {len(errors)} could not be fetched "
+              f"(see {SCAN_TSV.name})")
         how = "scan"
     else:
         slugs = search_slugs()
@@ -160,21 +184,54 @@ def cmd_discover(args):
             sys.exit(f"no Hub plugin named {name}")
         if name not in {r["plugin"] for r in rows}:
             rows.append({**match[0], "found_by": "manual"})
-    rows.sort(key=lambda r: r["plugin"])
-    write_tsv(PLUGINS_TSV, ["plugin", "repository", "commit", "found_by"], rows)
+    for row in rows:
+        row["installs"] = installs.get(row["plugin"], 0)
+    rows.sort(key=lambda r: (-r["installs"], r["plugin"]))
+    write_tsv(PLUGINS_TSV, ["plugin", "installs", "repository", "commit", "found_by"], rows)
     print(f"{len(rows)} plugins in {PLUGINS_TSV.name} ({len(found)} found by {how})")
 
 
+def scan_one(p):
+    """Fetch just the .java/.kt files of plugin p at its Hub commit and look for shortest-path messages.
+    Cached per commit in work/scan/<plugin>, so an interrupted scan resumes."""
+    path = SCAN / p["plugin"]
+    marker = path / ".scanned"
+    if marker.exists():
+        commit, _, files = marker.read_text().partition("\n")
+        if commit == p["commit"]:
+            return {"status": "match" if files.strip() else "none", "files": files.strip()}
+    try:
+        if not (path / ".git").exists():
+            path.mkdir(parents=True, exist_ok=True)
+            git("init", "-q", cwd=path)
+            git("remote", "add", "origin", p["repository"], cwd=path)
+            git("sparse-checkout", "set", "--no-cone", "*.java", "*.kt", cwd=path)
+        else:
+            git("remote", "set-url", "origin", p["repository"], cwd=path)
+        # Blobs come lazily, so only the sparse source files are downloaded.
+        git("fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", p["commit"], cwd=path)
+        git("checkout", "-q", "--force", "FETCH_HEAD", cwd=path)
+    except subprocess.CalledProcessError as e:
+        return {"status": "error", "files": e.stderr.strip().splitlines()[-1][:200] if e.stderr.strip() else "?"}
+    files = " ".join(sorted(f.relative_to(path).as_posix() for f in integration_files(path)))
+    marker.write_text(f"{p['commit']}\n{files}")
+    return {"status": "match" if files else "none", "files": files}
+
+
 def scan_all(plugins, jobs):
-    """Fetch every Hub plugin and keep those that integrate. Slow: run it on cedric."""
+    """Scan every Hub plugin. Slow (thousands of fetches): run it on cedric."""
+    done = 0
+    results = {}
+
     def one(p):
-        try:
-            path = fetch(p)
-        except subprocess.CalledProcessError:
-            return None
-        return p if integration_files(path) else None
+        return p["plugin"], scan_one(p)
     with concurrent.futures.ThreadPoolExecutor(jobs) as pool:
-        return [p for p in pool.map(one, plugins) if p]
+        for name, row in pool.map(one, plugins):
+            results[name] = row
+            done += 1
+            if done % 100 == 0:
+                print(f"[{done}/{len(plugins)}]", file=sys.stderr, flush=True)
+    return results
 
 
 # ---------------------------------------------------------------- fetch

@@ -1,29 +1,81 @@
-plugin	repository	commit	found_by
-anvil	https://github.com/AhmedFathy2001/anvil-plugin.git	b0b9254b4b49567d62d8d82246ae2883e49e57e2	search
-b0aty-hcim-guide-v3	https://github.com/previns/b0aty-hcim-guide-v3.git	9830263fd763ca23f9dd258ad092c2627aac553b	search
-ca-planner	https://github.com/GuimGod/ca-planner.git	242a2e2232d15efe95f2cf40dd91df9536eca689	search
-codex-nomad	https://github.com/Nubles/OSRS-Codex-Nomad.git	501c59dc8f294fd690328e62c3af269589b945e5	search
-fairy-ring-map	https://github.com/jdkrupajk/fairy-ring-map.git	438fee3b6f622f60e6f5eb4ba591a941b2cea044	search
-gim-utilities	https://github.com/VinnyVanGogh/group-ironman-plugin.git	dc0ba0d1148a72dde62505b78980cf99d5977311	search
-gnome-restaurant	https://github.com/hex-agon/gnome-restaurant.git	0f7d86f89bbc9b8790ace110d425c2c043fcfe6a	search
-group-ironmen-tracker-ingame-companion	https://github.com/kingkj52/group-ironmen-tracker-ingame-companion.git	5f6572dc8e7441dafd2bd296a1876c3925a9b2ab	search
-gustav-helper	https://github.com/dangraagu/Gustav-s-helper.git	e5e39d89b119cdc50199f44bf1362839b7847faa	search
-hunter-rumours	https://github.com/geel9/runelite-hunter-rumours.git	77db4f62922c0cb7b961e1e8eb2181290e8e8af4	search
-intelligence-gathering	https://github.com/TzJake-Jad/intelligence-gathering.git	82159aa1545dd4a53995ddcafd589317e44928c6	search
-loadout-lab	https://github.com/AKAddons/runelite-loadout-lab.git	34f5a060c68182a76af8a3ee052fae574e0d22d0	search
-location-sharer	https://github.com/DapperMickie/LocationSharer.git	41c2f38df95eca8107cf67f11fd70820b01876a2	search
-mahogany-homes	https://github.com/TheStonedTurtle/Mahogany-Homes.git	7ec419eed23dbd8f3970c40bbe0b03d5b951a0dd	search
-not-enough-runes	https://github.com/Hannah-GBS/notenoughrunes.git	e4dfcfa479bb05db51e901820312419c58b14a42	search
-osrs-coach	https://github.com/SSIDDIQUE2k/-osrs-coach.git	079689ebe8dc7bdca6308fd9d21bc2b79edb7394	search
-osrs-map-companion	https://github.com/plbolduc/osrs-map-companion.git	3ed0a395259141c97a409ac6d21666adce17fb06	search
-quest-helper	https://github.com/Zoinkwiz/quest-helper.git	b7cd9948b4c8ecadaa6856e5b9df5c089f75bc33	search
-shortest-grave	https://github.com/osrs-pathfinding/shortest-grave.git	db2c1ce1cb5fcf48d7aac13e130e3cf079617534	search
-slayer-task-odds	https://github.com/RYANOATES/Slayer-Task-Odds.git	40ef44abcaea8809d19f5bd7cbd69c030ef6c213	search
-take-me-there	https://github.com/icey-wyvern/take-me-there.git	3fe6e5f6998ee70da3af4a7c4a943b129fc5ffab	search
-tasks-tracker	https://github.com/osrs-reldo/tasks-tracker-plugin.git	be1a3b3fbe7f5775f219cf87a54f553148a5f918	search
-triglav-clan	https://github.com/K0KS13/triglav-clan.git	0af11f88a3c0271635aa32ce894634e07aef5d03	search
-turael-skipping	https://github.com/BrastaSauce/turael-skipping.git	2a389f044b5c76c995e57c31f9939db9338de262	search
-ultimate-farming	https://github.com/YonwiPlugins/ultimate-farming.git	ae31dc92c5c25eec53f325e4cf8feaf67170c4e7	search
-watchdog	https://github.com/adamk33n3r/runelite-watchdog.git	3360e0a60335ef8eceeef6cd9de58d222e9dc450	search
-waypointer	https://github.com/Mitchole/waypointer.git	0d80e1ae5e463c1f56ab0e98b0dcd16665d27433	search
-world-map-plus	https://github.com/KingKj52/world-map-plus.git	76908ed45f5e619fd5f1dd44f00c7f0c69404cb6	search
+plugin	installs	repository	commit	found_by
+quest-helper	508082	https://github.com/Zoinkwiz/quest-helper.git	b7cd9948b4c8ecadaa6856e5b9df5c089f75bc33	scan
+mahogany-homes	234809	https://github.com/TheStonedTurtle/Mahogany-Homes.git	7ec419eed23dbd8f3970c40bbe0b03d5b951a0dd	scan
+hunter-rumours	204178	https://github.com/geel9/runelite-hunter-rumours.git	77db4f62922c0cb7b961e1e8eb2181290e8e8af4	scan
+shortest-path	189461	https://github.com/Skretzo/shortest-path.git	3db1ae8cfb91b4a4eea0dfa1eee48df3eb10b6f9	scan
+watchdog	62287	https://github.com/adamk33n3r/runelite-watchdog.git	3360e0a60335ef8eceeef6cd9de58d222e9dc450	scan
+tasks-tracker	51686	https://github.com/osrs-reldo/tasks-tracker-plugin.git	be1a3b3fbe7f5775f219cf87a54f553148a5f918	scan
+gnome-restaurant	46115	https://github.com/hex-agon/gnome-restaurant.git	0f7d86f89bbc9b8790ace110d425c2c043fcfe6a	scan
+shortest-clue	38560	https://github.com/osrs-pathfinding/clue-pathing-runelite-plugin.git	204c723130866c74d94c0ddb026f5eb9eeedf859	scan
+turael-skipping	38167	https://github.com/BrastaSauce/turael-skipping.git	2a389f044b5c76c995e57c31f9939db9338de262	scan
+random-event-helper	28040	https://github.com/Infinitay/Random-Event-Helper.git	95f52cdcfed198a2d35fb7b76ba578d0c3ba63c8	scan
+loadout-lab	27484	https://github.com/AKAddons/runelite-loadout-lab.git	34f5a060c68182a76af8a3ee052fae574e0d22d0	scan
+configurable-slayer-task-overlay	18070	https://github.com/NathanVegetable/configurable-slayer-task-overlay.git	09546b4afd61fd3ce17b81a6003d825866a8947a	scan
+sea-charting-quest-helper	14787	https://github.com/JaredEzz/sea-charting-quest-helper.git	b4ac85ceef6d44db89e5a11cd4491fbf6a1b44a5	scan
+reimagined-world-map	14708	https://github.com/Maiz19/reimagined-world-map.git	17ef7b27a812875a75614397d653dafba6990b11	scan
+golems-dont-die	9932	https://github.com/Varzeki/golems-dont-die.git	cdcd2440c1c8fc10bc31732aa3f8dd6c859d058d	scan
+b0aty-hcim-guide-v3	7809	https://github.com/previns/b0aty-hcim-guide-v3.git	9830263fd763ca23f9dd258ad092c2627aac553b	scan
+not-enough-runes	6251	https://github.com/Hannah-GBS/notenoughrunes.git	e4dfcfa479bb05db51e901820312419c58b14a42	scan
+jams-solo-tempoross	5754	https://github.com/JamsRepos/jams-solo-tempoross.git	f593d4ba22122805ff8e14135a7a0728bece6074	scan
+event-scouting	5316	https://github.com/peanubnutter/scoutingplugin.git	6abc3091ecae510f9ec904d2b3f15b6b68907753	scan
+slayer-simplified	5114	https://github.com/Wulfic/slayer-simplified.git	20e0aa9902f1a3eb1f061ed409646418b1a59e7c	scan
+cargo-hold-alert	4782	https://github.com/Brettgod1355/AFK-Shipwrecks.git	a33d4411243aae03a556e0d37cae962ca642a960	scan
+intelligence-gathering	4479	https://github.com/TzJake-Jad/intelligence-gathering.git	82159aa1545dd4a53995ddcafd589317e44928c6	scan
+fairy-ring-map	4455	https://github.com/jdkrupajk/fairy-ring-map.git	438fee3b6f622f60e6f5eb4ba591a941b2cea044	scan
+farm-run-autopilot	3984	https://github.com/elzerma/farm-run-autopilot.git	62f30706ffc730bbada27ebd9e4f09de27cade51	scan
+shortest-grave	3170	https://github.com/osrs-pathfinding/shortest-grave.git	db2c1ce1cb5fcf48d7aac13e130e3cf079617534	scan
+mazchnaskipping	2369	https://github.com/DamnLol-GIT/MazchnaSkip.git	81c38a738e0fdfa6bb522f776dd848ad96a9a2e1	scan
+gps	2016	https://github.com/PauloAguiar/runelite-gps-plugin.git	8740c2c857547fbff6d608c7d8d9edb9805aa6d4	scan
+hcim-guide-plugin	1424	https://github.com/nandobrazil/hcim-guide-plugin.git	6bfdbd01f13a72b8d942db5ed6dd8a0e696e3155	scan
+waypointer	1190	https://github.com/Mitchole/waypointer.git	0d80e1ae5e463c1f56ab0e98b0dcd16665d27433	scan
+ironpath	1107	https://github.com/gabworknestio-beep/iron-compass.git	96dc43b51c6d2cf96ed179330dd7b5d85edc5af3	scan
+slayer-companion	879	https://github.com/idayley/osrs-slayer-companion.git	a7cb547e4e28ab1c3b18a2cfc17b9414a710f07f	scan
+advanced-map	845	https://github.com/Brettgod1355/Advanced-Map.git	02d0d12d94bbb9137f992c26366931fc9dee14b4	scan
+route-planner	554	https://github.com/BlackDeath-Osrs/route-planner.git	24ecb48ed0d7e5ffb86c9bef0fb712e8843d8552	scan
+guide-overlay	508	https://github.com/RunelitePlugin/guide-overlay.git	1e7b4f4503d99bc440b6fa29707b0523aad3aab1	scan
+take-me-there	483	https://github.com/icey-wyvern/take-me-there.git	3fe6e5f6998ee70da3af4a7c4a943b129fc5ffab	scan
+next-step	457	https://github.com/BigTunaa4/Next-Step.git	451c65e64ec2b9ea46f73cde8d5db45f8f3df503	scan
+farm-run-optimizer	407	https://github.com/triggleman/farm-run-optimizer.git	3e870932928a0a81bec17b2694c467126c860b47	scan
+slayeraio	379	https://github.com/Kiyogitpy/SlayerAIO.git	78a81fe0562cc7ca0a8926ee51b656f3989e240a	scan
+anvil	355	https://github.com/AhmedFathy2001/anvil-plugin.git	b0b9254b4b49567d62d8d82246ae2883e49e57e2	scan
+combat-vitals	341	https://github.com/VinnyVanGogh/combat-vitals-plugin.git	6b9290e6feea0c575e469abdda259bf46786ce4b	scan
+slayer-task-odds	328	https://github.com/RYANOATES/Slayer-Task-Odds.git	40ef44abcaea8809d19f5bd7cbd69c030ef6c213	scan
+slayer-sensei	300	https://github.com/rRexhepi/slayer-sensei.git	5528412856f36f0c9efb9b9c5c164f526406c2c9	scan
+free-range-pets	270	https://github.com/MaikoMetsalu/free-range-pets.git	3463c64f8f80d668afdffac7a22529fc0cec2cad	scan
+zero-to-max	263	https://github.com/LeAarom/zero-to-max.git	a5428f3c6b83855616e45aaf285a988f13f59e8f	scan
+next-star	254	https://github.com/keebleton/next-star.git	81510b85d5a65937783cb3708603fafbe70fef72	scan
+gustav-helper	219	https://github.com/dangraagu/Gustav-s-helper.git	e5e39d89b119cdc50199f44bf1362839b7847faa	scan
+ironscape-optimal	214	https://github.com/GROBBS-hash/ironscape-optimal.git	337dd7de29430317dbcc049650c71151a2d1c2d3	scan
+music-tracker	214	https://github.com/The-DejaQ/music-tracker.git	069ccb5d64644a923da31450ce2b2dcae2769ea9	scan
+all-in-slayer	142	https://github.com/danieljglover/AIO-Slayer-Assistant.git	40b1ccbbbca4b7843c90673dc791eda236e63dc3	scan
+braindead-farm-run	137	https://github.com/Romte1/braindead-farm-run.git	a250a69966d5705b752d97fa68307688968754fe	scan
+ultimate-farming	136	https://github.com/YonwiPlugins/ultimate-farming.git	ae31dc92c5c25eec53f325e4cf8feaf67170c4e7	scan
+farming-helper	119	https://github.com/FrederickCampbell/runelite-plugins.git	f663a876714bdc41513b7a33c3b806fe13accd12	scan
+plug-and-plant	117	https://github.com/evjand/plug-and-plant.git	0e9dd6706459160c553e1470fd232d85e089d68e	scan
+ca-planner	96	https://github.com/GuimGod/ca-planner.git	242a2e2232d15efe95f2cf40dd91df9536eca689	scan
+group-ironmen-tracker-ingame-companion	93	https://github.com/kingkj52/group-ironmen-tracker-ingame-companion.git	5f6572dc8e7441dafd2bd296a1876c3925a9b2ab	scan
+fate-locked-ironman	87	https://github.com/Nubles/OSRS-Fate-Locked-Runelite.git	0ae842d14d0ed53b1c823ec188fd4aefee6b1ade	scan
+world-map-plus	82	https://github.com/KingKj52/world-map-plus.git	76908ed45f5e619fd5f1dd44f00c7f0c69404cb6	scan
+osrs-assistant	66	https://github.com/antopilo/osrs-assistant-plugin.git	11266ae723d1ea8281d1b85ed6ebb5d592bc7aed	scan
+spot-finder	62	https://github.com/cook0001/spot-finder.git	21b842c2408d2bdd24befb47e50f729824cab478	scan
+osrs-map-companion	58	https://github.com/plbolduc/osrs-map-companion.git	3ed0a395259141c97a409ac6d21666adce17fb06	scan
+field-guide	54	https://github.com/aknaus1/field-guide.git	3c4aa17d07cf6ed77c0ad00da81a0e51dd92dd0e	scan
+codex-ironworks	45	https://github.com/Nubles/OSRS-Codex-Ironworks.git	585d0e7599b5a2732404df91a4e68c815ec25c3b	scan
+item-atlas	41	https://github.com/Ku-Tadao/item-atlas.git	be75e61a40497e01e42a54f69e5c20041c359f97	scan
+party-wayfinder	40	https://github.com/shawnhyd3-crypto/party-wayfinder.git	4cb1bfcff66b19257201e5419ccbaa0f9d403702	scan
+slayerplus	40	https://github.com/rickernet/SlayerPlus.git	fd59f7a384a3f233e134b7913e102b7e2a3ecf19	scan
+location-sharer	35	https://github.com/DapperMickie/LocationSharer.git	41c2f38df95eca8107cf67f11fd70820b01876a2	scan
+slayer-advisor	33	https://github.com/cook0001/slayer-advisor.git	85c99f1af3462b311174bc77fc591cee44e53b31	scan
+patch-pilot	30	https://github.com/rubberdubhub/runelite-plugin-patch-pilot.git	493eb920a6ab51fd72d268bf207a0405cc179462	scan
+farm-route-helper	28	https://github.com/shujaa-coder/farm-route-helper.git	ad346a04acad046dd41db27f603d60250c867d89	scan
+osrs-coach	19	https://github.com/SSIDDIQUE2k/-osrs-coach.git	079689ebe8dc7bdca6308fd9d21bc2b79edb7394	scan
+gim-utilities	17	https://github.com/VinnyVanGogh/group-ironman-plugin.git	dc0ba0d1148a72dde62505b78980cf99d5977311	scan
+boss-info	16	https://github.com/nda-silva/boss-info.git	9855b3abcd1da91eff521178f50e71e019b24760	scan
+item-finder	15	https://github.com/Sethclone/Ironman-Quest-Item-Finder.git	f2b4252b00243831465f9d65efaecd75c0b731b1	scan
+vibesteps-progress-tracker	13	https://github.com/lsuutari19/vibesteps.git	00ceaf162e08078ba8127d63b8b8de5dfc714118	scan
+gielinor-guide	9	https://github.com/3Dendeavors/gielinor-guide.git	a8296558f60b85c059e66b063b7a65318b4edc89	scan
+codex-nomad	7	https://github.com/Nubles/OSRS-Codex-Nomad.git	501c59dc8f294fd690328e62c3af269589b945e5	scan
+ironwise	6	https://github.com/fishers-digital/ironwise-plugin.git	0629159a840b4f86e01c2208a1509bed7c8b16b3	scan
+osrs-master	5	https://github.com/Voider1337/osrs-master.git	95de4f29c7ebbaa63a1d62de9ac6cbc26c9c0cd4	scan
+slayer-route	5	https://github.com/Martis696/slayer-route.git	c311ec64354ec3172e5d2c9b9288e0fadf938bb4	scan
+osrs-index	2	https://github.com/modhollow/osrs-index-plugin.git	736266524df1493328328f4b35972e21a8845019	scan
