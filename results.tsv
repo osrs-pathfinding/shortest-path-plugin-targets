@@ -1,0 +1,556 @@
+plugin	commit	x	y	z	status	closest	distance	file	line	context	extractor
+gnome-restaurant	0f7d86f89b	2479	3463	0	REACHED		0	src/main/java/io/github/mmagicala/gnomeRestaurant/order/GarkorLocation.java	32		worldpoint
+gnome-restaurant	0f7d86f89b	2434	3519	0	REACHED		0	src/main/java/io/github/mmagicala/gnomeRestaurant/order/GarkorLocation.java	35		worldpoint
+gnome-restaurant	0f7d86f89b	2805	2762	0	REACHED		0	src/main/java/io/github/mmagicala/gnomeRestaurant/order/GarkorLocation.java	38		worldpoint
+group-ironmen-tracker-ingame-companion	5f6572dc8e	3104	3162	0	SNAPPED	3105 3162 0	1	src/main/java/com/groupironmencompanion/map/MapAreas.java	76	Detached	worldpoint
+gustav-helper	e5e39d89b1	3760	3760	0	SNAPPED	3761 3760 0	1	src/main/java/com/gustavguide/GustavGuidePlugin.java	96		worldpoint
+hunter-rumours	77db4f6292	2526	2939	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	16	TROPICAL_WAGTAIL_FELDIP_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2511	2914	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	17	TROPICAL_WAGTAIL_FELDIP_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2499	2890	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	18	TROPICAL_WAGTAIL_FELDIP_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2545	2882	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	19	TROPICAL_WAGTAIL_FELDIP_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	3138	2491	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	20	TROPICAL_WAGTAIL_THE_GREAT_CONCH_1	worldpoint
+hunter-rumours	77db4f6292	3147	2489	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	21	TROPICAL_WAGTAIL_THE_GREAT_CONCH_2	worldpoint
+hunter-rumours	77db4f6292	3141	2487	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	22	TROPICAL_WAGTAIL_THE_GREAT_CONCH_3	worldpoint
+hunter-rumours	77db4f6292	3136	2484	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	23	TROPICAL_WAGTAIL_THE_GREAT_CONCH_4	worldpoint
+hunter-rumours	77db4f6292	3143	2484	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	24	TROPICAL_WAGTAIL_THE_GREAT_CONCH_5	worldpoint
+hunter-rumours	77db4f6292	3150	2483	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	25	TROPICAL_WAGTAIL_THE_GREAT_CONCH_6	worldpoint
+hunter-rumours	77db4f6292	3138	2480	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	26	TROPICAL_WAGTAIL_THE_GREAT_CONCH_7	worldpoint
+hunter-rumours	77db4f6292	3145	2480	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	27	TROPICAL_WAGTAIL_THE_GREAT_CONCH_8	worldpoint
+hunter-rumours	77db4f6292	3143	2476	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	28	TROPICAL_WAGTAIL_THE_GREAT_CONCH_9	worldpoint
+hunter-rumours	77db4f6292	2362	3578	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	30	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2307	3577	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	31	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2309	3577	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	32	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2362	3577	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	33	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2350	3563	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	34	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2351	3563	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	35	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2316	3560	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	36	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_7	worldpoint
+hunter-rumours	77db4f6292	2318	3560	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	37	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_8	worldpoint
+hunter-rumours	77db4f6292	2330	3552	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	38	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_9	worldpoint
+hunter-rumours	77db4f6292	2330	3550	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	39	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_10	worldpoint
+hunter-rumours	77db4f6292	2342	3544	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	40	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_11	worldpoint
+hunter-rumours	77db4f6292	2343	3544	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	41	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_12	worldpoint
+hunter-rumours	77db4f6292	2306	3541	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	42	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_13	worldpoint
+hunter-rumours	77db4f6292	2307	3541	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	43	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_14	worldpoint
+hunter-rumours	77db4f6292	2363	3540	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	44	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_15	worldpoint
+hunter-rumours	77db4f6292	2363	3537	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	45	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_16	worldpoint
+hunter-rumours	77db4f6292	2315	3526	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	46	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_17	worldpoint
+hunter-rumours	77db4f6292	2315	3523	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	47	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_18	worldpoint
+hunter-rumours	77db4f6292	2348	3523	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	48	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_19	worldpoint
+hunter-rumours	77db4f6292	2349	3523	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	49	WILD_KEBBIT_PISCATORIS_HUNTER_AREA_20	worldpoint
+hunter-rumours	77db4f6292	1378	3385	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	50	WILD_KEBBIT_AUBURNVALE_1	worldpoint
+hunter-rumours	77db4f6292	1379	3385	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	51	WILD_KEBBIT_AUBURNVALE_2	worldpoint
+hunter-rumours	77db4f6292	1379	3392	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	52	WILD_KEBBIT_AUBURNVALE_3	worldpoint
+hunter-rumours	77db4f6292	1380	3392	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	53	WILD_KEBBIT_AUBURNVALE_4	worldpoint
+hunter-rumours	77db4f6292	1380	3399	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	54	WILD_KEBBIT_AUBURNVALE_5	worldpoint
+hunter-rumours	77db4f6292	1381	3399	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	55	WILD_KEBBIT_AUBURNVALE_6	worldpoint
+hunter-rumours	77db4f6292	1389	3393	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	56	WILD_KEBBIT_AUBURNVALE_7	worldpoint
+hunter-rumours	77db4f6292	1390	3393	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	57	WILD_KEBBIT_AUBURNVALE_8	worldpoint
+hunter-rumours	77db4f6292	1397	3391	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	58	WILD_KEBBIT_AUBURNVALE_9	worldpoint
+hunter-rumours	77db4f6292	1398	3391	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	59	WILD_KEBBIT_AUBURNVALE_10	worldpoint
+hunter-rumours	77db4f6292	1398	3387	0	SNAPPED	1398 3386 0	1	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	60	WILD_KEBBIT_AUBURNVALE_11	worldpoint
+hunter-rumours	77db4f6292	1399	3387	0	SNAPPED	1399 3386 0	1	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	61	WILD_KEBBIT_AUBURNVALE_12	worldpoint
+hunter-rumours	77db4f6292	2703	3822	1	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	63	SAPPHIRE_GLACIALIS_RELLEKKA_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2708	3822	1	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	64	SAPPHIRE_GLACIALIS_RELLEKKA_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2715	3808	1	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	65	SAPPHIRE_GLACIALIS_RELLEKKA_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2720	3805	1	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	66	SAPPHIRE_GLACIALIS_RELLEKKA_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2720	3834	1	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	67	SAPPHIRE_GLACIALIS_RELLEKKA_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2734	3823	1	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	68	SAPPHIRE_GLACIALIS_RELLEKKA_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	1237	3746	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	69	SAPPHIRE_GLACIALIS_FARMING_GUILD_1	worldpoint
+hunter-rumours	77db4f6292	1258	3746	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	70	SAPPHIRE_GLACIALIS_FARMING_GUILD_2	worldpoint
+hunter-rumours	77db4f6292	1437	3235	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	71	SAPPHIRE_GLACIALIS_MONS_GRATIA_1	worldpoint
+hunter-rumours	77db4f6292	1432	3240	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	72	SAPPHIRE_GLACIALIS_MONS_GRATIA_2	worldpoint
+hunter-rumours	77db4f6292	1432	3259	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	73	SAPPHIRE_GLACIALIS_MONS_GRATIA_3	worldpoint
+hunter-rumours	77db4f6292	1436	3249	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	74	SAPPHIRE_GLACIALIS_MONS_GRATIA_4	worldpoint
+hunter-rumours	77db4f6292	1444	3254	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	75	SAPPHIRE_GLACIALIS_MONS_GRATIA_5	worldpoint
+hunter-rumours	77db4f6292	1452	3251	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	76	SAPPHIRE_GLACIALIS_MONS_GRATIA_6	worldpoint
+hunter-rumours	77db4f6292	1449	3240	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	77	SAPPHIRE_GLACIALIS_MONS_GRATIA_7	worldpoint
+hunter-rumours	77db4f6292	3532	3446	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	79	SWAMP_LIZARD_CANIFIS_HUNTER_AREA	worldpoint
+hunter-rumours	77db4f6292	3684	3403	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	80	SWAMP_LIZARD_NORTH_WEST_OF_SLEPE	worldpoint
+hunter-rumours	77db4f6292	2544	2910	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	82	SPINED_LARUPIA_FELDIP_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2550	2904	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	83	SPINED_LARUPIA_FELDIP_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2556	2895	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	84	SPINED_LARUPIA_FELDIP_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2563	2888	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	85	SPINED_LARUPIA_FELDIP_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2573	2883	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	86	SPINED_LARUPIA_FELDIP_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2572	2931	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	88	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2572	2929	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	89	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2575	2926	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	90	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2577	2926	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	91	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2575	2916	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	92	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2584	2914	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	93	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2584	2912	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	94	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_7	worldpoint
+hunter-rumours	77db4f6292	2574	2911	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	95	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_8	worldpoint
+hunter-rumours	77db4f6292	2574	2909	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	96	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_9	worldpoint
+hunter-rumours	77db4f6292	2567	2903	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	97	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_10	worldpoint
+hunter-rumours	77db4f6292	2565	2903	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	98	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_11	worldpoint
+hunter-rumours	77db4f6292	2573	2898	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	99	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_12	worldpoint
+hunter-rumours	77db4f6292	2573	2896	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	100	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_13	worldpoint
+hunter-rumours	77db4f6292	2581	2886	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	101	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_14	worldpoint
+hunter-rumours	77db4f6292	2581	2884	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	102	BARB_TAILED_KEBBIT_FELDIP_HUNTER_AREA_15	worldpoint
+hunter-rumours	77db4f6292	2864	3957	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	104	SNOWY_KNIGHT_WEISS_1	worldpoint
+hunter-rumours	77db4f6292	2870	3955	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	105	SNOWY_KNIGHT_WEISS_2	worldpoint
+hunter-rumours	77db4f6292	2867	3954	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	106	SNOWY_KNIGHT_WEISS_3	worldpoint
+hunter-rumours	77db4f6292	2874	3952	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	107	SNOWY_KNIGHT_WEISS_4	worldpoint
+hunter-rumours	77db4f6292	2725	3833	1	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	108	SNOWY_KNIGHT_RELLEKKA_HUNTER_AREA_UPPER_1	worldpoint
+hunter-rumours	77db4f6292	2708	3815	1	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	109	SNOWY_KNIGHT_RELLEKKA_HUNTER_AREA_UPPER_2	worldpoint
+hunter-rumours	77db4f6292	2730	3806	1	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	110	SNOWY_KNIGHT_RELLEKKA_HUNTER_AREA_UPPER_3	worldpoint
+hunter-rumours	77db4f6292	2701	3804	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	111	SNOWY_KNIGHT_RELLEKKA_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2712	3797	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	112	SNOWY_KNIGHT_RELLEKKA_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2737	3792	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	113	SNOWY_KNIGHT_RELLEKKA_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2696	3786	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	114	SNOWY_KNIGHT_RELLEKKA_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2737	3778	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	115	SNOWY_KNIGHT_RELLEKKA_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2714	3777	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	116	SNOWY_KNIGHT_RELLEKKA_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	1238	3740	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	117	SNOWY_KNIGHT_FARMING_GUILD_1	worldpoint
+hunter-rumours	77db4f6292	1223	3723	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	118	SNOWY_KNIGHT_FARMING_GUILD_2	worldpoint
+hunter-rumours	77db4f6292	1449	3249	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	119	SNOWY_KNIGHT_MONS_GRATIA_1	worldpoint
+hunter-rumours	77db4f6292	1446	3231	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	120	SNOWY_KNIGHT_MONS_GRATIA_2	worldpoint
+hunter-rumours	77db4f6292	1442	3240	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	121	SNOWY_KNIGHT_MONS_GRATIA_3	worldpoint
+hunter-rumours	77db4f6292	1435	3243	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	122	SNOWY_KNIGHT_MONS_GRATIA_4	worldpoint
+hunter-rumours	77db4f6292	1430	3253	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	123	SNOWY_KNIGHT_MONS_GRATIA_5	worldpoint
+hunter-rumours	77db4f6292	1436	3259	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	124	SNOWY_KNIGHT_MONS_GRATIA_6	worldpoint
+hunter-rumours	77db4f6292	1951	4074	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	125	SNOWY_KNIGHT_BRITTLE_ISLE_1	worldpoint
+hunter-rumours	77db4f6292	1948	4063	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	126	SNOWY_KNIGHT_BRITTLE_ISLE_2	worldpoint
+hunter-rumours	77db4f6292	1954	4061	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	127	SNOWY_KNIGHT_BRITTLE_ISLE_3	worldpoint
+hunter-rumours	77db4f6292	1958	4063	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	128	SNOWY_KNIGHT_BRITTLE_ISLE_4	worldpoint
+hunter-rumours	77db4f6292	1957	4067	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	129	SNOWY_KNIGHT_BRITTLE_ISLE_5	worldpoint
+hunter-rumours	77db4f6292	2321	3644	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	131	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2321	3643	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	132	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2308	3642	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	133	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2310	3642	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	134	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2342	3641	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	135	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2343	3641	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	136	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2327	3635	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	137	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_7	worldpoint
+hunter-rumours	77db4f6292	2328	3635	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	138	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_8	worldpoint
+hunter-rumours	77db4f6292	2336	3632	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	139	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_9	worldpoint
+hunter-rumours	77db4f6292	2336	3631	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	140	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_10	worldpoint
+hunter-rumours	77db4f6292	2323	3628	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	141	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_11	worldpoint
+hunter-rumours	77db4f6292	2324	3628	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	142	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_12	worldpoint
+hunter-rumours	77db4f6292	2307	3621	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	143	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_13	worldpoint
+hunter-rumours	77db4f6292	2307	3620	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	144	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_14	worldpoint
+hunter-rumours	77db4f6292	2323	3614	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	145	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_15	worldpoint
+hunter-rumours	77db4f6292	2324	3614	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	146	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_16	worldpoint
+hunter-rumours	77db4f6292	2307	3606	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	147	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_17	worldpoint
+hunter-rumours	77db4f6292	2307	3605	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	148	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_18	worldpoint
+hunter-rumours	77db4f6292	2319	3595	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	149	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_19	worldpoint
+hunter-rumours	77db4f6292	2320	3595	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	150	PRICKLY_KEBBIT_PISCATORIS_HUNTER_AREA_20	worldpoint
+hunter-rumours	77db4f6292	1510	3046	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	152	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_1	worldpoint
+hunter-rumours	77db4f6292	1511	3050	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	153	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_2	worldpoint
+hunter-rumours	77db4f6292	1513	3043	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	154	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_3	worldpoint
+hunter-rumours	77db4f6292	1515	3049	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	155	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_4	worldpoint
+hunter-rumours	77db4f6292	1518	3051	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	156	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_5	worldpoint
+hunter-rumours	77db4f6292	1518	3041	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	157	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_6	worldpoint
+hunter-rumours	77db4f6292	1519	3045	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	158	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_7	worldpoint
+hunter-rumours	77db4f6292	1521	3048	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	159	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_8	worldpoint
+hunter-rumours	77db4f6292	1522	3043	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	160	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_9	worldpoint
+hunter-rumours	77db4f6292	1524	3050	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	161	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_10	worldpoint
+hunter-rumours	77db4f6292	1524	3046	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	162	EMBERTAILED_JERBOA_WEST_OF_HUNTER_GUILD_11	worldpoint
+hunter-rumours	77db4f6292	1664	2998	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	163	EMBERTAILED_JERBOA_NORTH_WEST_OF_THE_LOCUS_OASIS_1	worldpoint
+hunter-rumours	77db4f6292	1664	3003	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	164	EMBERTAILED_JERBOA_NORTH_WEST_OF_THE_LOCUS_OASIS_2	worldpoint
+hunter-rumours	77db4f6292	1664	3005	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	165	EMBERTAILED_JERBOA_NORTH_WEST_OF_THE_LOCUS_OASIS_3	worldpoint
+hunter-rumours	77db4f6292	1666	3006	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	166	EMBERTAILED_JERBOA_NORTH_WEST_OF_THE_LOCUS_OASIS_4	worldpoint
+hunter-rumours	77db4f6292	1667	2996	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	167	EMBERTAILED_JERBOA_NORTH_WEST_OF_THE_LOCUS_OASIS_5	worldpoint
+hunter-rumours	77db4f6292	1667	3001	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	168	EMBERTAILED_JERBOA_NORTH_WEST_OF_THE_LOCUS_OASIS_6	worldpoint
+hunter-rumours	77db4f6292	1667	3004	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	169	EMBERTAILED_JERBOA_NORTH_WEST_OF_THE_LOCUS_OASIS_7	worldpoint
+hunter-rumours	77db4f6292	1671	3005	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	170	EMBERTAILED_JERBOA_NORTH_WEST_OF_THE_LOCUS_OASIS_8	worldpoint
+hunter-rumours	77db4f6292	2766	3008	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	172	HORNED_GRAAHK_KARAMJA_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2767	3005	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	173	HORNED_GRAAHK_KARAMJA_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2774	3002	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	174	HORNED_GRAAHK_KARAMJA_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2781	3001	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	175	HORNED_GRAAHK_KARAMJA_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2391	3592	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	177	SPOTTED_KEBBIT_PISCATORIS_FALCONRY_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2370	3591	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	178	SPOTTED_KEBBIT_PISCATORIS_FALCONRY_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2370	3587	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	179	SPOTTED_KEBBIT_PISCATORIS_FALCONRY_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2384	3586	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	180	SPOTTED_KEBBIT_PISCATORIS_FALCONRY_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2379	3585	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	181	SPOTTED_KEBBIT_PISCATORIS_FALCONRY_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2372	3584	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	182	SPOTTED_KEBBIT_PISCATORIS_FALCONRY_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2382	3584	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	183	SPOTTED_KEBBIT_PISCATORIS_FALCONRY_AREA_7	worldpoint
+hunter-rumours	77db4f6292	2563	2920	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	185	BLACK_WARLOCK_FELDIP_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2551	2915	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	186	BLACK_WARLOCK_FELDIP_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2540	2914	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	187	BLACK_WARLOCK_FELDIP_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2532	2905	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	188	BLACK_WARLOCK_FELDIP_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2540	2898	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	189	BLACK_WARLOCK_FELDIP_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2550	2893	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	190	BLACK_WARLOCK_FELDIP_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2566	2886	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	191	BLACK_WARLOCK_FELDIP_HUNTER_AREA_7	worldpoint
+hunter-rumours	77db4f6292	1224	3764	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	192	BLACK_WARLOCK_IN_AND_AROUND_THE_FARMING_GUILD_1	worldpoint
+hunter-rumours	77db4f6292	1242	3760	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	193	BLACK_WARLOCK_IN_AND_AROUND_THE_FARMING_GUILD_2	worldpoint
+hunter-rumours	77db4f6292	1260	3750	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	194	BLACK_WARLOCK_IN_AND_AROUND_THE_FARMING_GUILD_3	worldpoint
+hunter-rumours	77db4f6292	1220	3747	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	195	BLACK_WARLOCK_IN_AND_AROUND_THE_FARMING_GUILD_4	worldpoint
+hunter-rumours	77db4f6292	1233	3745	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	196	BLACK_WARLOCK_IN_AND_AROUND_THE_FARMING_GUILD_5	worldpoint
+hunter-rumours	77db4f6292	3232	2470	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	197	BLACK_WARLOCK_THE_GREAT_CONCH	worldpoint
+hunter-rumours	77db4f6292	3285	2741	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	199	ORANGE_SALAMANDER_NECROPOLIS_HUNTER_1	worldpoint
+hunter-rumours	77db4f6292	3285	2739	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	200	ORANGE_SALAMANDER_NECROPOLIS_HUNTER_2	worldpoint
+hunter-rumours	77db4f6292	3287	2739	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	201	ORANGE_SALAMANDER_NECROPOLIS_HUNTER_3	worldpoint
+hunter-rumours	77db4f6292	3288	2738	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	202	ORANGE_SALAMANDER_NECROPOLIS_HUNTER_4	worldpoint
+hunter-rumours	77db4f6292	3286	2738	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	203	ORANGE_SALAMANDER_NECROPOLIS_HUNTER_5	worldpoint
+hunter-rumours	77db4f6292	3405	3133	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	204	ORANGE_SALAMANDER_UZER_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	3403	3090	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	205	ORANGE_SALAMANDER_UZER_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	3417	3073	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	206	ORANGE_SALAMANDER_UZER_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	3119	2526	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	207	ORANGE_SALAMANDER_THE_GREAT_CONCH_1	worldpoint
+hunter-rumours	77db4f6292	3124	2526	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	208	ORANGE_SALAMANDER_THE_GREAT_CONCH_2	worldpoint
+hunter-rumours	77db4f6292	3122	2528	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	209	ORANGE_SALAMANDER_THE_GREAT_CONCH_3	worldpoint
+hunter-rumours	77db4f6292	3120	2530	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	210	ORANGE_SALAMANDER_THE_GREAT_CONCH_4	worldpoint
+hunter-rumours	77db4f6292	3123	2530	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	211	ORANGE_SALAMANDER_THE_GREAT_CONCH_5	worldpoint
+hunter-rumours	77db4f6292	3125	2530	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	212	ORANGE_SALAMANDER_THE_GREAT_CONCH_6	worldpoint
+hunter-rumours	77db4f6292	3123	2533	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	213	ORANGE_SALAMANDER_THE_GREAT_CONCH_7	worldpoint
+hunter-rumours	77db4f6292	3125	2534	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	214	ORANGE_SALAMANDER_THE_GREAT_CONCH_8	worldpoint
+hunter-rumours	77db4f6292	2353	3595	0	SNAPPED	2352 3595 0	1	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	216	RAZOR_BACKED_KEBBIT_PISCATORIS_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2360	3611	0	SNAPPED	2359 3611 0	1	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	217	RAZOR_BACKED_KEBBIT_PISCATORIS_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2357	3624	0	SNAPPED	2357 3625 0	1	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	218	RAZOR_BACKED_KEBBIT_PISCATORIS_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2705	3780	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	220	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2715	3779	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	221	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2711	3778	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	222	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2717	3776	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	223	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2707	3774	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	224	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2712	3773	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	225	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2714	3770	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	226	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_7	worldpoint
+hunter-rumours	77db4f6292	2716	3770	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	227	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_8	worldpoint
+hunter-rumours	77db4f6292	2711	3768	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	228	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_9	worldpoint
+hunter-rumours	77db4f6292	2715	3766	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	229	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_10	worldpoint
+hunter-rumours	77db4f6292	2715	3764	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	230	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_11	worldpoint
+hunter-rumours	77db4f6292	2720	3764	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	231	SABRE_TOOTHED_KEBBIT_RELLEKKA_HUNTER_AREA_12	worldpoint
+hunter-rumours	77db4f6292	2332	3626	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	233	GREY_CHINCHOMPA_PISCATORIS_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2351	3534	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	234	GREY_CHINCHOMPA_PISCATORIS_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2317	3539	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	235	GREY_CHINCHOMPA_PISCATORIS_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2350	3540	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	236	GREY_CHINCHOMPA_PISCATORIS_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2341	3618	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	237	GREY_CHINCHOMPA_PISCATORIS_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2321	3611	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	238	GREY_CHINCHOMPA_PISCATORIS_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2339	3593	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	239	GREY_CHINCHOMPA_PISCATORIS_HUNTER_AREA_7	worldpoint
+hunter-rumours	77db4f6292	1480	3503	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	240	GREY_CHINCHOMPA_KOUREND_WOODLAND	worldpoint
+hunter-rumours	77db4f6292	2126	2949	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	241	GREY_CHINCHOMPA_ISLE_OF_SOULS	worldpoint
+hunter-rumours	77db4f6292	2708	3796	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	243	SABRE_TOOTHED_KYAT_RELLEKKA_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2725	3791	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	244	SABRE_TOOTHED_KYAT_RELLEKKA_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2696	3790	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	245	SABRE_TOOTHED_KYAT_RELLEKKA_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2702	3790	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	246	SABRE_TOOTHED_KYAT_RELLEKKA_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2741	3790	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	247	SABRE_TOOTHED_KYAT_RELLEKKA_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2734	3780	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	248	SABRE_TOOTHED_KYAT_RELLEKKA_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2389	3598	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	250	DARK_KEBBIT_PISCATORIS_FALCONRY_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2368	3594	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	251	DARK_KEBBIT_PISCATORIS_FALCONRY_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2388	3590	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	252	DARK_KEBBIT_PISCATORIS_FALCONRY_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2368	3589	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	253	DARK_KEBBIT_PISCATORIS_FALCONRY_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2380	3581	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	254	DARK_KEBBIT_PISCATORIS_FALCONRY_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2365	3579	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	255	DARK_KEBBIT_PISCATORIS_FALCONRY_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2374	3575	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	256	DARK_KEBBIT_PISCATORIS_FALCONRY_AREA_7	worldpoint
+hunter-rumours	77db4f6292	1613	2995	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	258	PYRE_FOX_AVIUM_SAVANNAH_1	worldpoint
+hunter-rumours	77db4f6292	1617	2997	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	259	PYRE_FOX_AVIUM_SAVANNAH_2	worldpoint
+hunter-rumours	77db4f6292	1621	2994	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	260	PYRE_FOX_AVIUM_SAVANNAH_3	worldpoint
+hunter-rumours	77db4f6292	1616	3003	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	261	PYRE_FOX_AVIUM_SAVANNAH_4	worldpoint
+hunter-rumours	77db4f6292	1613	3001	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	262	PYRE_FOX_AVIUM_SAVANNAH_5	worldpoint
+hunter-rumours	77db4f6292	2464	3251	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	264	RED_SALAMANDER_OURANIA_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2468	3242	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	265	RED_SALAMANDER_OURANIA_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2472	3239	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	266	RED_SALAMANDER_OURANIA_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2474	3237	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	267	RED_SALAMANDER_OURANIA_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2476	3236	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	268	RED_SALAMANDER_OURANIA_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2449	3226	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	269	RED_SALAMANDER_OURANIA_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2448	3225	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	270	RED_SALAMANDER_OURANIA_HUNTER_AREA_7	worldpoint
+hunter-rumours	77db4f6292	2449	3224	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	271	RED_SALAMANDER_OURANIA_HUNTER_AREA_8	worldpoint
+hunter-rumours	77db4f6292	2453	3221	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	272	RED_SALAMANDER_OURANIA_HUNTER_AREA_9	worldpoint
+hunter-rumours	77db4f6292	2572	2195	0	SNAPPED	2571 2197 0	2	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	275	WYRMSCRAIG_GOAT_WYRMSCRAIG_1	worldpoint
+hunter-rumours	77db4f6292	2563	2193	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	276	WYRMSCRAIG_GOAT_WYRMSCRAIG_2	worldpoint
+hunter-rumours	77db4f6292	2567	2197	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	277	WYRMSCRAIG_GOAT_WYRMSCRAIG_3	worldpoint
+hunter-rumours	77db4f6292	2575	2200	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	278	WYRMSCRAIG_GOAT_WYRMSCRAIG_4	worldpoint
+hunter-rumours	77db4f6292	2580	2201	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	279	WYRMSCRAIG_GOAT_WYRMSCRAIG_5	worldpoint
+hunter-rumours	77db4f6292	2583	2195	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	280	WYRMSCRAIG_GOAT_WYRMSCRAIG_6	worldpoint
+hunter-rumours	77db4f6292	2587	2200	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	281	WYRMSCRAIG_GOAT_WYRMSCRAIG_7	worldpoint
+hunter-rumours	77db4f6292	2564	2186	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	282	WYRMSCRAIG_GOAT_WYRMSCRAIG_8	worldpoint
+hunter-rumours	77db4f6292	2570	2189	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	283	WYRMSCRAIG_GOAT_WYRMSCRAIG_9	worldpoint
+hunter-rumours	77db4f6292	2578	2192	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	284	WYRMSCRAIG_GOAT_WYRMSCRAIG_10	worldpoint
+hunter-rumours	77db4f6292	2266	3411	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	286	RED_CHINCHOMPA_GWENITH_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2268	3409	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	287	RED_CHINCHOMPA_GWENITH_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2269	3413	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	288	RED_CHINCHOMPA_GWENITH_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2271	3411	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	289	RED_CHINCHOMPA_GWENITH_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2273	3404	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	290	RED_CHINCHOMPA_GWENITH_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2275	3407	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	291	RED_CHINCHOMPA_GWENITH_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2276	3401	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	292	RED_CHINCHOMPA_GWENITH_HUNTER_AREA_7	worldpoint
+hunter-rumours	77db4f6292	2277	3404	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	293	RED_CHINCHOMPA_GWENITH_HUNTER_AREA_8	worldpoint
+hunter-rumours	77db4f6292	2279	3405	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	294	RED_CHINCHOMPA_GWENITH_HUNTER_AREA_9	worldpoint
+hunter-rumours	77db4f6292	2557	2936	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	295	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2553	2935	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	296	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2557	2932	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	297	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_3	worldpoint
+hunter-rumours	77db4f6292	2559	2918	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	298	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_4	worldpoint
+hunter-rumours	77db4f6292	2556	2914	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	299	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_5	worldpoint
+hunter-rumours	77db4f6292	2559	2911	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	300	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_6	worldpoint
+hunter-rumours	77db4f6292	2497	2909	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	301	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_7	worldpoint
+hunter-rumours	77db4f6292	2501	2906	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	302	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_8	worldpoint
+hunter-rumours	77db4f6292	2497	2901	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	303	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_9	worldpoint
+hunter-rumours	77db4f6292	2507	2885	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	304	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_10	worldpoint
+hunter-rumours	77db4f6292	2503	2881	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	305	RED_CHINCHOMPA_FELDIP_HUNTER_AREA_11	worldpoint
+hunter-rumours	77db4f6292	3255	2378	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	306	RED_CHINCHOMPA_THE_GREAT_CONCH_1	worldpoint
+hunter-rumours	77db4f6292	3258	2379	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	307	RED_CHINCHOMPA_THE_GREAT_CONCH_2	worldpoint
+hunter-rumours	77db4f6292	3261	2379	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	308	RED_CHINCHOMPA_THE_GREAT_CONCH_3	worldpoint
+hunter-rumours	77db4f6292	3256	2376	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	309	RED_CHINCHOMPA_THE_GREAT_CONCH_4	worldpoint
+hunter-rumours	77db4f6292	3259	2375	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	310	RED_CHINCHOMPA_THE_GREAT_CONCH_5	worldpoint
+hunter-rumours	77db4f6292	3261	2376	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	311	RED_CHINCHOMPA_THE_GREAT_CONCH_6	worldpoint
+hunter-rumours	77db4f6292	3256	2373	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	312	RED_CHINCHOMPA_THE_GREAT_CONCH_7	worldpoint
+hunter-rumours	77db4f6292	3260	2373	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	313	RED_CHINCHOMPA_THE_GREAT_CONCH_8	worldpoint
+hunter-rumours	77db4f6292	1316	3168	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	343	RED_CHINCHOMPA_2_TLATI_RAINFOREST_1	worldpoint
+hunter-rumours	77db4f6292	1319	3167	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	344	RED_CHINCHOMPA_2_TLATI_RAINFOREST_2	worldpoint
+hunter-rumours	77db4f6292	1318	3168	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	345	RED_CHINCHOMPA_2_TLATI_RAINFOREST_3	worldpoint
+hunter-rumours	77db4f6292	1317	3166	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	346	RED_CHINCHOMPA_2_TLATI_RAINFOREST_4	worldpoint
+hunter-rumours	77db4f6292	1318	3170	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	347	RED_CHINCHOMPA_2_TLATI_RAINFOREST_5	worldpoint
+hunter-rumours	77db4f6292	1316	3170	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	348	RED_CHINCHOMPA_2_TLATI_RAINFOREST_6	worldpoint
+hunter-rumours	77db4f6292	1887	3431	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	349	RED_CHINCHOMPA_2_CHINCHOMPA_ISLAND_1	worldpoint
+hunter-rumours	77db4f6292	1885	3429	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	350	RED_CHINCHOMPA_2_CHINCHOMPA_ISLAND_2	worldpoint
+hunter-rumours	77db4f6292	1883	3431	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	351	RED_CHINCHOMPA_2_CHINCHOMPA_ISLAND_3	worldpoint
+hunter-rumours	77db4f6292	1882	3434	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	352	RED_CHINCHOMPA_2_CHINCHOMPA_ISLAND_4	worldpoint
+hunter-rumours	77db4f6292	1885	3434	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	353	RED_CHINCHOMPA_2_CHINCHOMPA_ISLAND_5	worldpoint
+hunter-rumours	77db4f6292	1555	9416	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	355	MOONLIGHT_ANTELOPE_HUNTERS_GUILD_1	worldpoint
+hunter-rumours	77db4f6292	1562	9417	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	356	MOONLIGHT_ANTELOPE_HUNTERS_GUILD_2	worldpoint
+hunter-rumours	77db4f6292	1557	9422	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	357	MOONLIGHT_ANTELOPE_HUNTERS_GUILD_3	worldpoint
+hunter-rumours	77db4f6292	1561	9421	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	358	MOONLIGHT_ANTELOPE_HUNTERS_GUILD_4	worldpoint
+hunter-rumours	77db4f6292	3710	3883	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	360	HERBIBOAR_MUSHROOM_FOREST_FOSSIL_ISLAND_1	worldpoint
+hunter-rumours	77db4f6292	3697	3876	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	361	HERBIBOAR_MUSHROOM_FOREST_FOSSIL_ISLAND_2	worldpoint
+hunter-rumours	77db4f6292	3683	3870	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	362	HERBIBOAR_MUSHROOM_FOREST_FOSSIL_ISLAND_3	worldpoint
+hunter-rumours	77db4f6292	3681	3865	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	363	HERBIBOAR_MUSHROOM_FOREST_FOSSIL_ISLAND_4	worldpoint
+hunter-rumours	77db4f6292	3753	3851	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	364	HERBIBOAR_MUSHROOM_FOREST_FOSSIL_ISLAND_5	worldpoint
+hunter-rumours	77db4f6292	3717	3840	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	365	HERBIBOAR_MUSHROOM_FOREST_FOSSIL_ISLAND_6	worldpoint
+hunter-rumours	77db4f6292	3705	3827	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	366	HERBIBOAR_MUSHROOM_FOREST_FOSSIL_ISLAND_7	worldpoint
+hunter-rumours	77db4f6292	3704	3808	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	367	HERBIBOAR_MUSHROOM_FOREST_FOSSIL_ISLAND_8	worldpoint
+hunter-rumours	77db4f6292	3696	3796	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	368	HERBIBOAR_MUSHROOM_FOREST_FOSSIL_ISLAND_9	worldpoint
+hunter-rumours	77db4f6292	1471	3087	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	370	TECU_SALAMANDER_RALOS_RISE_1	worldpoint
+hunter-rumours	77db4f6292	1472	3096	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	371	TECU_SALAMANDER_RALOS_RISE_2	worldpoint
+hunter-rumours	77db4f6292	1473	3086	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	372	TECU_SALAMANDER_RALOS_RISE_3	worldpoint
+hunter-rumours	77db4f6292	1475	3101	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	373	TECU_SALAMANDER_RALOS_RISE_4	worldpoint
+hunter-rumours	77db4f6292	1477	3099	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	374	TECU_SALAMANDER_RALOS_RISE_5	worldpoint
+hunter-rumours	77db4f6292	1562	9441	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	376	MOONLIGHT_MOTH_HUNTER_GUILD_1	worldpoint
+hunter-rumours	77db4f6292	1573	9441	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	377	MOONLIGHT_MOTH_HUNTER_GUILD_2	worldpoint
+hunter-rumours	77db4f6292	1570	9444	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	378	MOONLIGHT_MOTH_HUNTER_GUILD_3	worldpoint
+hunter-rumours	77db4f6292	1573	9446	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	379	MOONLIGHT_MOTH_HUNTER_GUILD_4	worldpoint
+hunter-rumours	77db4f6292	1554	9443	0	SNAPPED	1552 9441 0	2	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	380	MOONLIGHT_MOTH_HUNTER_GUILD_5	worldpoint
+hunter-rumours	77db4f6292	1568	9439	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	381	MOONLIGHT_MOTH_HUNTER_GUILD_6	worldpoint
+hunter-rumours	77db4f6292	1557	9427	0	SNAPPED	1558 9427 0	1	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	382	MOONLIGHT_MOTH_HUNTER_GUILD_7	worldpoint
+hunter-rumours	77db4f6292	1565	9432	0	SNAPPED	1563 9431 0	2	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	383	MOONLIGHT_MOTH_HUNTER_GUILD_8	worldpoint
+hunter-rumours	77db4f6292	1554	9433	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	384	MOONLIGHT_MOTH_NEYPOTZLI_1	worldpoint
+hunter-rumours	77db4f6292	1349	9574	0	UNREACHABLE			src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	385	MOONLIGHT_MOTH_NEYPOTZLI_2	worldpoint
+hunter-rumours	77db4f6292	1481	9690	0	UNREACHABLE			src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	386	MOONLIGHT_MOTH_NEYPOTZLI_3	worldpoint
+hunter-rumours	77db4f6292	1507	9677	0	UNREACHABLE			src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	387	MOONLIGHT_MOTH_NEYPOTZLI_4	worldpoint
+hunter-rumours	77db4f6292	1735	3008	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	389	SUNLIGHT_ANTELOPE_AVIUM_SAVANNAH_1	worldpoint
+hunter-rumours	77db4f6292	1738	3003	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	390	SUNLIGHT_ANTELOPE_AVIUM_SAVANNAH_2	worldpoint
+hunter-rumours	77db4f6292	1744	3006	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	391	SUNLIGHT_ANTELOPE_AVIUM_SAVANNAH_3	worldpoint
+hunter-rumours	77db4f6292	1746	3011	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	392	SUNLIGHT_ANTELOPE_AVIUM_SAVANNAH_4	worldpoint
+hunter-rumours	77db4f6292	1749	3016	0	SNAPPED	1748 3016 0	1	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	393	SUNLIGHT_ANTELOPE_AVIUM_SAVANNAH_5	worldpoint
+hunter-rumours	77db4f6292	1750	3001	0	SNAPPED	1750 3002 0	1	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	394	SUNLIGHT_ANTELOPE_AVIUM_SAVANNAH_6	worldpoint
+hunter-rumours	77db4f6292	1754	3006	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	395	SUNLIGHT_ANTELOPE_AVIUM_SAVANNAH_7	worldpoint
+hunter-rumours	77db4f6292	1755	3013	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	396	SUNLIGHT_ANTELOPE_AVIUM_SAVANNAH_8	worldpoint
+hunter-rumours	77db4f6292	2390	3588	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	398	DASHING_KEBBIT_PISCATORIS_FALCONRY_AREA_1	worldpoint
+hunter-rumours	77db4f6292	2375	3578	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	399	DASHING_KEBBIT_PISCATORIS_FALCONRY_AREA_2	worldpoint
+hunter-rumours	77db4f6292	2367	3576	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	400	DASHING_KEBBIT_PISCATORIS_FALCONRY_AREA_3	worldpoint
+hunter-rumours	77db4f6292	1550	3016	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	402	SUNLIGHT_MOTH_AVIUM_SAVANNAH_1	worldpoint
+hunter-rumours	77db4f6292	1551	3013	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	403	SUNLIGHT_MOTH_AVIUM_SAVANNAH_2	worldpoint
+hunter-rumours	77db4f6292	1553	3016	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	404	SUNLIGHT_MOTH_AVIUM_SAVANNAH_3	worldpoint
+hunter-rumours	77db4f6292	1555	3012	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	405	SUNLIGHT_MOTH_AVIUM_SAVANNAH_4	worldpoint
+hunter-rumours	77db4f6292	1556	3016	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	406	SUNLIGHT_MOTH_AVIUM_SAVANNAH_5	worldpoint
+hunter-rumours	77db4f6292	1558	3015	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	407	SUNLIGHT_MOTH_AVIUM_SAVANNAH_6	worldpoint
+hunter-rumours	77db4f6292	1559	3015	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	408	SUNLIGHT_MOTH_AVIUM_SAVANNAH_7	worldpoint
+hunter-rumours	77db4f6292	1735	3012	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	409	SUNLIGHT_MOTH_AVIUM_SAVANNAH_8	worldpoint
+hunter-rumours	77db4f6292	1565	3016	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	410	SUNLIGHT_MOTH_AVIUM_SAVANNAH_9	worldpoint
+hunter-rumours	77db4f6292	1568	3011	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	411	SUNLIGHT_MOTH_AVIUM_SAVANNAH_10	worldpoint
+hunter-rumours	77db4f6292	1568	3020	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	412	SUNLIGHT_MOTH_AVIUM_SAVANNAH_11	worldpoint
+hunter-rumours	77db4f6292	1571	3016	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	413	SUNLIGHT_MOTH_AVIUM_SAVANNAH_12	worldpoint
+hunter-rumours	77db4f6292	1573	3024	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	414	SUNLIGHT_MOTH_AVIUM_SAVANNAH_13	worldpoint
+hunter-rumours	77db4f6292	1575	3021	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	415	SUNLIGHT_MOTH_AVIUM_SAVANNAH_14	worldpoint
+hunter-rumours	77db4f6292	1576	3017	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	416	SUNLIGHT_MOTH_AVIUM_SAVANNAH_15	worldpoint
+hunter-rumours	77db4f6292	1576	3023	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	417	SUNLIGHT_MOTH_AVIUM_SAVANNAH_16	worldpoint
+hunter-rumours	77db4f6292	1577	3024	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	418	SUNLIGHT_MOTH_AVIUM_SAVANNAH_17	worldpoint
+hunter-rumours	77db4f6292	1578	3021	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	419	SUNLIGHT_MOTH_AVIUM_SAVANNAH_18	worldpoint
+hunter-rumours	77db4f6292	1582	3024	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	420	SUNLIGHT_MOTH_AVIUM_SAVANNAH_19	worldpoint
+hunter-rumours	77db4f6292	1582	3031	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	421	SUNLIGHT_MOTH_AVIUM_SAVANNAH_20	worldpoint
+hunter-rumours	77db4f6292	1583	3011	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	422	SUNLIGHT_MOTH_AVIUM_SAVANNAH_21	worldpoint
+hunter-rumours	77db4f6292	1584	3021	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	423	SUNLIGHT_MOTH_AVIUM_SAVANNAH_22	worldpoint
+hunter-rumours	77db4f6292	1585	3009	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	424	SUNLIGHT_MOTH_AVIUM_SAVANNAH_23	worldpoint
+hunter-rumours	77db4f6292	1585	3026	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	425	SUNLIGHT_MOTH_AVIUM_SAVANNAH_24	worldpoint
+hunter-rumours	77db4f6292	1586	3013	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	426	SUNLIGHT_MOTH_AVIUM_SAVANNAH_25	worldpoint
+hunter-rumours	77db4f6292	1586	3020	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	427	SUNLIGHT_MOTH_AVIUM_SAVANNAH_26	worldpoint
+hunter-rumours	77db4f6292	1588	3024	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	428	SUNLIGHT_MOTH_AVIUM_SAVANNAH_27	worldpoint
+hunter-rumours	77db4f6292	1588	3027	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	429	SUNLIGHT_MOTH_AVIUM_SAVANNAH_28	worldpoint
+hunter-rumours	77db4f6292	1589	3010	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	430	SUNLIGHT_MOTH_AVIUM_SAVANNAH_29	worldpoint
+hunter-rumours	77db4f6292	1590	3036	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	431	SUNLIGHT_MOTH_AVIUM_SAVANNAH_30	worldpoint
+hunter-rumours	77db4f6292	1592	3012	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	432	SUNLIGHT_MOTH_AVIUM_SAVANNAH_31	worldpoint
+hunter-rumours	77db4f6292	1596	3020	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	433	SUNLIGHT_MOTH_AVIUM_SAVANNAH_32	worldpoint
+hunter-rumours	77db4f6292	1598	3016	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	434	SUNLIGHT_MOTH_AVIUM_SAVANNAH_33	worldpoint
+hunter-rumours	77db4f6292	1598	3029	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	435	SUNLIGHT_MOTH_AVIUM_SAVANNAH_34	worldpoint
+hunter-rumours	77db4f6292	1551	3089	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	436	SUNLIGHT_MOTH_AVIUM_SAVANNAH_35	worldpoint
+hunter-rumours	77db4f6292	1551	3094	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	437	SUNLIGHT_MOTH_AVIUM_SAVANNAH_36	worldpoint
+hunter-rumours	77db4f6292	1553	3091	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	438	SUNLIGHT_MOTH_AVIUM_SAVANNAH_37	worldpoint
+hunter-rumours	77db4f6292	1555	3085	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	439	SUNLIGHT_MOTH_AVIUM_SAVANNAH_38	worldpoint
+hunter-rumours	77db4f6292	1554	3095	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	440	SUNLIGHT_MOTH_AVIUM_SAVANNAH_39	worldpoint
+hunter-rumours	77db4f6292	1556	3091	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	441	SUNLIGHT_MOTH_AVIUM_SAVANNAH_40	worldpoint
+hunter-rumours	77db4f6292	1557	3085	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	442	SUNLIGHT_MOTH_AVIUM_SAVANNAH_41	worldpoint
+hunter-rumours	77db4f6292	1556	3088	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	443	SUNLIGHT_MOTH_AVIUM_SAVANNAH_42	worldpoint
+hunter-rumours	77db4f6292	1557	3094	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	444	SUNLIGHT_MOTH_AVIUM_SAVANNAH_43	worldpoint
+hunter-rumours	77db4f6292	1560	3086	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	445	SUNLIGHT_MOTH_AVIUM_SAVANNAH_44	worldpoint
+hunter-rumours	77db4f6292	1561	3092	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	446	SUNLIGHT_MOTH_AVIUM_SAVANNAH_45	worldpoint
+hunter-rumours	77db4f6292	1560	3094	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	447	SUNLIGHT_MOTH_AVIUM_SAVANNAH_46	worldpoint
+hunter-rumours	77db4f6292	1562	3088	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	448	SUNLIGHT_MOTH_AVIUM_SAVANNAH_47	worldpoint
+hunter-rumours	77db4f6292	1562	3093	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	449	SUNLIGHT_MOTH_AVIUM_SAVANNAH_48	worldpoint
+hunter-rumours	77db4f6292	1564	3087	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	450	SUNLIGHT_MOTH_AVIUM_SAVANNAH_49	worldpoint
+hunter-rumours	77db4f6292	1568	2995	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	451	SUNLIGHT_MOTH_AVIUM_SAVANNAH_50	worldpoint
+hunter-rumours	77db4f6292	1570	2987	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	452	SUNLIGHT_MOTH_AVIUM_SAVANNAH_51	worldpoint
+hunter-rumours	77db4f6292	1570	2998	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	453	SUNLIGHT_MOTH_AVIUM_SAVANNAH_52	worldpoint
+hunter-rumours	77db4f6292	1572	2995	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	454	SUNLIGHT_MOTH_AVIUM_SAVANNAH_53	worldpoint
+hunter-rumours	77db4f6292	1572	3003	0	SNAPPED	1572 3004 0	1	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	455	SUNLIGHT_MOTH_AVIUM_SAVANNAH_54	worldpoint
+hunter-rumours	77db4f6292	1575	3000	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	456	SUNLIGHT_MOTH_AVIUM_SAVANNAH_55	worldpoint
+hunter-rumours	77db4f6292	1578	2986	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	457	SUNLIGHT_MOTH_AVIUM_SAVANNAH_56	worldpoint
+hunter-rumours	77db4f6292	1579	2991	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	458	SUNLIGHT_MOTH_AVIUM_SAVANNAH_57	worldpoint
+hunter-rumours	77db4f6292	1580	2995	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	459	SUNLIGHT_MOTH_AVIUM_SAVANNAH_58	worldpoint
+hunter-rumours	77db4f6292	1582	3002	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	460	SUNLIGHT_MOTH_AVIUM_SAVANNAH_59	worldpoint
+hunter-rumours	77db4f6292	1584	2991	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	461	SUNLIGHT_MOTH_AVIUM_SAVANNAH_60	worldpoint
+hunter-rumours	77db4f6292	1584	2999	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	462	SUNLIGHT_MOTH_AVIUM_SAVANNAH_61	worldpoint
+hunter-rumours	77db4f6292	1588	2994	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	463	SUNLIGHT_MOTH_AVIUM_SAVANNAH_62	worldpoint
+hunter-rumours	77db4f6292	1588	3008	0	SNAPPED	1587 3008 0	1	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	464	SUNLIGHT_MOTH_AVIUM_SAVANNAH_63	worldpoint
+hunter-rumours	77db4f6292	1590	2998	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	465	SUNLIGHT_MOTH_AVIUM_SAVANNAH_64	worldpoint
+hunter-rumours	77db4f6292	1591	2988	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	466	SUNLIGHT_MOTH_AVIUM_SAVANNAH_65	worldpoint
+hunter-rumours	77db4f6292	1592	2983	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	467	SUNLIGHT_MOTH_AVIUM_SAVANNAH_66	worldpoint
+hunter-rumours	77db4f6292	1596	2985	0	REACHED		0	src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	468	SUNLIGHT_MOTH_AVIUM_SAVANNAH_67	worldpoint
+hunter-rumours	77db4f6292	1434	9632	1	UNREACHABLE			src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	470	SUNLIGHT_MOTH_AVIUM_NEYPOTZLI_1	worldpoint
+hunter-rumours	77db4f6292	1437	9636	1	UNREACHABLE			src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	471	SUNLIGHT_MOTH_AVIUM_NEYPOTZLI_2	worldpoint
+hunter-rumours	77db4f6292	1441	9626	1	UNREACHABLE			src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	472	SUNLIGHT_MOTH_AVIUM_NEYPOTZLI_3	worldpoint
+hunter-rumours	77db4f6292	1444	9633	1	UNREACHABLE			src/main/java/com/geel/hunterrumours/enums/RumourLocation.java	473	SUNLIGHT_MOTH_AVIUM_NEYPOTZLI_4	worldpoint
+mahogany-homes	7ec419eed2	2621	3292	0	REACHED		0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	40	JESS	worldpoint
+mahogany-homes	7ec419eed2	2659	3322	0	REACHED		0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	42	NOELLA	worldpoint
+mahogany-homes	7ec419eed2	2613	3316	0	SNAPPED	2612 3316 0	1	src/main/java/thestonedturtle/mahoganyhomes/Home.java	44	ROSS	worldpoint
+mahogany-homes	7ec419eed2	3038	3364	0	SNAPPED	3038 3363 0	1	src/main/java/thestonedturtle/mahoganyhomes/Home.java	48	LARRY	worldpoint
+mahogany-homes	7ec419eed2	3038	3344	0	REACHED		0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	50	NORMAN	worldpoint
+mahogany-homes	7ec419eed2	3047	3345	0	SNAPPED	3047 3346 0	1	src/main/java/thestonedturtle/mahoganyhomes/Home.java	52	TAU	worldpoint
+mahogany-homes	7ec419eed2	1750	3534	0	REACHED		0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	56	BARBARA	worldpoint
+mahogany-homes	7ec419eed2	1785	3592	0	SNAPPED	1785 3593 0	1	src/main/java/thestonedturtle/mahoganyhomes/Home.java	58	LEELA	worldpoint
+mahogany-homes	7ec419eed2	1766	3621	0	REACHED		0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	60	MARIAH	worldpoint
+mahogany-homes	7ec419eed2	3238	3486	0	SNAPPED	3239 3486 0	1	src/main/java/thestonedturtle/mahoganyhomes/Home.java	64	BOB	worldpoint
+mahogany-homes	7ec419eed2	3239	3450	0	REACHED		0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	66	JEFF	worldpoint
+mahogany-homes	7ec419eed2	3235	3384	0	REACHED		0	src/main/java/thestonedturtle/mahoganyhomes/Home.java	68	SARAH	worldpoint
+osrs-map-companion	3ed0a39525	3051	3192	0	SNAPPED	3050 3192 0	1	docs/review-evidence/sailing-voyage-2026-11-01/VoyageShot.java	76	advance	worldpoint
+osrs-map-companion	3ed0a39525	3100	3200	0	SNAPPED	3101 3199 0	1	docs/review-evidence/sailing-voyage-2026-11-01/VoyageShot.java	88	advance	worldpoint
+osrs-map-companion	3ed0a39525	2811	3462	0	REACHED		0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	382	observe	worldpoint
+osrs-map-companion	3ed0a39525	3053	3309	0	REACHED		0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	382	observe	worldpoint
+osrs-map-companion	3ed0a39525	3221	3219	0	REACHED		0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	389	route	worldpoint
+osrs-map-companion	3ed0a39525	3092	3243	0	REACHED		0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	399	route	worldpoint
+osrs-map-companion	3ed0a39525	2272	4049	0	REACHED		0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	439	set	worldpoint
+osrs-map-companion	3ed0a39525	3208	3220	2	REACHED		0	docs/review-evidence/sidebar-polish-2026-10-29/SidebarPolishShot.java	794		worldpoint
+osrs-map-companion	3ed0a39525	3222	3218	0	REACHED		0	src/harness/java/com/pbolduc/mapcompanion/HarnessGame.java	150		worldpoint
+turael-skipping	2a389f044b	3442	3542	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	39	of	worldpoint
+turael-skipping	2a389f044b	3351	3490	0	SNAPPED	3351 3491 0	1	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	50	of	worldpoint
+turael-skipping	2a389f044b	2700	3330	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	61	of	worldpoint
+turael-skipping	2a389f044b	3630	3530	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	72	of	worldpoint
+turael-skipping	2a389f044b	3206	3217	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	83	of	worldpoint
+turael-skipping	2a389f044b	2786	5318	0	NO_MAP_DATA			src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	84	of	worldpoint
+turael-skipping	2a389f044b	2715	5235	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	92	SlayerTask	worldpoint
+turael-skipping	2a389f044b	2789	3617	0	SNAPPED	2788 3616 0	1	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	95	of	worldpoint
+turael-skipping	2a389f044b	2795	9997	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	96	of	worldpoint
+turael-skipping	2a389f044b	2730	5234	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	120	SlayerTask	worldpoint
+turael-skipping	2a389f044b	3419	3571	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	144	of	worldpoint
+turael-skipping	2a389f044b	3347	2783	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	155	of	worldpoint
+turael-skipping	2a389f044b	2819	3490	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	166	of	worldpoint
+turael-skipping	2a389f044b	2863	9878	0	SNAPPED	2863 9879 0	1	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	167	of	worldpoint
+turael-skipping	2a389f044b	1639	3673	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	178	of	worldpoint
+turael-skipping	2a389f044b	1693	10063	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	179	of	worldpoint
+turael-skipping	2a389f044b	3007	3475	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	194	of	worldpoint
+turael-skipping	2a389f044b	3326	3122	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	205	of	worldpoint
+turael-skipping	2a389f044b	3372	9528	0	BLOCKED_TILE			src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	206	of	worldpoint
+turael-skipping	2a389f044b	3324	9502	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	207	of	worldpoint
+turael-skipping	2a389f044b	3309	9526	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	219	SlayerTask	worldpoint
+turael-skipping	2a389f044b	3413	3035	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	222	of	worldpoint
+turael-skipping	2a389f044b	3084	3417	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	233	of	worldpoint
+turael-skipping	2a389f044b	1875	5218	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	234	of	worldpoint
+turael-skipping	2a389f044b	2713	2794	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	245	of	worldpoint
+turael-skipping	2a389f044b	2715	2788	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	254	SlayerTask	worldpoint
+turael-skipping	2a389f044b	3240	3458	0	SNAPPED	3240 3459 0	1	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	257	of	worldpoint
+turael-skipping	2a389f044b	3237	9866	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	258	of	worldpoint
+turael-skipping	2a389f044b	3061	3376	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	269	of	worldpoint
+turael-skipping	2a389f044b	3049	9771	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	270	of	worldpoint
+turael-skipping	2a389f044b	3352	3417	0	SNAPPED	3352 3416 0	1	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	286	of	worldpoint
+turael-skipping	2a389f044b	3168	3244	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	297	of	worldpoint
+turael-skipping	2a389f044b	2847	3498	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	308	of	worldpoint
+turael-skipping	2a389f044b	3145	3301	0	REACHED		0	src/main/java/com/brastasauce/turaelskipping/SlayerTaskRegistry.java	351	of	worldpoint
+ultimate-farming	ae31dc92c5	1486	3232	0	REACHED		0	src/main/java/com/yonwi/farming/RouteLine.java	27		worldpoint
+ultimate-farming	ae31dc92c5	2515	3159	0	REACHED		0	src/main/java/com/yonwi/farming/RouteLine.java	29		worldpoint
+ultimate-farming	ae31dc92c5	2798	3414	0	REACHED		0	src/main/java/com/yonwi/farming/RouteLine.java	31		worldpoint
+ultimate-farming	ae31dc92c5	2826	3694	0	SNAPPED	2826 3693 0	1	src/main/java/com/yonwi/farming/TargetData.java	44	put	worldpoint
+ultimate-farming	ae31dc92c5	2848	3934	0	SNAPPED	2847 3934 0	1	src/main/java/com/yonwi/farming/TargetData.java	45	put	worldpoint
+ultimate-farming	ae31dc92c5	3789	2837	0	SNAPPED	3788 2837 0	1	src/main/java/com/yonwi/farming/TargetData.java	46	put	worldpoint
+ultimate-farming	ae31dc92c5	2670	3374	0	SNAPPED	2669 3374 0	1	src/main/java/com/yonwi/farming/TargetData.java	47	put	worldpoint
+ultimate-farming	ae31dc92c5	1738	3550	0	SNAPPED	1737 3550 0	1	src/main/java/com/yonwi/farming/TargetData.java	48	put	worldpoint
+ultimate-farming	ae31dc92c5	3605	3529	0	SNAPPED	3604 3529 0	1	src/main/java/com/yonwi/farming/TargetData.java	49	put	worldpoint
+ultimate-farming	ae31dc92c5	3058	3311	0	SNAPPED	3058 3310 0	1	src/main/java/com/yonwi/farming/TargetData.java	50	put	worldpoint
+ultimate-farming	ae31dc92c5	1582	3094	0	SNAPPED	1582 3093 0	1	src/main/java/com/yonwi/farming/TargetData.java	51	put	worldpoint
+ultimate-farming	ae31dc92c5	2813	3463	0	SNAPPED	2813 3462 0	1	src/main/java/com/yonwi/farming/TargetData.java	52	put	worldpoint
+ultimate-farming	ae31dc92c5	1238	3726	0	SNAPPED	1238 3725 0	1	src/main/java/com/yonwi/farming/TargetData.java	53	put	worldpoint
+ultimate-farming	ae31dc92c5	3193	3231	0	SNAPPED	3194 3229 0	2	src/main/java/com/yonwi/farming/TargetData.java	106	put	worldpoint
+ultimate-farming	ae31dc92c5	3004	3373	0	SNAPPED	3002 3371 0	2	src/main/java/com/yonwi/farming/TargetData.java	107	put	worldpoint
+ultimate-farming	ae31dc92c5	2936	3438	0	SNAPPED	2934 3440 0	2	src/main/java/com/yonwi/farming/TargetData.java	108	put	worldpoint
+ultimate-farming	ae31dc92c5	3229	3459	0	SNAPPED	3227 3457 0	2	src/main/java/com/yonwi/farming/TargetData.java	109	put	worldpoint
+ultimate-farming	ae31dc92c5	2436	3415	0	SNAPPED	2434 3417 0	2	src/main/java/com/yonwi/farming/TargetData.java	110	put	worldpoint
+ultimate-farming	ae31dc92c5	1232	3736	0	SNAPPED	1234 3734 0	2	src/main/java/com/yonwi/farming/TargetData.java	111	put	worldpoint
+ultimate-farming	ae31dc92c5	1367	3322	0	SNAPPED	1368 3322 0	1	src/main/java/com/yonwi/farming/TargetData.java	112	put	worldpoint
+ultimate-farming	ae31dc92c5	2476	3446	0	SNAPPED	2476 3447 0	1	src/main/java/com/yonwi/farming/TargetData.java	113	put	worldpoint
+ultimate-farming	ae31dc92c5	2490	3180	0	SNAPPED	2491 3180 0	1	src/main/java/com/yonwi/farming/TargetData.java	114	put	worldpoint
+ultimate-farming	ae31dc92c5	2765	3213	0	SNAPPED	2766 3213 0	1	src/main/java/com/yonwi/farming/TargetData.java	115	put	worldpoint
+ultimate-farming	ae31dc92c5	2860	3433	0	SNAPPED	2860 3432 0	1	src/main/java/com/yonwi/farming/TargetData.java	116	put	worldpoint
+ultimate-farming	ae31dc92c5	2347	3162	0	SNAPPED	2347 3163 0	1	src/main/java/com/yonwi/farming/TargetData.java	117	put	worldpoint
+ultimate-farming	ae31dc92c5	1242	3758	0	SNAPPED	1242 3757 0	1	src/main/java/com/yonwi/farming/TargetData.java	118	put	worldpoint
+ultimate-farming	ae31dc92c5	1350	3057	0	SNAPPED	1351 3057 0	1	src/main/java/com/yonwi/farming/TargetData.java	119	put	worldpoint
+ultimate-farming	ae31dc92c5	1687	2972	0	SNAPPED	1685 2970 0	2	src/main/java/com/yonwi/farming/TargetData.java	121	put	worldpoint
+ultimate-farming	ae31dc92c5	1228	3754	0	BLOCKED_TILE			src/main/java/com/yonwi/farming/TargetData.java	124	put	worldpoint
+ultimate-farming	ae31dc92c5	1244	3750	0	SNAPPED	1246 3748 0	2	src/main/java/com/yonwi/farming/TargetData.java	125	put	worldpoint
+ultimate-farming	ae31dc92c5	2471	2703	0	SNAPPED	2469 2705 0	2	src/main/java/com/yonwi/farming/TargetData.java	127	put	worldpoint
+ultimate-farming	ae31dc92c5	2795	3102	0	SNAPPED	2794 3102 0	1	src/main/java/com/yonwi/farming/TargetData.java	128	put	worldpoint
+ultimate-farming	ae31dc92c5	1366	3033	0	SNAPPED	1365 3033 0	1	src/main/java/com/yonwi/farming/TargetData.java	129	put	worldpoint
+ultimate-farming	ae31dc92c5	3129	2406	0	SNAPPED	3130 2406 0	1	src/main/java/com/yonwi/farming/TargetData.java	131	put	worldpoint
+watchdog	3360e0a603	0	0	0	NO_MAP_DATA			src/main/java/com/adamk33n3r/nodegraph/nodes/constants/Location.java	10	VarInput	worldpoint
+watchdog	3360e0a603	3223	3219	0	REACHED		0	src/main/java/com/adamk33n3r/runelite/watchdog/notifications/ShortestPath.java	26		worldpoint
+watchdog	3360e0a603	2897	3543	0	REACHED		0	src/main/java/com/adamk33n3r/runelite/watchdog/notifications/ShortestPath.java	27		worldpoint
+waypointer	0d80e1ae5e	3050	3192	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	18	PORT_SARIM	worldpoint
+waypointer	0d80e1ae5e	3069	2986	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	19	THE_PANDEMONIUM	worldpoint
+waypointer	0d80e1ae5e	1506	3402	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	20	LANDS_END	worldpoint
+waypointer	0d80e1ae5e	2960	3147	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	21	MUSA_POINT	worldpoint
+waypointer	0d80e1ae5e	1726	3452	0	SNAPPED	1726 3453 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	22	HOSIDIUS	worldpoint
+waypointer	0d80e1ae5e	2905	3226	0	SNAPPED	2904 3225 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	23	RIMMINGTON	worldpoint
+waypointer	0d80e1ae5e	2796	3412	0	SNAPPED	2796 3413 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	24	CATHERBY	worldpoint
+waypointer	0d80e1ae5e	1845	3687	0	SNAPPED	1844 3688 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	25	PORT_PISCARILLIUS	worldpoint
+waypointer	0d80e1ae5e	2757	3229	0	SNAPPED	2756 3228 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	26	BRIMHAVEN	worldpoint
+waypointer	0d80e1ae5e	2671	3265	0	SNAPPED	2670 3266 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	27	ARDOUGNE	worldpoint
+waypointer	0d80e1ae5e	2685	3161	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	28	PORT_KHAZARD	worldpoint
+waypointer	0d80e1ae5e	2746	3304	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	29	WITCHAVEN	worldpoint
+waypointer	0d80e1ae5e	2878	3335	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	30	ENTRANA	worldpoint
+waypointer	0d80e1ae5e	1774	3141	0	SNAPPED	1768 3142 0	6	src/main/java/com/waypointer/sailing/SailingDock.java	31	CIVITAS_ILLA_FORTIS	worldpoint
+waypointer	0d80e1ae5e	2579	2843	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	32	CORSAIR_COVE	worldpoint
+waypointer	0d80e1ae5e	2749	2951	0	SNAPPED	2748 2950 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	33	CAIRN_ISLE	worldpoint
+waypointer	0d80e1ae5e	1511	2975	0	SNAPPED	1508 2969 0	6	src/main/java/com/waypointer/sailing/SailingDock.java	34	SUNSET_COAST	worldpoint
+waypointer	0d80e1ae5e	3174	2367	0	SNAPPED	3174 2368 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	35	THE_SUMMER_SHORE	worldpoint
+waypointer	0d80e1ae5e	1452	2970	0	SNAPPED	1452 2969 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	36	ALDARIN	worldpoint
+waypointer	0d80e1ae5e	3143	2824	0	SNAPPED	3142 2823 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	37	RUINS_OF_UNKAH	worldpoint
+waypointer	0d80e1ae5e	2651	2678	0	SNAPPED	2651 2677 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	38	VOID_KNIGHTS_OUTPOST	worldpoint
+waypointer	0d80e1ae5e	1860	3306	0	SNAPPED	1856 3301 0	5	src/main/java/com/waypointer/sailing/SailingDock.java	39	PORT_ROBERTS	worldpoint
+waypointer	0d80e1ae5e	2752	2496	0	SNAPPED	2756 2492 0	4	src/main/java/com/waypointer/sailing/SailingDock.java	40	RED_ROCK	worldpoint
+waypointer	0d80e1ae5e	2630	3705	0	SNAPPED	2629 3704 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	41	RELLEKKA	worldpoint
+waypointer	0d80e1ae5e	2611	3840	0	SNAPPED	2610 3839 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	42	ETCETERIA	worldpoint
+waypointer	0d80e1ae5e	2144	3120	0	SNAPPED	2143 3121 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	43	PORT_TYRAS	worldpoint
+waypointer	0d80e1ae5e	1923	2758	0	SNAPPED	1922 2759 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	44	DEEPFIN_POINT	worldpoint
+waypointer	0d80e1ae5e	2412	3780	0	SNAPPED	2411 3781 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	45	JATIZSO	worldpoint
+waypointer	0d80e1ae5e	2308	3783	0	SNAPPED	2307 3782 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	46	NETIZNOT	worldpoint
+waypointer	0d80e1ae5e	2158	3324	0	SNAPPED	2158 3325 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	47	PRIFDDINAS	worldpoint
+waypointer	0d80e1ae5e	2303	3690	0	SNAPPED	2302 3689 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	48	PISCATORIS	worldpoint
+waypointer	0d80e1ae5e	2151	3880	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	49	LUNAR_ISLE	worldpoint
+waypointer	0d80e1ae5e	2282	2823	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	50	ISLE_OF_SOULS	worldpoint
+waypointer	0d80e1ae5e	2543	3765	0	SNAPPED	2542 3764 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	51	WATERBIRTH_ISLAND	worldpoint
+waypointer	0d80e1ae5e	2860	3972	0	SNAPPED	2860 3971 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	52	WEISS	worldpoint
+waypointer	0d80e1ae5e	3061	2639	0	SNAPPED	3060 2638 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	53	DOGNOSE_ISLAND	worldpoint
+waypointer	0d80e1ae5e	2971	2603	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	54	REMOTE_ISLAND	worldpoint
+waypointer	0d80e1ae5e	3354	2216	0	SNAPPED	3353 2215 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	55	THE_LITTLE_PEARL	worldpoint
+waypointer	0d80e1ae5e	2997	2288	0	SNAPPED	2996 2287 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	56	THE_ONYX_CREST	worldpoint
+waypointer	0d80e1ae5e	2850	2331	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	57	LAST_LIGHT	worldpoint
+waypointer	0d80e1ae5e	2660	2395	0	SNAPPED	2659 2395 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	58	CHARRED_ISLAND	worldpoint
+waypointer	0d80e1ae5e	1872	2985	0	SNAPPED	1873 2983 0	2	src/main/java/com/waypointer/sailing/SailingDock.java	59	VATRACHOS_ISLAND	worldpoint
+waypointer	0d80e1ae5e	2467	2721	0	SNAPPED	2469 2720 0	2	src/main/java/com/waypointer/sailing/SailingDock.java	60	ANGLERS_RETREAT	worldpoint
+waypointer	0d80e1ae5e	1958	3117	0	SNAPPED	1959 3115 0	2	src/main/java/com/waypointer/sailing/SailingDock.java	61	MINOTAURS_REST	worldpoint
+waypointer	0d80e1ae5e	2532	2531	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	62	ISLE_OF_BONES	worldpoint
+waypointer	0d80e1ae5e	2318	2774	0	SNAPPED	2319 2776 0	2	src/main/java/com/waypointer/sailing/SailingDock.java	63	TEAR_OF_THE_SOUL	worldpoint
+waypointer	0d80e1ae5e	2058	2606	0	SNAPPED	2060 2606 0	2	src/main/java/com/waypointer/sailing/SailingDock.java	64	WINTUMBER_ISLAND	worldpoint
+waypointer	0d80e1ae5e	1765	2659	0	SNAPPED	1764 2659 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	65	THE_CROWN_JEWEL	worldpoint
+waypointer	0d80e1ae5e	2344	2270	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	66	RAINBOWS_END	worldpoint
+waypointer	0d80e1ae5e	2189	2327	0	SNAPPED	2189 2325 0	2	src/main/java/com/waypointer/sailing/SailingDock.java	67	SUNBLEAK_ISLAND	worldpoint
+waypointer	0d80e1ae5e	1557	2771	0	SNAPPED	1556 2772 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	68	SHIMMERING_ATOLL	worldpoint
+waypointer	0d80e1ae5e	1202	2733	0	SNAPPED	1201 2733 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	69	LAGUNA_AURORAE	worldpoint
+waypointer	0d80e1ae5e	1892	3429	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	70	CHINCHOMPA_ISLAND	worldpoint
+waypointer	0d80e1ae5e	2097	3188	0	SNAPPED	2096 3187 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	71	LLEDRITH_ISLAND	worldpoint
+waypointer	0d80e1ae5e	2222	3466	0	SNAPPED	2221 3466 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	72	YNYSDAIL	worldpoint
+waypointer	0d80e1ae5e	2080	3690	0	SNAPPED	2080 3689 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	73	BUCCANEERS_HAVEN	worldpoint
+waypointer	0d80e1ae5e	2150	3530	0	SNAPPED	2149 3531 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	74	DRUMSTICK_ISLE	worldpoint
+waypointer	0d80e1ae5e	1954	4056	0	SNAPPED	1953 4056 0	1	src/main/java/com/waypointer/sailing/SailingDock.java	75	BRITTLE_ISLE	worldpoint
+waypointer	0d80e1ae5e	2927	4056	0	REACHED		0	src/main/java/com/waypointer/sailing/SailingDock.java	76	GRIMSTONE	worldpoint

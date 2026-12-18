@@ -1,0 +1,4 @@
+x	y	z	file	line	context	extractor	count
+0	0	0	src/main/java/com/adamk33n3r/nodegraph/nodes/constants/Location.java	10	VarInput	worldpoint	2
+3223	3219	0	src/main/java/com/adamk33n3r/runelite/watchdog/notifications/ShortestPath.java	26		worldpoint	2
+2897	3543	0	src/main/java/com/adamk33n3r/runelite/watchdog/notifications/ShortestPath.java	27		worldpoint	1

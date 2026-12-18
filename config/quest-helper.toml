@@ -1,0 +1,3 @@
+# Quest Helper has its own specialist extractor (the quest-helper dump and questTree/questEvidence
+# tooling, see quest-helper-audit/HANDOFF.md on cedric), which knows which points are real steps.
+skip = "covered by the quest-helper specialist audit"

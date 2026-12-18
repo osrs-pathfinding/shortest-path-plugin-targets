@@ -1,0 +1,3 @@
+# Watchdog routes to locations the user enters; its node-graph literals are 0,0,0 defaults that are
+# never sent.
+exclude = ["src/main/java/com/adamk33n3r/nodegraph/nodes/*"]
