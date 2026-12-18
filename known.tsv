@@ -7,9 +7,9 @@ configurable-slayer-task-overlay	1312	10239	0	BLOCKED_TILE	shortest-path	Mount K
 configurable-slayer-task-overlay	1357	9565	0	UNREACHABLE	test-account	test account: Neypotzli entrance 1440 9599 1 needs varbit 9819 (PMOON_QUEST) >6, which the maxed account doesn't set
 configurable-slayer-task-overlay	1393	9742	0	BLOCKED_TILE	plugin	empty on plane 0; walkable on plane 1
 configurable-slayer-task-overlay	1832	5401	0	NO_MAP_DATA	plugin	points into empty space, no map nearby
-configurable-slayer-task-overlay	1947	5093	0	BLOCKED_TILE	plugin	points into empty space, no map nearby
-configurable-slayer-task-overlay	1970	5026	0	UNREACHABLE	shortest-path	Stronghold of Security, Pit of Pestilence: the wiki's Catablepon pins are at 1966-1972 5024-5028, so the plugin is right; no transport leads into this level
-configurable-slayer-task-overlay	2006	4950	0	NO_MAP_DATA	plugin	empty on plane 0; walkable on plane 3
+configurable-slayer-task-overlay	1947	5093	0	BLOCKED_TILE	plugin	Flesh crawlers: likely coordinates from the wiki's Stronghold map (mapID 18), not game coordinates
+configurable-slayer-task-overlay	1970	5026	0	UNREACHABLE	plugin	Catablepon: coordinates copied from the wiki's Stronghold map (mapID 18), which aren't game coordinates; this spot is the Pinball random event. The real Pit of Pestilence is around 2123 5252
+configurable-slayer-task-overlay	2006	4950	0	NO_MAP_DATA	plugin	Ankous: likely coordinates from the wiki's Stronghold map (mapID 18), not game coordinates
 configurable-slayer-task-overlay	2150	5096	0	UNREACHABLE	test-account	Braindeath boat (boats.tsv:9) needs varplayer 600 (Rum Deal) >1; maxed account doesn't set it
 configurable-slayer-task-overlay	2262	9846	0	UNREACHABLE	shortest-path	walkable cave, no transport in or out
 configurable-slayer-task-overlay	2277	10002	0	UNREACHABLE	shortest-path	Kraken Cove: no entrance in transports (only a seasonal teleport to the surface)
