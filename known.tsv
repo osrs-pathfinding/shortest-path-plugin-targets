@@ -35,7 +35,7 @@ shortest-clue	1856	2415	0	BLOCKED_TILE	expected	Isle of Serpents is not a reacha
 shortest-clue	1910	4367	0	UNREACHABLE	shortest-path	walkable cave with a ladder at the clue spot; no transport in
 shortest-clue	1934	4427	0	BLOCKED_TILE	expected	Pyramid Plunder guardian mummy: inside the minigame, not routable (collision for these rooms sits on plane 3)
 shortest-clue	1944	4427	0	UNREACHABLE	expected	Pyramid Plunder 7th room: inside the minigame, not routable (collision for these rooms sits on plane 3)
-shortest-clue	2011	4712	0	NO_MAP_DATA	unclear	Iban's temple (Underground Pass): clue says plane 0, our collision is walkable on plane 1 here
+shortest-clue	2011	4712	0	NO_MAP_DATA	shortest-clue	Iban's temple clue: remap to plane 1 (2011 4712 1 routes from Lumbridge)
 shortest-clue	2222	3331	0	BLOCKED_TILE	shortest-clue	Tirannwn/Prifddinas clue: needs remapping to the off-world Prifddinas area
 shortest-clue	2410	4714	0	UNREACHABLE	shortest-path	large walkable cave, no transport in
 shortest-clue	2671	10396	0	UNREACHABLE	shortest-path	rooms 8 tiles from reached rooms behind red door marks: doors likely missing
