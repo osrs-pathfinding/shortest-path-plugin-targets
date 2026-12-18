@@ -1,0 +1,8 @@
+# Not a Hub plugin: RuneLite core as a coordinate source, at a release tag (runelite-parent-1.13.10;
+# update the commit in plugins.tsv to move on). The World Map plugin's icon lists are fixed places a
+# player would route to: dungeons, teleport landings, transport points, skilling spots, minigames.
+# Sailing moorings and salvaging spots are at sea, which the checker can't reach from land yet.
+extractors = ["worldpoint"]
+sparse = ["runelite-client/src/main/java/net/runelite/client/plugins/worldmap/*"]
+include = ["runelite-client/src/main/java/net/runelite/client/plugins/worldmap/*Location*.java"]
+exclude = ["*/MooringLocation.java", "*/SalvagingSpotLocation.java"]

@@ -1,0 +1,5 @@
+# The Locations tab routes to a named location's coordinates (location_coordinates.json).
+extractors = ["json"]
+
+[[json]]
+files = ["src/main/resources/data/location_coordinates.json"]

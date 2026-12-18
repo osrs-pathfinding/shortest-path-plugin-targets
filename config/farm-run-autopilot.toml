@@ -1,0 +1,2 @@
+# Routes to each patch's tile in the PatchPoints table, walking only.
+include = ["src/main/java/com/farmrunautopilot/data/PatchPoints.java"]

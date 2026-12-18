@@ -1,0 +1,9 @@
+x	y	z	file	line	context	group	extractor	count
+3081	3421	0	src/main/resources/routes/efficient-ironman.json	475	Stronghold of Security entrance		json	1
+3254	3448	0	src/main/resources/routes/efficient-ironman.json	615	Varrock Museum		json	2
+2542	3170	0	src/main/resources/routes/efficient-ironman.json	748	Tree Gnome Village		json	1
+2568	3334	0	src/main/resources/routes/efficient-ironman.json	881	East Ardougne		json	1
+2519	3495	0	src/main/resources/routes/efficient-ironman.json	1142	Baxtorian Falls		json	1
+2466	3496	0	src/main/resources/routes/efficient-ironman.json	2107	The Grand Tree		json	1
+3362	3445	0	src/main/resources/routes/efficient-ironman.json	3183	Digsite barge		json	1
+2465	3494	0	src/main/resources/routes/efficient-ironman.json	5459	The Grand Tree		json	1

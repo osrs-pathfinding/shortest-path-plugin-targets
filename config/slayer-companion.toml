@@ -1,0 +1,13 @@
+# "Take me there" routes to a location's route tile, or its entrance when it has none (locations.json).
+extractors = ["json"]
+
+[[json]]
+files = ["src/main/resources/com/slayercompanion/locations.json"]
+within = ["route"]
+labels = ["id"]
+
+[[json]]
+files = ["src/main/resources/com/slayercompanion/locations.json"]
+within = ["entrance"]
+skip_if_has = ["route"]
+labels = ["id"]

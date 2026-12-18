@@ -1,0 +1,31 @@
+x	y	z	file	line	context	group	extractor	count
+3243	3207	0	src/main/resources/step-metadata.json	3	Father Aereck		json	1
+3054	3245	0	src/main/resources/step-metadata.json	7	Veos (Port Sarim)		json	2
+3222	3218	0	src/main/resources/step-metadata.json	11	Hans (Lumbridge)		json	1
+3209	3220	1	src/main/resources/step-metadata.json	14	Duke Horacio		json	1
+3148	3177	0	src/main/resources/step-metadata.json	18	Father Urhney		json	1
+3104	9571	0	src/main/resources/step-metadata.json	21	Sedridor (Wizards' Tower)		json	1
+3086	3257	0	src/main/resources/step-metadata.json	24	Aggie		json	1
+3097	3268	0	src/main/resources/step-metadata.json	27	Morgan		json	1
+3083	3251	0	src/main/resources/step-metadata.json	30	Fortunato (Draynor)		json	1
+3090	3261	0	src/main/resources/step-metadata.json	33	A Porcine of Interest (Draynor)		json	1
+1824	3690	0	src/main/resources/step-metadata.json	36	Veos (Port Piscarilius)		json	1
+1494	3630	0	src/main/resources/step-metadata.json	40	Shayzien (Minecart)		json	1
+1497	3624	0	src/main/resources/step-metadata.json	43	Jennifer (Shayzien)		json	1
+3201	3433	0	src/main/resources/step-metadata.json	46	Zaff (Varrock)		json	1
+3204	3424	0	src/main/resources/step-metadata.json	49	Aris (Varrock)		json	1
+3222	3399	0	src/main/resources/step-metadata.json	53	Dr Harlow (Blue Moon Inn)		json	1
+3210	3423	0	src/main/resources/step-metadata.json	56	Romeo (Varrock)		json	1
+3204	3472	0	src/main/resources/step-metadata.json	60	Sir Prysin (Varrock Palace)		json	1
+3211	3493	0	src/main/resources/step-metadata.json	64	Reldo (Varrock Library)		json	1
+3222	3473	0	src/main/resources/step-metadata.json	68	King Roald (Varrock Palace)		json	1
+3253	3450	0	src/main/resources/step-metadata.json	72	Varrock Museum		json	1
+3253	3401	0	src/main/resources/step-metadata.json	75	Aubury (Varrock)		json	1
+3047	3233	0	src/main/resources/step-metadata.json	78	Barcrawl (Port Sarim)		json	1
+1794	3706	0	src/main/resources/step-metadata.json	84	Leenz (Piscarilius Store)		json	1
+1492	3818	0	src/main/resources/step-metadata.json	87	Lovakengj (Minecart)		json	1
+1553	3750	0	src/main/resources/step-metadata.json	90	Munty (Lovakengj Store)		json	1
+1624	3745	0	src/main/resources/step-metadata.json	93	Kingstown (Arceuus)		json	1
+1720	3724	0	src/main/resources/step-metadata.json	96	Regath (Arceuus Store)		json	1
+1774	3588	0	src/main/resources/step-metadata.json	99	Horace (Hosidius Store)		json	1
+1790	3563	0	src/main/resources/step-metadata.json	102	Hosidius Fruit Stall		json	3

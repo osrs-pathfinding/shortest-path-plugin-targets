@@ -1,0 +1,290 @@
+x	y	z	file	line	context	group	extractor	count
+3059	4877	0	src/main/resources/data/location_coordinates.json	3	Abyssal Area		json	1
+3037	4765	0	src/main/resources/data/location_coordinates.json	11	Abyssal Nexus		json	1
+3281	3193	0	src/main/resources/data/location_coordinates.json	16	Al-Kharid		json	1
+3294	3274	0	src/main/resources/data/location_coordinates.json	21	Al-Kharid Mine		json	1
+1391	2927	0	src/main/resources/data/location_coordinates.json	26	Aldarin		json	1
+2511	3512	0	src/main/resources/data/location_coordinates.json	31	Ancient Cavern		json	1
+3506	2971	0	src/main/resources/data/location_coordinates.json	36	Ancient Vault		json	1
+2760	2780	0	src/main/resources/data/location_coordinates.json	44	Ape Atoll		json	1
+2762	2703	0	src/main/resources/data/location_coordinates.json	52	Ape Atoll Dungeon		json	1
+2767	2703	0	src/main/resources/data/location_coordinates.json	57	Ape Atoll temple		json	1
+2583	7773	0	src/main/resources/data/location_coordinates.json	62	Apsul Hunting Ground		json	1
+2334	3314	0	src/main/resources/data/location_coordinates.json	67	Arandar		json	1
+2631	3294	0	src/main/resources/data/location_coordinates.json	72	Ardougne Sewers		json	1
+2604	3283	0	src/main/resources/data/location_coordinates.json	77	Ardougne Zoo		json	1
+3367	3425	0	src/main/resources/data/location_coordinates.json	87	Around the Digsite		json	1
+3039	10266	0	src/main/resources/data/location_coordinates.json	92	Artio's Den		json	1
+3006	3150	0	src/main/resources/data/location_coordinates.json	97	Asgarnian Ice Dungeon		json	1
+1645	3011	0	src/main/resources/data/location_coordinates.json	102	Avium Savannah		json	1
+3037	3701	0	src/main/resources/data/location_coordinates.json	107	Bandit Camp		json	1
+3565	3306	0	src/main/resources/data/location_coordinates.json	115	Barrows		json	1
+2773	3185	0	src/main/resources/data/location_coordinates.json	120	Black Arm Gang Hideout		json	1
+3034	3512	0	src/main/resources/data/location_coordinates.json	125	Black Knights Fortress		json	1
+2139	5105	1	src/main/resources/data/location_coordinates.json	130	Braindeath Island (brewery basement)		json	1
+2762	3178	0	src/main/resources/data/location_coordinates.json	138	Brimhaven		json	1
+2743	3154	0	src/main/resources/data/location_coordinates.json	143	Brimhaven Dungeon		json	1
+2744	3150	0	src/main/resources/data/location_coordinates.json	151	Brimhaven Mine		json	1
+2748	3733	0	src/main/resources/data/location_coordinates.json	159	Brine Rat Cavern		json	1
+2074	3687	0	src/main/resources/data/location_coordinates.json	164	Buccaneer's Laboratory		json	1
+3179	3684	0	src/main/resources/data/location_coordinates.json	172	Skeletal Tomb		json	1
+3487	3481	0	src/main/resources/data/location_coordinates.json	180	Canifis		json	1
+1639	3673	0	src/main/resources/data/location_coordinates.json	185	Catacombs of Kourend		json	1
+1627	10042	0	src/main/resources/data/location_coordinates.json	194	Catacombs of Kourend - Fire Giants		json	1
+1664	10069	0	src/main/resources/data/location_coordinates.json	199	Catacombs of Kourend - Hill Giants		json	1
+1678	10073	0	src/main/resources/data/location_coordinates.json	204	Catacombs of Kourend - Bloodvelds		json	1
+1693	10079	0	src/main/resources/data/location_coordinates.json	209	Catacombs of Kourend - Greater Nechryael		json	1
+1685	10088	0	src/main/resources/data/location_coordinates.json	214	Catacombs of Kourend - Greater Demons		json	1
+1232	3572	0	src/main/resources/data/location_coordinates.json	219	Chambers of Xeric		json	1
+2561	3356	0	src/main/resources/data/location_coordinates.json	228	Chaos Druid Tower dungeon		json	1
+3235	3638	0	src/main/resources/data/location_coordinates.json	236	Chaos Temple		json	1
+2636	2416	0	src/main/resources/data/location_coordinates.json	245	Charred Dungeon		json	1
+1435	3671	0	src/main/resources/data/location_coordinates.json	250	Chasm of Fire		json	1
+2567	3225	0	src/main/resources/data/location_coordinates.json	258	Clock Tower Dungeon		json	1
+2590	3475	0	src/main/resources/data/location_coordinates.json	266	Coal Trucks		json	1
+2523	3369	0	src/main/resources/data/location_coordinates.json	271	Combat Training Camp		json	1
+3202	3680	0	src/main/resources/data/location_coordinates.json	276	Corporeal Beast Lair		json	1
+2523	2860	0	src/main/resources/data/location_coordinates.json	281	Corsair Cove Dungeon		json	1
+1773	3461	0	src/main/resources/data/location_coordinates.json	290	Crabclaw Isle		json	1
+2834	3257	0	src/main/resources/data/location_coordinates.json	298	Crandor		json	1
+2435	3518	0	src/main/resources/data/location_coordinates.json	307	Crash Site Cavern		json	1
+3726	3358	0	src/main/resources/data/location_coordinates.json	312	Crombwick Manor		json	1
+2135	2996	0	src/main/resources/data/location_coordinates.json	317	Crumbling Tower		json	1
+1306	3035	1	src/main/resources/data/location_coordinates.json	322	Crypt of Tonali		json	1
+1716	3883	0	src/main/resources/data/location_coordinates.json	327	Dark Altar		json	1
+3030	3631	0	src/main/resources/data/location_coordinates.json	332	Dark Warriors' Fortress		json	1
+3604	3361	0	src/main/resources/data/location_coordinates.json	337	Darkmeyer		json	1
+2867	3592	0	src/main/resources/data/location_coordinates.json	342	Death Plateau (Mountain troll)		json	1
+3045	3927	0	src/main/resources/data/location_coordinates.json	350	Deep Wilderness Dungeon		json	1
+1940	2805	0	src/main/resources/data/location_coordinates.json	355	Deepfin Mine		json	1
+3287	3883	0	src/main/resources/data/location_coordinates.json	360	Demonic Ruins		json	1
+2721	5350	0	src/main/resources/data/location_coordinates.json	365	Dorgesh-Kaan		json	1
+2721	5260	3	src/main/resources/data/location_coordinates.json	370	Dorgesh-Kaan South Dungeon		json	1
+1289	3135	0	src/main/resources/data/location_coordinates.json	375	Dragon Nest		json	1
+3108	3340	0	src/main/resources/data/location_coordinates.json	380	Draynor Manor		json	1
+3085	3272	0	src/main/resources/data/location_coordinates.json	385	Draynor Sewers		json	1
+3420	2802	0	src/main/resources/data/location_coordinates.json	390	Scabaras Dungeon		json	1
+3280	2793	0	src/main/resources/data/location_coordinates.json	395	Sophanem Dungeon		json	1
+3016	3450	0	src/main/resources/data/location_coordinates.json	400	Dwarven Mine		json	1
+2662	3308	0	src/main/resources/data/location_coordinates.json	409	East Ardougne		json	1
+3100	3420	0	src/main/resources/data/location_coordinates.json	417	Barbarian Village		json	1
+1686	2933	0	src/main/resources/data/location_coordinates.json	422	East of Colossal Wyrm Remains		json	1
+3097	3468	0	src/main/resources/data/location_coordinates.json	427	Edgeville Dungeon		json	1
+3124	9875	0	src/main/resources/data/location_coordinates.json	432	Edgeville Dungeon - Hobgoblins		json	1
+3050	3494	0	src/main/resources/data/location_coordinates.json	437	Edgeville Monastery		json	1
+2710	3498	0	src/main/resources/data/location_coordinates.json	442	Elemental Workshop		json	1
+2819	3374	0	src/main/resources/data/location_coordinates.json	447	Entrana Dungeon		json	1
+2454	4475	0	src/main/resources/data/location_coordinates.json	455	Evil Chicken's Lair		json	1
+2966	3348	0	src/main/resources/data/location_coordinates.json	460	Falador		json	1
+2994	3376	0	src/main/resources/data/location_coordinates.json	465	Falador Park		json	1
+2556	2982	0	src/main/resources/data/location_coordinates.json	473	Feldip Hills		json	1
+2970	3751	0	src/main/resources/data/location_coordinates.json	478	Forgotten Cemetery		json	1
+1670	3568	0	src/main/resources/data/location_coordinates.json	483	Forthos Dungeon		json	1
+3734	3808	0	src/main/resources/data/location_coordinates.json	488	Fossil Island		json	1
+2374	3802	0	src/main/resources/data/location_coordinates.json	493	Fremennik Isles		json	1
+2794	3615	0	src/main/resources/data/location_coordinates.json	498	Fremennik Slayer Dungeon		json	1
+2940	3900	0	src/main/resources/data/location_coordinates.json	506	Frozen Waste Plateau		json	1
+1419	3588	0	src/main/resources/data/location_coordinates.json	511	Giants' Den		json	1
+3380	3161	0	src/main/resources/data/location_coordinates.json	516	Giants' Plateau		json	1
+2558	3445	0	src/main/resources/data/location_coordinates.json	521	Glarial's Tomb		json	1
+2462	3443	0	src/main/resources/data/location_coordinates.json	526	Gnome Stronghold		json	1
+2624	3393	0	src/main/resources/data/location_coordinates.json	531	Goblin Cave		json	1
+2957	3505	0	src/main/resources/data/location_coordinates.json	536	Goblin Village		json	1
+2910	3763	0	src/main/resources/data/location_coordinates.json	541	God Wars Dungeon		json	1
+3147	3672	0	src/main/resources/data/location_coordinates.json	549	Graveyard of Shadows		json	1
+2913	4067	0	src/main/resources/data/location_coordinates.json	554	Grimstone Dungeon		json	1
+2506	3024	0	src/main/resources/data/location_coordinates.json	559	Gu'Tanoth		json	1
+2635	3320	0	src/main/resources/data/location_coordinates.json	564	Hadelmort Mansion		json	1
+3164	3252	0	src/main/resources/data/location_coordinates.json	572	H.A.M. Hideout		json	1
+3440	3232	0	src/main/resources/data/location_coordinates.json	577	Haunted Mine		json	1
+3577	3490	0	src/main/resources/data/location_coordinates.json	582	Haunted Woods		json	1
+2678	3089	0	src/main/resources/data/location_coordinates.json	587	Hazelmere Island		json	1
+2898	3509	0	src/main/resources/data/location_coordinates.json	592	Heroes' Guild		json	1
+2893	3295	0	src/main/resources/data/location_coordinates.json	600	Hobgoblin Peninsula near Crafting Guild		json	1
+3508	3447	0	src/main/resources/data/location_coordinates.json	605	Myreque Hideout		json	1
+1757	3567	0	src/main/resources/data/location_coordinates.json	610	Hosidius		json	1
+3115	3677	0	src/main/resources/data/location_coordinates.json	619	Hunter's End		json	1
+3292	3851	0	src/main/resources/data/location_coordinates.json	628	Callisto's Den		json	1
+3007	3472	0	src/main/resources/data/location_coordinates.json	633	Ice Mountain		json	1
+2891	3710	0	src/main/resources/data/location_coordinates.json	641	Ice Path north of Trollheim (Ice trolls)		json	1
+2837	3518	0	src/main/resources/data/location_coordinates.json	649	Ice Queen's Lair		json	1
+2315	3894	0	src/main/resources/data/location_coordinates.json	654	Ice Troll Caves		json	1
+2374	3850	0	src/main/resources/data/location_coordinates.json	659	Icy islands north of Neitiznot and Jatizso		json	1
+2213	3257	0	src/main/resources/data/location_coordinates.json	664	Iorwerth Camp		json	1
+2198	3152	0	src/main/resources/data/location_coordinates.json	672	Isafdar		json	1
+2278	3158	0	src/main/resources/data/location_coordinates.json	677	Isafdar mine		json	1
+2209	2854	0	src/main/resources/data/location_coordinates.json	686	Isle of Souls		json	1
+2394	3812	0	src/main/resources/data/location_coordinates.json	695	Jatizso		json	1
+2435	3806	0	src/main/resources/data/location_coordinates.json	700	Jatizso mine		json	1
+2484	3043	0	src/main/resources/data/location_coordinates.json	705	Jiggig Dungeon		json	1
+2464	4012	0	src/main/resources/data/location_coordinates.json	714	Jormungand's Prison		json	1
+3319	3122	0	src/main/resources/data/location_coordinates.json	719	Kalphite Cave		json	1
+3226	3108	0	src/main/resources/data/location_coordinates.json	724	Kalphite Lair		json	1
+2920	3173	0	src/main/resources/data/location_coordinates.json	729	Karamja		json	1
+2855	3168	0	src/main/resources/data/location_coordinates.json	734	Karamja Dungeon		json	1
+1311	3807	0	src/main/resources/data/location_coordinates.json	743	Karuulm Slayer Dungeon		json	1
+2730	3713	0	src/main/resources/data/location_coordinates.json	752	Keldagrim		json	1
+2852	2959	0	src/main/resources/data/location_coordinates.json	757	Kharazi Jungle		json	1
+3300	3100	0	src/main/resources/data/location_coordinates.json	762	Kharidian Desert		json	1
+2527	3246	0	src/main/resources/data/location_coordinates.json	772	Khazard Battlefield		json	1
+3110	3363	2	src/main/resources/data/location_coordinates.json	777	Killerwatt plane		json	1
+3016	3849	0	src/main/resources/data/location_coordinates.json	782	King Black Dragon Lair		json	1
+1628	3671	0	src/main/resources/data/location_coordinates.json	787	Kourend Castle		json	1
+2277	3611	0	src/main/resources/data/location_coordinates.json	792	Kraken Cove		json	1
+2714	2789	0	src/main/resources/data/location_coordinates.json	797	Kruk's Dungeon		json	1
+2998	3493	0	src/main/resources/data/location_coordinates.json	802	Lassar Undercity		json	1
+3192	3834	0	src/main/resources/data/location_coordinates.json	810	Lava Dragon Isle		json	1
+3062	3887	0	src/main/resources/data/location_coordinates.json	815	Lava Maze		json	1
+3069	3856	0	src/main/resources/data/location_coordinates.json	820	Lava Maze Dungeon		json	1
+2729	3377	0	src/main/resources/data/location_coordinates.json	825	Legends' Guild basement		json	1
+2508	3635	0	src/main/resources/data/location_coordinates.json	830	Lighthouse		json	1
+3581	3984	0	src/main/resources/data/location_coordinates.json	835	Lithkren		json	1
+1517	3703	0	src/main/resources/data/location_coordinates.json	843	Lizardman Settlement		json	1
+2341	3171	0	src/main/resources/data/location_coordinates.json	851	Lletya		json	1
+1521	3745	0	src/main/resources/data/location_coordinates.json	859	Lovakengj		json	1
+1433	3830	0	src/main/resources/data/location_coordinates.json	864	Lovakite mine		json	1
+3222	3218	0	src/main/resources/data/location_coordinates.json	869	Lumbridge		json	1
+3251	3298	0	src/main/resources/data/location_coordinates.json	877	Lumbridge - Farm		json	1
+3208	3216	0	src/main/resources/data/location_coordinates.json	885	Lumbridge Caves		json	1
+3184	3168	0	src/main/resources/data/location_coordinates.json	893	Lumbridge Swamp		json	1
+3168	3172	0	src/main/resources/data/location_coordinates.json	898	Lumbridge Swamp Caves		json	1
+2105	3915	0	src/main/resources/data/location_coordinates.json	903	Lunar Isle		json	1
+2678	7851	0	src/main/resources/data/location_coordinates.json	908	Maggot King's Lair		json	1
+3190	3960	0	src/main/resources/data/location_coordinates.json	916	Magic Axe Hut		json	1
+2651	3497	0	src/main/resources/data/location_coordinates.json	921	McGrubor's Wood		json	1
+3619	3257	0	src/main/resources/data/location_coordinates.json	926	Meiyerditch		json	1
+3625	3253	0	src/main/resources/data/location_coordinates.json	931	Meiyerditch Dungeon		json	1
+2942	3248	0	src/main/resources/data/location_coordinates.json	940	Melzar's Maze		json	1
+3024	3337	0	src/main/resources/data/location_coordinates.json	945	Mining Guild		json	1
+2618	3864	0	src/main/resources/data/location_coordinates.json	950	Miscellania & Etceteria Dungeon		json	1
+2666	3162	0	src/main/resources/data/location_coordinates.json	958	Mogre Camp		json	1
+3450	3430	0	src/main/resources/data/location_coordinates.json	963	Mort Myre Swamp		json	1
+3489	3287	0	src/main/resources/data/location_coordinates.json	968	Mort'ton		json	1
+3490	3475	0	src/main/resources/data/location_coordinates.json	973	Morytania		json	1
+3657	3409	0	src/main/resources/data/location_coordinates.json	978	Morytania Spider Cave		json	1
+1440	3240	0	src/main/resources/data/location_coordinates.json	983	Mos Gratia		json	1
+3677	2981	0	src/main/resources/data/location_coordinates.json	991	Mos Le'Harmless		json	1
+3748	2973	0	src/main/resources/data/location_coordinates.json	996	Mos Le'Harmless Cave		json	1
+2698	3206	0	src/main/resources/data/location_coordinates.json	1001	Moss Giant Island		json	1
+2989	3113	0	src/main/resources/data/location_coordinates.json	1006	Mudskipper Point		json	1
+3695	3818	0	src/main/resources/data/location_coordinates.json	1011	Mushroom Forest		json	1
+2197	3411	0	src/main/resources/data/location_coordinates.json	1016	Mynydd		json	1
+2465	2848	0	src/main/resources/data/location_coordinates.json	1021	Myths' Guild		json	1
+2850	3065	0	src/main/resources/data/location_coordinates.json	1026	NE of Tai Bwo Wannai		json	1
+2867	3019	0	src/main/resources/data/location_coordinates.json	1031	Nature altar		json	1
+3448	3232	0	src/main/resources/data/location_coordinates.json	1036	Near Abandoned Mine		json	1
+3342	3138	0	src/main/resources/data/location_coordinates.json	1041	Near Clan Wars		json	1
+3374	3131	0	src/main/resources/data/location_coordinates.json	1046	Near Elid		json	1
+2830	3094	0	src/main/resources/data/location_coordinates.json	1051	Near Karamja Hunter area		json	1
+2669	3243	0	src/main/resources/data/location_coordinates.json	1056	Necromancer Tower		json	1
+2336	3804	0	src/main/resources/data/location_coordinates.json	1061	Neitiznot		json	1
+1435	3131	0	src/main/resources/data/location_coordinates.json	1066	Neypotzli		json	1
+2447	3366	0	src/main/resources/data/location_coordinates.json	1075	North of Outpost		json	1
+3319	3820	0	src/main/resources/data/location_coordinates.json	1080	North of Silk Cavern		json	1
+3320	3795	0	src/main/resources/data/location_coordinates.json	1085	Silk Cavern		json	1
+2501	3039	0	src/main/resources/data/location_coordinates.json	1090	Ogre Enclave		json	1
+1569	3126	0	src/main/resources/data/location_coordinates.json	1095	Ortus Farm		json	1
+1704	3065	0	src/main/resources/data/location_coordinates.json	1100	Outer Fortis		json	1
+3408	3490	0	src/main/resources/data/location_coordinates.json	1105	Paterdomus		json	1
+2543	3326	0	src/main/resources/data/location_coordinates.json	1110	Mourner Tunnels		json	1
+2213	3795	0	src/main/resources/data/location_coordinates.json	1121	Pirates' Cove		json	1
+3045	3951	0	src/main/resources/data/location_coordinates.json	1126	Pirates' Hideout		json	1
+2320	3100	0	src/main/resources/data/location_coordinates.json	1131	Poison Waste Dungeon		json	1
+3660	3501	0	src/main/resources/data/location_coordinates.json	1136	Port Phasmatys		json	1
+3024	3217	0	src/main/resources/data/location_coordinates.json	1146	Port Sarim		json	1
+3252	6075	0	src/main/resources/data/location_coordinates.json	1154	Prifddinas		json	1
+1439	3169	0	src/main/resources/data/location_coordinates.json	1159	Ralos' Rise		json	1
+2658	3659	0	src/main/resources/data/location_coordinates.json	1164	Rellekka		json	1
+3075	3651	0	src/main/resources/data/location_coordinates.json	1174	Revenant Caves		json	1
+3282	3931	0	src/main/resources/data/location_coordinates.json	1179	Rogues' Castle		json	1
+1693	3231	0	src/main/resources/data/location_coordinates.json	1184	Ruins of Tapoyauik		json	1
+2464	3234	0	src/main/resources/data/location_coordinates.json	1193	Scorpius Shrine		json	1
+1560	3895	0	src/main/resources/data/location_coordinates.json	1198	Settlement Ruins		json	1
+3484	3321	0	src/main/resources/data/location_coordinates.json	1203	Shade Catacombs		json	1
+2547	3420	0	src/main/resources/data/location_coordinates.json	1208	Shadow Dungeon		json	1
+2851	2957	0	src/main/resources/data/location_coordinates.json	1213	Shilo Village		json	1
+3724	3356	0	src/main/resources/data/location_coordinates.json	1218	Sisterhood Sanctuary		json	1
+3428	3534	0	src/main/resources/data/location_coordinates.json	1226	Slayer Tower		json	1
+3733	3308	0	src/main/resources/data/location_coordinates.json	1238	Slepe		json	1
+2404	3060	0	src/main/resources/data/location_coordinates.json	1246	Smoke Devil Dungeon		json	1
+3310	2963	0	src/main/resources/data/location_coordinates.json	1251	Smoke Dungeon		json	1
+3325	3141	0	src/main/resources/data/location_coordinates.json	1256	Sorceress 's house		json	1
+3153	3347	0	src/main/resources/data/location_coordinates.json	1261	Sourhog Cave		json	1
+2439	3080	0	src/main/resources/data/location_coordinates.json	1266	South of Castle Wars		json	1
+2984	3293	0	src/main/resources/data/location_coordinates.json	1271	South of Falador		json	1
+2506	3010	0	src/main/resources/data/location_coordinates.json	1276	South of Gu'Tanoth		json	1
+3428	3517	0	src/main/resources/data/location_coordinates.json	1281	South of Slayer Tower		json	1
+3228	3370	0	src/main/resources/data/location_coordinates.json	1286	South of Varrock		json	1
+2600	3070	0	src/main/resources/data/location_coordinates.json	1291	South of Yanille		json	1
+2680	3630	0	src/main/resources/data/location_coordinates.json	1296	South-east of Rellekka house portal		json	1
+3160	3625	0	src/main/resources/data/location_coordinates.json	1301	SouthEast of Ferox Enclave		json	1
+3349	2923	0	src/main/resources/data/location_coordinates.json	1306	Southern shore of Kharidian Desert		json	1
+3079	3910	0	src/main/resources/data/location_coordinates.json	1311	Southwest of Mage Arena		json	1
+3184	3743	0	src/main/resources/data/location_coordinates.json	1316	Web Chasm		json	1
+1295	3374	0	src/main/resources/data/location_coordinates.json	1321	Stalker Den		json	1
+2431	3424	0	src/main/resources/data/location_coordinates.json	1326	Stronghold Slayer Cave		json	1
+3081	3421	0	src/main/resources/data/location_coordinates.json	1334	Stronghold of Security		json	1
+2789	3074	0	src/main/resources/data/location_coordinates.json	1346	Tai Bwo Wannai		json	1
+3675	3750	0	src/main/resources/data/location_coordinates.json	1351	Tar Swamp		json	1
+3446	3236	0	src/main/resources/data/location_coordinates.json	1356	Tarn's Lair		json	1
+2892	3427	0	src/main/resources/data/location_coordinates.json	1364	Taverley		json	1
+2884	3397	0	src/main/resources/data/location_coordinates.json	1369	Taverley Dungeon		json	1
+3477	3236	0	src/main/resources/data/location_coordinates.json	1377	Temple Trekking		json	1
+2677	3404	0	src/main/resources/data/location_coordinates.json	1382	Temple of Ikov		json	1
+2806	2785	0	src/main/resources/data/location_coordinates.json	1387	Temple of Marimbo		json	1
+2782	9181	0	src/main/resources/data/location_coordinates.json	1392	Temple of Marimbo Dungeon		json	1
+3180	2447	0	src/main/resources/data/location_coordinates.json	1397	The Great Conch		json	1
+3175	2478	0	src/main/resources/data/location_coordinates.json	1402	The Great Conch - Gryphon Boss		json	1
+3122	2490	0	src/main/resources/data/location_coordinates.json	1407	The Great Conch - Gryphon Dungeon		json	1
+3464	3408	0	src/main/resources/data/location_coordinates.json	1412	The Hollows		json	1
+1570	3235	0	src/main/resources/data/location_coordinates.json	1417	The Proudspire		json	1
+3676	3220	0	src/main/resources/data/location_coordinates.json	1422	Theatre of Blood		json	1
+2241	3269	0	src/main/resources/data/location_coordinates.json	1431	Tirannwn		json	1
+2574	3028	0	src/main/resources/data/location_coordinates.json	1436	Toban 's Island		json	1
+3357	2711	0	src/main/resources/data/location_coordinates.json	1441	Tombs of Amascut		json	1
+1305	3035	0	src/main/resources/data/location_coordinates.json	1453	Tonali Cavern		json	1
+2525	3176	0	src/main/resources/data/location_coordinates.json	1458	Tree Gnome Village		json	1
+2533	3155	0	src/main/resources/data/location_coordinates.json	1466	Tree Gnome Village dungeon		json	1
+2840	3710	0	src/main/resources/data/location_coordinates.json	1471	Troll Stronghold		json	1
+2891	3681	0	src/main/resources/data/location_coordinates.json	1476	Trollheim		json	1
+2872	3652	0	src/main/resources/data/location_coordinates.json	1481	Trollheim - South		json	1
+2820	3744	0	src/main/resources/data/location_coordinates.json	1486	Trollweiss Dungeon		json	1
+2821	3873	0	src/main/resources/data/location_coordinates.json	1491	Trollweiss Mountain		json	1
+2856	3166	0	src/main/resources/data/location_coordinates.json	1496	TzHaar City		json	1
+2435	3315	0	src/main/resources/data/location_coordinates.json	1505	Underground Pass		json	1
+2273	4040	0	src/main/resources/data/location_coordinates.json	1510	Ungael		json	1
+1710	3110	0	src/main/resources/data/location_coordinates.json	1515	Varlamore		json	1
+3298	3369	0	src/main/resources/data/location_coordinates.json	1520	Varrock - South-east of mine		json	1
+3237	3458	0	src/main/resources/data/location_coordinates.json	1525	Varrock Sewers		json	1
+3307	3762	0	src/main/resources/data/location_coordinates.json	1530	Venenatis' Lair		json	1
+3680	3221	0	src/main/resources/data/location_coordinates.json	1535	Ver Sinhaza		json	1
+3221	3788	0	src/main/resources/data/location_coordinates.json	1540	Vet'ion's Rest		json	1
+2525	7762	0	src/main/resources/data/location_coordinates.json	1548	Virer Hunting Ground		json	1
+2852	3547	2	src/main/resources/data/location_coordinates.json	1553	Warrior Guild - Floor 3		json	1
+2527	3739	0	src/main/resources/data/location_coordinates.json	1558	Waterbirth Island Dungeon		json	1
+3370	3132	0	src/main/resources/data/location_coordinates.json	1566	River Elid Dungeon		json	1
+2510	3494	0	src/main/resources/data/location_coordinates.json	1574	Waterfall Dungeon		json	1
+2524	3291	0	src/main/resources/data/location_coordinates.json	1579	West Ardougne (graveyard)		json	1
+2970	3695	0	src/main/resources/data/location_coordinates.json	1587	West Ruins		json	1
+3435	3461	0	src/main/resources/data/location_coordinates.json	1596	West of Canifis		json	1
+2574	3400	0	src/main/resources/data/location_coordinates.json	1601	West of Fishing Guild		json	1
+3210	3620	0	src/main/resources/data/location_coordinates.json	1606	West of the Chaos Temple		json	1
+2846	3498	0	src/main/resources/data/location_coordinates.json	1611	White Wolf Mountain		json	1
+3141	3525	0	src/main/resources/data/location_coordinates.json	1619	Wilderness		json	1
+2998	3930	0	src/main/resources/data/location_coordinates.json	1624	Wilderness Agility Course		json	1
+3017	3738	0	src/main/resources/data/location_coordinates.json	1629	Wilderness God Wars Dungeon		json	1
+3100	3773	0	src/main/resources/data/location_coordinates.json	1634	Wilderness Hobgoblin Mine		json	1
+3349	3914	0	src/main/resources/data/location_coordinates.json	1639	Wilderness Volcano		json	1
+2698	3283	0	src/main/resources/data/location_coordinates.json	1644	Witchaven Dungeon		json	1
+2591	3091	0	src/main/resources/data/location_coordinates.json	1652	Wizards' Guild basement		json	1
+3109	3161	0	src/main/resources/data/location_coordinates.json	1657	Wizards' Tower		json	1
+1659	3505	0	src/main/resources/data/location_coordinates.json	1662	Woodcutting Guild		json	1
+1606	3508	0	src/main/resources/data/location_coordinates.json	1667	Woodcutting Guild Dungeon		json	1
+2571	2267	0	src/main/resources/data/location_coordinates.json	1672	Wyrmscraig		json	1
+2590	8615	0	src/main/resources/data/location_coordinates.json	1677	Wyrmscraig Cavern		json	1
+3745	3780	0	src/main/resources/data/location_coordinates.json	1682	Wyvern Cave		json	1
+2599	3077	0	src/main/resources/data/location_coordinates.json	1690	Yanille Agility Dungeon		json	1
+2218	3477	0	src/main/resources/data/location_coordinates.json	1695	Ynysdail Cavern		json	1
+2411	4446	0	src/main/resources/data/location_coordinates.json	1704	Zanaris		json	1
+3342	3514	0	src/main/resources/data/location_coordinates.json	1709	Zemouregal's Base		json	1
+2199	3058	0	src/main/resources/data/location_coordinates.json	1714	Zul-Andra		json	1

@@ -247,7 +247,16 @@ def fetch(p):
     else:
         path.mkdir(parents=True, exist_ok=True)
         git("init", "-q", cwd=path)
-    git("fetch", "-q", "--depth", "1", p["repository"], p["commit"], cwd=path)
+    # `sparse = [globs]` in a plugin's config checks out only those files, for big repositories
+    # (RuneLite itself). Lazily fetched blobs need a named remote.
+    sparse = plugin_config(p["plugin"]).get("sparse")
+    if sparse:
+        if git("remote", "get-url", "origin", cwd=path, check=False).returncode != 0:
+            git("remote", "add", "origin", p["repository"], cwd=path)
+        git("sparse-checkout", "set", "--no-cone", *sparse, cwd=path)
+        git("fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", p["commit"], cwd=path)
+    else:
+        git("fetch", "-q", "--depth", "1", p["repository"], p["commit"], cwd=path)
     git("checkout", "-q", "--force", "FETCH_HEAD", cwd=path)
     return path
 

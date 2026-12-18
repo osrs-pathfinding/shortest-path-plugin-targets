@@ -1,0 +1,7 @@
+# Routes to a route step's location (routes/*.json).
+extractors = ["json"]
+
+[[json]]
+files = ["src/main/resources/routes/*.json"]
+within = ["location"]
+labels = ["label", "title", "id"]

@@ -1,0 +1,2 @@
+# Routes to the current sea charting task's tile (SeaChartTask enum). Many are at sea.
+include = ["src/main/java/com/seachartingquesthelper/SeaChartTask.java"]

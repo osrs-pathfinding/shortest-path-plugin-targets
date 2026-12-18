@@ -1,0 +1,5 @@
+# Same SlayerTask model as turael-skipping.
+extractors = ["slayer_task"]
+
+[slayer_task]
+files = ["src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java"]

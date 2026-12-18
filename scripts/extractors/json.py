@@ -4,6 +4,7 @@
     files = ["src/main/resources/**/*.json"]   # globs relative to the repo (".downloads/…" for fetched data)
     within = ["destination", "target"]         # optional: only points under one of these keys
     skip_if = ["ambiguous"]                    # optional: skip an object (and what it holds) when a key is true
+    skip_if_has = ["route"]                    # optional: skip an object (and what it holds) that has a key at all
     point_lists = ["points"]                   # optional: keys holding lists of [x, y, plane]
     max_points = 1                             # optional: ignore point lists longer than this
     packed = false                             # optional: ints are packed points (x | y << 15 | plane << 30)
@@ -53,6 +54,7 @@ def _files(repo, globs):
 def _points(data, spec):
     within = set(spec.get("within", []))
     skip_if = spec.get("skip_if", [])
+    skip_if_has = spec.get("skip_if_has", [])
     point_lists = set(spec.get("point_lists", []))
     packed = spec.get("packed", False)
     max_points = spec.get("max_points")
@@ -71,7 +73,7 @@ def _points(data, spec):
     def walk(node, keys, parent, label):
         inside = not within or any(k in within for k in keys)
         if isinstance(node, dict):
-            if any(node.get(k) is True for k in skip_if):
+            if any(node.get(k) is True for k in skip_if) or any(k in node for k in skip_if_has):
                 return
             label = label_of(node, label)
             if not packed and is_int(node.get("x")) and is_int(node.get("y")) and inside:

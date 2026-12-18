@@ -1,0 +1,6 @@
+# Routes to salvaging spots at sea (SalvagingSpot enum, plane 0).
+extractors = ["pattern"]
+
+[[pattern]]
+files = ["src/main/java/com/afksalvaging/SalvagingSpot.java"]
+regex = '^\s*(?P<label>[A-Z_]+)\(ShipwreckType\.\w+, (?P<x>\d+), (?P<y>\d+),'

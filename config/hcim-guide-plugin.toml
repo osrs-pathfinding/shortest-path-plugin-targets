@@ -1,0 +1,7 @@
+# Routes to a guide step's nav tile (step-metadata.json).
+extractors = ["json"]
+
+[[json]]
+files = ["src/main/resources/step-metadata.json"]
+within = ["nav"]
+labels = ["label"]

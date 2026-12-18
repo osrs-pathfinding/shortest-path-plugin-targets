@@ -1,5 +1,6 @@
 x	y	z	file	line	context	group	extractor	count
 3217	3434	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	68	location		worldpoint	1
+3026	3216	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	77	location		worldpoint	2
 2872	3934	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	86	location		worldpoint	1
 1814	3851	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	93	location		worldpoint	1
 3359	3276	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	102	location		worldpoint	1
@@ -34,6 +35,7 @@ x	y	z	file	line	context	group	extractor	count
 2512	10256	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	352	location		worldpoint	1
 2541	3170	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	359	location		worldpoint	1
 2790	3066	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	366	location		worldpoint	1
+2501	3487	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	375	location		worldpoint	2
 2938	3152	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	384	location		worldpoint	1
 2897	3565	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	391	location		worldpoint	1
 1639	3812	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/AnagramClue.java	400	location		worldpoint	1
@@ -112,7 +114,6 @@ x	y	z	file	line	context	group	extractor	count
 2289	3144	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	104	locationProvider		worldpoint	1
 3229	6062	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	104	locationProvider		worldpoint	1
 2634	4682	1	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	113	location		worldpoint	1
-2501	3487	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	122	location		worldpoint	2
 3112	3162	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	131	location		worldpoint	1
 2446	4428	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	140	location		worldpoint	1
 3680	3537	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CipherClue.java	149	location		worldpoint	1
@@ -330,7 +331,6 @@ x	y	z	file	line	context	group	extractor	count
 2922	3484	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	350	location		worldpoint	1
 3203	3384	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	357	location		worldpoint	1
 3478	3091	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	364	location		worldpoint	1
-3026	3216	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	371	location		worldpoint	2
 3081	3421	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	378	location		worldpoint	1
 3079	3493	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	384	location		worldpoint	1
 3098	3258	0	.repos/runelite/runelite-client/src/main/java/net/runelite/client/plugins/cluescrolls/clues/CrypticClue.java	391	location		worldpoint	1

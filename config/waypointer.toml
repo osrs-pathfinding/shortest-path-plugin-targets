@@ -1,0 +1,2 @@
+# Routes to sailing docks (SailingDock enum) and to waypoints the player makes (not checkable).
+include = ["src/main/java/com/waypointer/sailing/SailingDock.java"]

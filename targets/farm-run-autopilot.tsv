@@ -1,0 +1,25 @@
+x	y	z	file	line	context	group	extractor	count
+3193	3231	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	21	put		worldpoint	1
+3229	3459	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	22	put		worldpoint	1
+3004	3373	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	23	put		worldpoint	1
+2936	3438	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	24	put		worldpoint	1
+2436	3415	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	25	put		worldpoint	1
+1232	3736	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	26	put		worldpoint	1
+1366	3321	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	27	put		worldpoint	1
+2475	3445	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	29	put		worldpoint	1
+2489	3179	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	30	put		worldpoint	1
+2860	3433	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	31	put		worldpoint	1
+2764	3212	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	32	put		worldpoint	1
+2346	3161	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	33	put		worldpoint	1
+1242	3758	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	34	put		worldpoint	1
+1349	3056	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	35	put		worldpoint	1
+3058	3311	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	37	put		worldpoint	1
+3605	3529	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	38	put		worldpoint	1
+2813	3463	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	39	put		worldpoint	1
+2670	3374	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	40	put		worldpoint	1
+1738	3550	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	41	put		worldpoint	1
+2826	3694	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	42	put		worldpoint	1
+3789	2837	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	43	put		worldpoint	1
+2847	3931	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	44	put		worldpoint	1
+1238	3726	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	45	put		worldpoint	1
+1581	3094	0	src/main/java/com/farmrunautopilot/data/PatchPoints.java	46	put		worldpoint	1

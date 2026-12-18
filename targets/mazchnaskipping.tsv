@@ -1,0 +1,31 @@
+x	y	z	file	line	context	group	extractor	count
+3442	3542	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	169	Banshees		slayer_task	1
+3351	3490	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	181	Bats		slayer_task	1
+2700	3330	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	200	Bears		slayer_task	1
+2151	5252	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	212	Catablepon		slayer_task	1
+2715	5235	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	225	Cave bugs		slayer_task	1
+2787	9996	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	238	Cave Crawlers		slayer_task	1
+2730	5234	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	254	Cave slimes		slayer_task	1
+2792	10035	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	270	Cockatrice		slayer_task	1
+2702	3724	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	283	Crabs		slayer_task	1
+3419	3571	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	295	Crawling Hands		slayer_task	1
+3382	2913	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	313	Dogs		slayer_task	1
+2006	5202	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	333	Flesh Crawlers		slayer_task	1
+1693	10063	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	346	Ghosts		slayer_task	1
+3433	3462	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	359	Ghouls		slayer_task	1
+1444	3613	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	371	Hill Giants		slayer_task	1
+1835	3616	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	385	Hobgoblins		slayer_task	1
+3052	9581	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	401	Ice Warriors		slayer_task	1
+3323	9503	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	414	Kalphites		slayer_task	1
+2679	5213	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	427	Killerwatts		slayer_task	1
+3413	3035	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	445	Lizards		slayer_task	1
+2995	3109	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	460	Mogres		slayer_task	1
+2256	2964	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	472	Pyrefiends		slayer_task	1
+2799	10018	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	488	Rockslugs		slayer_task	1
+3049	9771	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	501	Scorpions		slayer_task	1
+3488	3275	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	514	Shades		slayer_task	1
+3352	3417	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	526	Skeletons		slayer_task	1
+3457	3234	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	540	Vampyres		slayer_task	1
+3163	9573	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	552	Wall Beasts		slayer_task	1
+2847	3498	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	565	Wolves		slayer_task	1
+3630	3530	0	src/main/java/com/DamnLol/MazchnaSkip/SlayerTaskRegistry.java	577	Zombies		slayer_task	1
