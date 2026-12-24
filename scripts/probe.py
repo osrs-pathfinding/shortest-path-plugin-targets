@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Interactive cache objects in one or more boxes, via shortest-path-tooling's TileObjectProbeTest.
 
-Run on cedric, in the tooling checkout's parent: needs the tooling's cache/ and keys.json
+Run in the tooling checkout's parent: needs the tooling's cache/ and keys.json
 (`maintenance.py cache`). Prints only objects with menu options, one per line.
 
   python3 -I scripts/probe.py --tooling <shortest-path-tooling> "x0 x1 y0 y1 plane" ...

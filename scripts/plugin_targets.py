@@ -8,7 +8,7 @@ Subcommands, in the order a full run uses them:
   fetch      shallow-fetch each listed plugin at its Hub commit  -> work/repos/<plugin>/
   extract    pull locations out of each fetched plugin          -> targets/<plugin>.tsv
   points     merge every targets file into one unique list      -> build/points.tsv
-  route      run the Java checker on those points (heavy: cedric) -> build/results.tsv
+  route      run the Java checker on those points (heavy) -> build/results.tsv
   report     join results to plugins and compare with known.tsv -> results.tsv, exit 1 on new failures
   check      extract + points + route + report in one go
 
@@ -220,7 +220,7 @@ def scan_one(p):
 
 
 def scan_all(plugins, jobs):
-    """Scan every Hub plugin. Slow (thousands of fetches): run it on cedric."""
+    """Scan every Hub plugin. Slow (thousands of fetches): run it on a big machine."""
     done = 0
     results = {}
 
@@ -582,7 +582,7 @@ def main():
     points_args(pts)
     pts.set_defaults(func=cmd_points)
 
-    rt = sub.add_parser("route", help="route to every point with the Java checker (run on cedric)")
+    rt = sub.add_parser("route", help="route to every point with the Java checker")
     points_args(rt)
     route_args(rt)
     rt.add_argument("--results", default=str(BUILD / "results.tsv"))
@@ -592,7 +592,7 @@ def main():
     report_args(r)
     r.set_defaults(func=cmd_report)
 
-    c = sub.add_parser("check", help="extract, route and report in one go (run on cedric)")
+    c = sub.add_parser("check", help="extract, route and report in one go")
     c.add_argument("plugin", nargs="*", help="only extract these plugins (default: all)")
     points_args(c)
     route_args(c)

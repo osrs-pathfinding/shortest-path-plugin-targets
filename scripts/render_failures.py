@@ -2,7 +2,7 @@
 """Draw each failing target on the real OSRS map, to triage whether the plugin or shortest-path is wrong.
 
   boxes   write build/boxes.tsv: a locator box and a close-up box around every failing target
-  (on cedric: ./gradlew reachMask)        -> build/masks.txt: walkable / reached tiles per box
+  (./gradlew reachMask)                   -> build/masks.txt: walkable / reached tiles per box
   render  draw build/target-maps/<plugin>/<n>-<x>_<y>_<z>.png from results.tsv and masks.txt
 
 Each image has a locator panel and a close-up. Tiles a player can reach from Lumbridge (walking and
